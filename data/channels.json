@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T19:59:26Z",
-  "total": 3715,
+  "generatedAt": "2026-11-29T07:23:16Z",
+  "total": 3720,
   "channels": [
     {
       "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -29721,15 +29721,55 @@
       "group": "Business",
       "logo": "https://yt3.googleusercontent.com/Q1oCTccWVtIPxZA79uKM6Qnm4h3s0Jo1Ipx2FHldTh-u1RNGIMfQD6_VIfM8BYcAvP2We6ydRVE=s900-c-k-c0x00ffffff-no-rj",
       "url": "https://rbusiness.cdn.runn.tv/amg01218c8/hls.m3u8"
+    },
+    {
+      "name": "ACL Cornhole TV (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "ACLCornholeTV.us@SD",
+      "group": "Sports",
+      "logo": "https://i.imgur.com/lBIq2ZD.png",
+      "url": "https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8"
+    },
+    {
+      "name": "Maawj TV (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "MaawjTV.af@SD",
+      "group": "General",
+      "logo": "https://maawj.tv/wp-content/uploads/2025/03/favicon.png",
+      "url": "https://maawjhls.wns.live/hls/stream.m3u8"
+    },
+    {
+      "name": "Sports First TV (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "SportsFirstTV.us@SD",
+      "group": "Sports",
+      "logo": "https://i.imgur.com/Vxnwrjm.png",
+      "url": "https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8"
+    },
+    {
+      "name": "Citi Channel Online (720p)",
+      "country": "India",
+      "tvgId": "CitiChannelOnline.in@SD",
+      "group": "Entertainment",
+      "logo": "https://tataprime.wordpress.com/wp-content/uploads/2024/04/20240404_2325294121001855085015262.png?utm_source=chatgpt.com",
+      "url": "http://cloud.logichost.in:1935/live/citi/playlist.m3u8"
+    },
+    {
+      "name": "Media Vision Live TV (576p)",
+      "country": "India",
+      "tvgId": "MediaVisionLiveTV.in@SD",
+      "group": "News",
+      "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsJa22iI5c9DGIqWiFrzV3PC58wLh6i4rJSykKBZ7897Gn1diU_QfHepY8fLioJO8Ho6yGNhSrXPlBOy5_ySmNriX4dGGUe3HYLGdmBlMU6UWqSzEBE9S83OFrLCCUPfPXjHAZ7LqFj4ztHjIe0BTA70LmPo6rph3gTAUJHedjTemhZYli_bT-Xvl_PNlQ/s370/BrowserPreview_tmp.gif",
+      "url": "https://183.giatvcdn.com/ssh101/ssh101/mvtv/chunks.m3u8"
     }
   ],
   "sourceErrors": [],
   "discovery": {
     "maxSourcesPerChannel": 3,
     "preserved": 3715,
-    "playlistAdded": 0,
+    "playlistAdded": 5,
     "apiAdded": 0,
-    "apiEntries": 19398,
+    "apiEntries": 19426,
     "gistEntries": 229,
     "gistAlternativesAdded": 0,
     "gistNewAdded": 0,
