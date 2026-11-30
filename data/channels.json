@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T20:29:20Z",
-  "total": 3720,
+  "generatedAt": "2026-11-30T08:15:42Z",
+  "total": 3723,
   "channels": [
     {
       "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -29761,24 +29761,48 @@
       "group": "News",
       "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsJa22iI5c9DGIqWiFrzV3PC58wLh6i4rJSykKBZ7897Gn1diU_QfHepY8fLioJO8Ho6yGNhSrXPlBOy5_ySmNriX4dGGUe3HYLGdmBlMU6UWqSzEBE9S83OFrLCCUPfPXjHAZ7LqFj4ztHjIe0BTA70LmPo6rph3gTAUJHedjTemhZYli_bT-Xvl_PNlQ/s370/BrowserPreview_tmp.gif",
       "url": "https://183.giatvcdn.com/ssh101/ssh101/mvtv/chunks.m3u8"
+    },
+    {
+      "name": "WOX TV (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "WOXTV.us@SD",
+      "group": "Music",
+      "logo": "https://image.roku.com/developer_channels/prod/7e6a7c4835ec344de629865f7a36feb4058001e7a3d9bc8dd0d1f3dc8e754cd7.png",
+      "url": "https://www.woxtv.net/senal/woxtv.m3u8"
+    },
+    {
+      "name": "Malabar Channel Live (720p)",
+      "country": "India",
+      "tvgId": "MalabarChannelLive.in@SD",
+      "group": "Entertainment",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSPFzHWrn0TmwqUhDbAOQkqLanx7qh-VSfeqLWub6NTQ&s=10",
+      "url": "http://cloud.logichost.in:1935/live/malabarnews/index.m3u8"
+    },
+    {
+      "name": "Nattuvartha (1080p)",
+      "country": "India",
+      "tvgId": "Nattuvartha.in@SD",
+      "group": "Entertainment",
+      "logo": "https://play-lh.googleusercontent.com/JE-7AIjcXGkR-Mx9aeKdqXcwOScBGKSS7HdQmr6lOEpeU7Xle8SwY59Vv0iH4YyhW7CjySJaHJyN1iky2zun",
+      "url": "https://live.skystream.in/live/nattuvartha5945/tracks-v1a1/mono.m3u8"
     }
   ],
   "sourceErrors": [],
   "discovery": {
     "maxSourcesPerChannel": 3,
     "preserved": 3720,
-    "playlistAdded": 0,
+    "playlistAdded": 3,
     "apiAdded": 0,
-    "apiEntries": 19426,
+    "apiEntries": 19451,
     "gistEntries": 229,
     "gistAlternativesAdded": 0,
     "gistNewAdded": 0,
     "gistAmbiguousSkipped": 6,
     "skippedByLimit": 3,
     "skippedCustomHeaders": 0,
-    "channelsWith2Sources": 250,
+    "channelsWith2Sources": 251,
     "channelsWith3Sources": 17,
-    "channelsWithAlternatives": 267,
-    "alternativeUrls": 284
+    "channelsWithAlternatives": 268,
+    "alternativeUrls": 285
   }
 }
