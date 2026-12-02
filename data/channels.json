@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T01:58:47Z",
-  "total": 3753,
+  "generatedAt": "2026-12-02T02:20:59Z",
+  "total": 3771,
   "channels": [
     {
       "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -30025,24 +30025,168 @@
       "group": "Movies",
       "logo": "https://i.imgur.com/GYw6dpI.png",
       "url": "https://videosolu-w4freemovies-samsunguk-jpmp3.amagi.tv/playlist/videosolu-w4freemovies-samsunguk/playlist.m3u8"
+    },
+    {
+      "name": "Baywatch",
+      "country": "Amerika Serikat",
+      "tvgId": "Baywatch.us@US",
+      "group": "Series",
+      "logo": "https://i.imgur.com/c2esKHg.png",
+      "url": "https://jmp2.uk/plu-62bdae69a47b6c00076af298.m3u8"
+    },
+    {
+      "name": "Concert Channel (720p)",
+      "country": "Amerika Serikat",
+      "tvgId": "ConcertChannel.us@SD",
+      "group": "Music",
+      "logo": "https://i.imgur.com/u2irADf.png",
+      "url": "http://45.167.1.138:8000/play/a04i"
+    },
+    {
+      "name": "Cops",
+      "country": "Amerika Serikat",
+      "tvgId": "Cops.us@SD",
+      "group": "Series",
+      "logo": "https://i.imgur.com/J3XO6V2.png",
+      "url": "https://jmp2.uk/plu-6400bc50953da40008b94668.m3u8"
+    },
+    {
+      "name": "Degrassi",
+      "country": "Amerika Serikat",
+      "tvgId": "Degrassi.us@US",
+      "group": "Series",
+      "logo": "https://i.imgur.com/vhSzfDC.png",
+      "url": "https://jmp2.uk/plu-62bdaf3470f09a000714a2f6.m3u8"
+    },
+    {
+      "name": "Iron Chef",
+      "country": "Amerika Serikat",
+      "tvgId": "IronChef.us@US",
+      "group": "Series",
+      "logo": "https://i.imgur.com/rk7fMNe.png",
+      "url": "https://jmp2.uk/plu-682b385876963fba9abf0f26.m3u8"
+    },
+    {
+      "name": "Ketchup TV (720p)",
+      "country": "Amerika Serikat",
+      "tvgId": "KetchupTV.us@SD",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/XRGioQX.png",
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=13171"
+    },
+    {
+      "name": "Kevin Hart's LOL! Network (1080p) [Geo-blocked]",
+      "country": "Amerika Serikat",
+      "tvgId": "KevinHartsLOLNetwork.us@SD",
+      "group": "Comedy",
+      "logo": "https://i.imgur.com/Tiy3Ur2.png",
+      "url": "https://amg00375-amg00375c14-vizio-us-9816.playouts.now.amagi.tv/playlist.m3u8"
+    },
+    {
+      "name": "RAV Espanol (720p)",
+      "country": "Amerika Serikat",
+      "tvgId": "RAVEspanol.us@SD",
+      "group": "Undefined",
+      "logo": "https://i.imgur.com/Kout3kA.png",
+      "url": "https://stream.weathernationtv.com/RAVESPFreeCast_kejgeuue3876UZE/RAVESPFreeCast.m3u8"
+    },
+    {
+      "name": "Vevo 2K (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "Vevo2K.us@SD",
+      "group": "Music",
+      "logo": "https://images.pluto.tv/channels/5fd7bca3e0a4ee0007a38e8c/featuredImage.jpg",
+      "url": "https://d3150hggbcolbo.cloudfront.net/Vevo_2K.m3u8"
+    },
+    {
+      "name": "Vevo '70s (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "Vevo70s.us@SD",
+      "group": "Music",
+      "logo": "https://images.pluto.tv/channels/5f32f26bcd8aea00071240e5/featuredImage.jpg",
+      "url": "https://d341pfs1smb2ef.cloudfront.net/Vevo_70s.m3u8"
+    },
+    {
+      "name": "Vevo '80s (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "Vevo80s.us@SD",
+      "group": "Music",
+      "logo": "https://images.pluto.tv/channels/5fd7b8bf927e090007685853/featuredImage.jpg",
+      "url": "https://d3svsvgc81yfe1.cloudfront.net/Vevo_80s.m3u8"
+    },
+    {
+      "name": "Vevo '90s (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "Vevo90s.us@SD",
+      "group": "Music",
+      "logo": "https://images.pluto.tv/channels/5fd7bb1f86d94a000796e2c2/featuredImage.jpg",
+      "url": "https://d29u7uq3k6xqk0.cloudfront.net/Vevo_90s.m3u8"
+    },
+    {
+      "name": "Vevo Country",
+      "country": "Amerika Serikat",
+      "tvgId": "VevoCountry.us@SD",
+      "group": "Music",
+      "logo": "https://images.pluto.tv/channels/5da0d75e84830900098a1ea0/featuredImage.jpg",
+      "url": "https://jmp2.uk/plu-5da0d75e84830900098a1ea0.m3u8"
+    },
+    {
+      "name": "Vevo Pop (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "VevoPop.us@SD",
+      "group": "Music",
+      "logo": "https://i.imgur.com/dZHktKR.png",
+      "url": "https://amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv/playlist/amg00056-vevotvfast-vevopopfr-rakutenfr/playlist.m3u8"
+    },
+    {
+      "name": "Vevo Retro Rock (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "VevoRetroRock.us@SD",
+      "group": "Music",
+      "logo": "https://i.imgur.com/H1Aap4E.png",
+      "url": "https://d2hdqrshyzxswl.cloudfront.net/Vevo_Retro_Rock.m3u8"
+    },
+    {
+      "name": "CCTV Kunnamkulam (720p) [Not 24/7]",
+      "country": "India",
+      "tvgId": "CCTVKunnamkulam.in@SD",
+      "group": "Entertainment",
+      "logo": "https://i.ibb.co/ndPywxZ/cctv-logo.jpg",
+      "url": "https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/chunks.m3u8"
+    },
+    {
+      "name": "Duck Dynasty (1080p)",
+      "country": "Inggris",
+      "tvgId": "DuckDynasty.us@UK",
+      "group": "Series",
+      "logo": "https://i.imgur.com/vMcSlwm.png",
+      "url": "https://amg00276-amg00276c2-samsung-gb-3485.playouts.now.amagi.tv/playlist.m3u8"
+    },
+    {
+      "name": "Zee One (1080p)",
+      "country": "Inggris",
+      "tvgId": "ZeeOne.uk@UK",
+      "group": "Entertainment",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/2/24/Zee_One_Logo_2025.png",
+      "url": "https://4bc5d2b3.wurl.com/v1/asia_tv_limited_zeeworld_1/ohlscdn_us/V00000001/7200/HLS/playlist.m3u8"
     }
   ],
   "sourceErrors": [],
   "discovery": {
     "maxSourcesPerChannel": 3,
-    "preserved": 3723,
-    "playlistAdded": 30,
+    "preserved": 3753,
+    "playlistAdded": 18,
     "apiAdded": 0,
-    "apiEntries": 19415,
+    "apiEntries": 18872,
     "gistEntries": 229,
     "gistAlternativesAdded": 0,
     "gistNewAdded": 0,
     "gistAmbiguousSkipped": 6,
     "skippedByLimit": 3,
     "skippedCustomHeaders": 0,
-    "channelsWith2Sources": 271,
+    "channelsWith2Sources": 288,
     "channelsWith3Sources": 20,
-    "channelsWithAlternatives": 291,
-    "alternativeUrls": 311
+    "channelsWithAlternatives": 308,
+    "alternativeUrls": 328
   }
 }
