@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T02:20:59Z",
-  "total": 3771,
+  "generatedAt": "2026-12-03T07:13:18Z",
+  "total": 3774,
   "channels": [
     {
       "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -30169,24 +30169,48 @@
       "group": "Entertainment",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/2/24/Zee_One_Logo_2025.png",
       "url": "https://4bc5d2b3.wurl.com/v1/asia_tv_limited_zeeworld_1/ohlscdn_us/V00000001/7200/HLS/playlist.m3u8"
+    },
+    {
+      "name": "BN Channel (720p)",
+      "country": "Indonesia",
+      "tvgId": "BNChannel.id@SD",
+      "group": "News",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/BN_Channel.png/960px-BN_Channel.png",
+      "url": "https://flv.intechmedia.net/live/ch112.m3u8"
+    },
+    {
+      "name": "Surau TV",
+      "country": "Indonesia",
+      "tvgId": "SurauTV.id@SD",
+      "group": "Undefined",
+      "logo": "https://i.imgur.com/CKoxcWL.png",
+      "url": "https://wahyu1ptv.pages.dev/SurauTV-HD.m3u8"
+    },
+    {
+      "name": "ABC News Live 2 (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "ABCNewsLive2.us@SD",
+      "group": "News",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
+      "url": "https://abcnews-livestreams.akamaized.net/out/v1/d2152c41f0834ad585e5157619b5887b/abcn-live-02-cmaf-manifest/abcn-live-02-index.m3u8"
     }
   ],
   "sourceErrors": [],
   "discovery": {
     "maxSourcesPerChannel": 3,
-    "preserved": 3753,
-    "playlistAdded": 18,
+    "preserved": 3771,
+    "playlistAdded": 3,
     "apiAdded": 0,
-    "apiEntries": 18872,
+    "apiEntries": 18798,
     "gistEntries": 229,
     "gistAlternativesAdded": 0,
     "gistNewAdded": 0,
     "gistAmbiguousSkipped": 6,
     "skippedByLimit": 3,
     "skippedCustomHeaders": 0,
-    "channelsWith2Sources": 288,
-    "channelsWith3Sources": 20,
-    "channelsWithAlternatives": 308,
-    "alternativeUrls": 328
+    "channelsWith2Sources": 289,
+    "channelsWith3Sources": 21,
+    "channelsWithAlternatives": 310,
+    "alternativeUrls": 331
   }
 }
