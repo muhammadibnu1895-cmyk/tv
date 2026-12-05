@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T20:48:08Z",
-  "total": 3774,
+  "generatedAt": "2026-12-05T07:41:41Z",
+  "total": 3779,
   "channels": [
     {
       "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -30193,24 +30193,64 @@
       "group": "News",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png",
       "url": "https://abcnews-livestreams.akamaized.net/out/v1/d2152c41f0834ad585e5157619b5887b/abcn-live-02-cmaf-manifest/abcn-live-02-index.m3u8"
+    },
+    {
+      "name": "Adult Swim (1080p) [Not 24/7;Geo-blocked]",
+      "country": "Amerika Serikat",
+      "tvgId": "AdultSwim.us@East",
+      "group": "Entertainment",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/960px-Adult_Swim_2003_logo.svg.png",
+      "url": "https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8"
+    },
+    {
+      "name": "Adult Swim Aqua Teen Hunger Force (1080p) [Geo-blocked]",
+      "country": "Amerika Serikat",
+      "tvgId": "AdultSwimAquaTeenHungerForce.us@SD",
+      "group": "Animation",
+      "logo": "https://i.imgur.com/cvnniFH.png",
+      "url": "https://adultswim-vodlive.cdn.turner.com/live/aqua-teen/stream.m3u8"
+    },
+    {
+      "name": "Comedy Central (United States) (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "ComedyCentral.us@East",
+      "group": "Comedy",
+      "logo": "https://images.pluto.tv/channels/64f8a408bd341e000818fcda/colorLogoPNG.png",
+      "url": "http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8"
+    },
+    {
+      "name": "Discovery Channel (United States) (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "DiscoveryChannel.us@East",
+      "group": "Entertainment",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
+      "url": "http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8"
+    },
+    {
+      "name": "Rahe Nejat TV (720p)",
+      "country": "Amerika Serikat",
+      "tvgId": "RaheNejatTV.us@SD",
+      "group": "Religious",
+      "logo": "",
+      "url": "https://hls.rahenejat.live/hls/stream.m3u8"
     }
   ],
   "sourceErrors": [],
   "discovery": {
     "maxSourcesPerChannel": 3,
     "preserved": 3774,
-    "playlistAdded": 0,
+    "playlistAdded": 5,
     "apiAdded": 0,
-    "apiEntries": 19110,
+    "apiEntries": 19188,
     "gistEntries": 229,
     "gistAlternativesAdded": 0,
     "gistNewAdded": 0,
     "gistAmbiguousSkipped": 6,
     "skippedByLimit": 3,
     "skippedCustomHeaders": 0,
-    "channelsWith2Sources": 289,
+    "channelsWith2Sources": 291,
     "channelsWith3Sources": 21,
-    "channelsWithAlternatives": 310,
-    "alternativeUrls": 331
+    "channelsWithAlternatives": 312,
+    "alternativeUrls": 333
   }
 }
