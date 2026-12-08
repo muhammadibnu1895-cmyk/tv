@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T08:03:54Z",
-  "total": 3804,
+  "generatedAt": "2026-12-08T01:57:33Z",
+  "total": 3809,
   "channels": [
     {
       "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -30433,15 +30433,55 @@
       "group": "Sports",
       "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3838.png",
       "url": "https://zzytv.ddns.net/stream/Sky-Sports-Football-HD.ts"
+    },
+    {
+      "name": "Botflix Kids (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "BotflixKids.us@HD",
+      "group": "Animation;Kids",
+      "logo": "https://botflixkids.com/assets/img/bk-badge-160.webp",
+      "url": "https://hls.botflix.tv/kids/index.m3u8"
+    },
+    {
+      "name": "Botflix News Network (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "BotflixNewsNetwork.us@HD",
+      "group": "News",
+      "logo": "https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp",
+      "url": "https://hls.botflix.tv/bnn/index.m3u8"
+    },
+    {
+      "name": "Pleasant Programming (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "PleasantProgramming.us@HD",
+      "group": "Music;Relax",
+      "logo": "https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp",
+      "url": "https://hls.botflix.tv/pleasant-programming/index.m3u8"
+    },
+    {
+      "name": "VH010 (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "VH010.us@HD",
+      "group": "Music",
+      "logo": "https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp",
+      "url": "https://hls.botflix.tv/vh010/index.m3u8"
+    },
+    {
+      "name": "Clubland TV (576i)",
+      "country": "Inggris",
+      "tvgId": "ClublandTV.uk@SD",
+      "group": "Music",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Clubland_TV_Logo_2022.svg/960px-Clubland_TV_Logo_2022.svg.png",
+      "url": "http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a001"
     }
   ],
   "sourceErrors": [],
   "discovery": {
     "maxSourcesPerChannel": 3,
     "preserved": 3804,
-    "playlistAdded": 0,
+    "playlistAdded": 5,
     "apiAdded": 0,
-    "apiEntries": 19374,
+    "apiEntries": 19052,
     "gistEntries": 229,
     "gistAlternativesAdded": 0,
     "gistNewAdded": 0,
