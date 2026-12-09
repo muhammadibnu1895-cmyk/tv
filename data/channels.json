@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T18:19:35Z",
-  "total": 3809,
+  "generatedAt": "2026-12-09T11:16:19Z",
+  "total": 3812,
   "channels": [
     {
       "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -30473,15 +30473,39 @@
       "group": "Music",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Clubland_TV_Logo_2022.svg/960px-Clubland_TV_Logo_2022.svg.png",
       "url": "http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a001"
+    },
+    {
+      "name": "MaEzer Semay TV (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "MaEzerSemayTV.us@SD",
+      "group": "Religious",
+      "logo": "https://i.imgur.com/RHG9L5h.png",
+      "url": "https://vdo6.instainternet.com:3950/live/uzbtmfpnlive.m3u8"
+    },
+    {
+      "name": "WBC TV (1080p)",
+      "country": "Korea Selatan",
+      "tvgId": "WBCTV.kr@SD",
+      "group": "Undefined",
+      "logo": "https://i.imgur.com/IkFev3L.png",
+      "url": "https://hls.midibus.kinxcdn.com/live/ch_19b36d47/19b81079d4dfc4f7/playlist.m3u8"
+    },
+    {
+      "name": "Mediavision TV (576i)",
+      "country": "India",
+      "tvgId": "MediavisionTV.in@SD",
+      "group": "Undefined",
+      "logo": "https://iptv.mediavisionlive.in/image/Media-Vision-TV.png",
+      "url": "https://iptv.mediavisionlive.in/jalworld/mvtv/playlist.m3u8"
     }
   ],
   "sourceErrors": [],
   "discovery": {
     "maxSourcesPerChannel": 3,
     "preserved": 3809,
-    "playlistAdded": 0,
+    "playlistAdded": 3,
     "apiAdded": 0,
-    "apiEntries": 19052,
+    "apiEntries": 19045,
     "gistEntries": 229,
     "gistAlternativesAdded": 0,
     "gistNewAdded": 0,
