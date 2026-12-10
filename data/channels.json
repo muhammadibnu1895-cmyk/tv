@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T11:16:19Z",
-  "total": 3812,
+  "generatedAt": "2026-12-10T02:58:27Z",
+  "total": 3814,
   "channels": [
     {
       "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -30497,24 +30497,40 @@
       "group": "Undefined",
       "logo": "https://iptv.mediavisionlive.in/image/Media-Vision-TV.png",
       "url": "https://iptv.mediavisionlive.in/jalworld/mvtv/playlist.m3u8"
+    },
+    {
+      "name": "B4U Kadak (576p)",
+      "country": "India",
+      "tvgId": "B4UKadak.in@SD",
+      "group": "Movies",
+      "logo": "https://dtil.tmsimg.com/assets/s142695_ld_h15_aa.png?lock=720x540",
+      "url": "https://cdn.pishow.tv/ott/live/227/master.m3u8"
+    },
+    {
+      "name": "English Club TV",
+      "country": "Inggris",
+      "tvgId": "EnglishClubTV.uk@SD",
+      "group": "Education",
+      "logo": "https://i.imgur.com/9FMvaRK.png",
+      "url": "https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8"
     }
   ],
   "sourceErrors": [],
   "discovery": {
     "maxSourcesPerChannel": 3,
-    "preserved": 3809,
-    "playlistAdded": 3,
+    "preserved": 3812,
+    "playlistAdded": 2,
     "apiAdded": 0,
-    "apiEntries": 19045,
+    "apiEntries": 18916,
     "gistEntries": 229,
     "gistAlternativesAdded": 0,
     "gistNewAdded": 0,
     "gistAmbiguousSkipped": 6,
-    "skippedByLimit": 4,
+    "skippedByLimit": 5,
     "skippedCustomHeaders": 0,
     "channelsWith2Sources": 296,
-    "channelsWith3Sources": 21,
-    "channelsWithAlternatives": 317,
-    "alternativeUrls": 338
+    "channelsWith3Sources": 22,
+    "channelsWithAlternatives": 318,
+    "alternativeUrls": 340
   }
 }
