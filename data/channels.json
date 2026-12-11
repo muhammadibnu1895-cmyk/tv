@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T22:37:17Z",
-  "total": 3814,
+  "generatedAt": "2026-12-11T15:01:07Z",
+  "total": 3821,
   "channels": [
     {
       "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -30513,24 +30513,80 @@
       "group": "Education",
       "logo": "https://i.imgur.com/9FMvaRK.png",
       "url": "https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8"
+    },
+    {
+      "name": "AVI (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "AVI.us@SD",
+      "group": "General",
+      "logo": "https://zplay.cl/LogosV2/AVI_NEW.png",
+      "url": "http://190.60.41.52:25000/play/a05j/index.m3u8"
+    },
+    {
+      "name": "Disney XD (United States) (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "DisneyXD.us@East",
+      "group": "Kids",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/2015_Disney_XD_logo.svg/960px-2015_Disney_XD_logo.svg.png",
+      "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5MjgzNDQ3OTB9"
+    },
+    {
+      "name": "FXM (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "FXM.us@East",
+      "group": "Movies",
+      "logo": "https://cdn1.edgedatg.com/aws/v2/fxnow/Config/video/9416865/8be9fa5d44c8ad685559379159e28ae9/284x160-Q75_8be9fa5d44c8ad685559379159e28ae9.png",
+      "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzODEiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5NV82M182Xzc1XzEzMzkiLCJ0cyI6MTc5NjkzMjYyODYzM30"
+    },
+    {
+      "name": "FXX (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "FXX.us@East",
+      "group": "Entertainment",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/FXX_Logo.svg/960px-FXX_Logo.svg.png",
+      "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIyOTgiLCJjaGFpbiI6InIyIiwiZWdyZXNzSWQiOiIxOTVfNjNfMTlfMjUwXzEzMzkiLCJ0cyI6MTc5NjkzMzAxOTc3NH0"
+    },
+    {
+      "name": "FYI (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "FYI.us@East",
+      "group": "Lifestyle",
+      "logo": "https://i.imgur.com/PggQk7F.png",
+      "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NjUiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjIxN18xODFfOTVfMTMyXzEzMzkiLCJ0cyI6MTc5NjkzMzM0NTkwMH0"
+    },
+    {
+      "name": "Horizons Wild (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "HorizonsWild.us@SD",
+      "group": "Documentary",
+      "logo": "https://neotch.com/wp-content/uploads/2019/11/story1-e1756948119273-720x720.png",
+      "url": "http://190.60.41.52:25000/play/a05m/index.m3u8"
+    },
+    {
+      "name": "Lifetime Movies (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "LifetimeMovies.us@East",
+      "group": "Movies",
+      "logo": "https://i.imgur.com/BWmqYTO.png",
+      "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzODkiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5NV82M18zXzYzXzEzMzkiLCJ0cyI6MTc5NjkzMzY5NTk4MX0"
     }
   ],
   "sourceErrors": [],
   "discovery": {
     "maxSourcesPerChannel": 3,
     "preserved": 3814,
-    "playlistAdded": 0,
+    "playlistAdded": 7,
     "apiAdded": 0,
-    "apiEntries": 18916,
+    "apiEntries": 18944,
     "gistEntries": 229,
     "gistAlternativesAdded": 0,
     "gistNewAdded": 0,
     "gistAmbiguousSkipped": 6,
     "skippedByLimit": 5,
     "skippedCustomHeaders": 0,
-    "channelsWith2Sources": 296,
+    "channelsWith2Sources": 298,
     "channelsWith3Sources": 22,
-    "channelsWithAlternatives": 318,
-    "alternativeUrls": 340
+    "channelsWithAlternatives": 320,
+    "alternativeUrls": 342
   }
 }
