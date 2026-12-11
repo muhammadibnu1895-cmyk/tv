@@ -1,0 +1,31 @@
+name: INU TV DhanyTV isolated audit
+on:
+  push:
+    branches:
+      - test/dhanytv-ott-audit
+    paths:
+      - scripts/audit_dhanytv.py
+      - .github/workflows/inu-tv-dhanytv-audit.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install ffprobe
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Verify syntax and probe small broadcaster-origin sample
+        run: |
+          python3 -m py_compile scripts/audit_dhanytv.py
+          python3 scripts/audit_dhanytv.py --limit 6 --timeout 12
+      - name: Publish sanitized audit artifact (not production)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dhanytv-compatibility-audit
+          path: audit-output/dhanytv-summary.json
+          if-no-files-found: warn
+          retention-days: 7
