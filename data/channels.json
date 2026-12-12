@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T15:01:07Z",
-  "total": 3821,
+  "generatedAt": "2026-12-12T09:31:10Z",
+  "total": 3824,
   "channels": [
     {
       "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -30569,24 +30569,48 @@
       "group": "Movies",
       "logo": "https://i.imgur.com/BWmqYTO.png",
       "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzODkiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5NV82M18zXzYzXzEzMzkiLCJ0cyI6MTc5NjkzMzY5NTk4MX0"
+    },
+    {
+      "name": "CineLatino (720p)",
+      "country": "Amerika Serikat",
+      "tvgId": "CineLatino.mx@SD",
+      "group": "Movies",
+      "logo": "https://i.imgur.com/2V0R0xT.png",
+      "url": "http://168.196.127.137:6001/play/a08o/index.m3u8"
+    },
+    {
+      "name": "Fight Network (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "FightNetwork.ca@SD",
+      "group": "Sports",
+      "logo": "https://i.imgur.com/vlKPZHR.png",
+      "url": "https://d12a2vxqkkh1bo.cloudfront.net/hls/main.m3u8"
+    },
+    {
+      "name": "HLCG-DTV",
+      "country": "Korea Selatan",
+      "tvgId": "HLCGDTV.kr@SD",
+      "group": "General",
+      "logo": "https://i.imgur.com/ABdmZMc.png",
+      "url": "https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8"
     }
   ],
   "sourceErrors": [],
   "discovery": {
     "maxSourcesPerChannel": 3,
-    "preserved": 3814,
-    "playlistAdded": 7,
+    "preserved": 3821,
+    "playlistAdded": 3,
     "apiAdded": 0,
-    "apiEntries": 18944,
+    "apiEntries": 18932,
     "gistEntries": 229,
     "gistAlternativesAdded": 0,
     "gistNewAdded": 0,
     "gistAmbiguousSkipped": 6,
     "skippedByLimit": 5,
     "skippedCustomHeaders": 0,
-    "channelsWith2Sources": 298,
+    "channelsWith2Sources": 299,
     "channelsWith3Sources": 22,
-    "channelsWithAlternatives": 320,
-    "alternativeUrls": 342
+    "channelsWithAlternatives": 321,
+    "alternativeUrls": 343
   }
 }
