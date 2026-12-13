@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T09:31:10Z",
-  "total": 3824,
+  "generatedAt": "2026-12-13T04:23:00Z",
+  "total": 3831,
   "channels": [
     {
       "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -30593,24 +30593,80 @@
       "group": "General",
       "logo": "https://i.imgur.com/ABdmZMc.png",
       "url": "https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8"
+    },
+    {
+      "name": "60 Days In by A&E (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "60DaysInbyAE.us@SD",
+      "group": "Entertainment",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/b/b0/60_Days_In_Title_Image.jpg/250px-60_Days_In_Title_Image.jpg",
+      "url": "https://jmp2.uk/stvp-USBD42000073E"
+    },
+    {
+      "name": "Alkalema TV (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "AlkalemaTV.us@SD",
+      "group": "Religious",
+      "logo": "https://i.imgur.com/dtXLXiI.jpg",
+      "url": "https://ca1.buximedia.com/coa/alkalema/index.m3u8"
+    },
+    {
+      "name": "Uncion TV (United States) (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "UncionTV.us@SD",
+      "group": "Religious",
+      "logo": "https://i.imgur.com/quWwELa.png",
+      "url": "https://edge.enhdtv.com/unciontv/index.m3u8"
+    },
+    {
+      "name": "HLAO-DTV",
+      "country": "Korea Selatan",
+      "tvgId": "HLAODTV.kr@SD",
+      "group": "General",
+      "logo": "https://i.imgur.com/uR0gScb.png",
+      "url": "https://mbccbp.coreit.co.kr/cj_live/myStream.sdp/playlist.m3u8"
+    },
+    {
+      "name": "HLKJ-DTV",
+      "country": "Korea Selatan",
+      "tvgId": "HLKJDTV.kr@SD",
+      "group": "General",
+      "logo": "https://i.imgur.com/iAz0Psw.png",
+      "url": "https://media.jibs.co.kr/stream/1/play.m3u8"
+    },
+    {
+      "name": "B4U Bhojpuri Plus (576p) [Geo-blocked]",
+      "country": "India",
+      "tvgId": "B4UBhojpuri.in@Plus",
+      "group": "Movies",
+      "logo": "https://i.imgur.com/NwOQUDp.png",
+      "url": "https://b4u-bhojpuri.cdn.runn.tv/master.m3u8"
+    },
+    {
+      "name": "DD Punjabi (504p)",
+      "country": "India",
+      "tvgId": "DDPunjabi.in@SD",
+      "group": "Culture",
+      "logo": "https://dtil.tmsimg.com/assets/s142800_ld_h15_aa.png?lock=720x540",
+      "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/da821c24a59d4e57960497aeaca8fb33/index.m3u8"
     }
   ],
   "sourceErrors": [],
   "discovery": {
     "maxSourcesPerChannel": 3,
-    "preserved": 3821,
-    "playlistAdded": 3,
+    "preserved": 3824,
+    "playlistAdded": 7,
     "apiAdded": 0,
-    "apiEntries": 18932,
+    "apiEntries": 18933,
     "gistEntries": 229,
     "gistAlternativesAdded": 0,
     "gistNewAdded": 0,
     "gistAmbiguousSkipped": 6,
     "skippedByLimit": 5,
     "skippedCustomHeaders": 0,
-    "channelsWith2Sources": 299,
-    "channelsWith3Sources": 22,
-    "channelsWithAlternatives": 321,
-    "alternativeUrls": 343
+    "channelsWith2Sources": 301,
+    "channelsWith3Sources": 23,
+    "channelsWithAlternatives": 324,
+    "alternativeUrls": 347
   }
 }
