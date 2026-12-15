@@ -37,3 +37,32 @@ jobs:
           print('Browser and OTT device playback not tested; developer samples only, not production channels.')
           raise SystemExit(bool(result['failed']))
           PY
+      - name: Probe licensed M3U fixture
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import urllib.request, subprocess, json
+          # CC BY 3.0 Big Buck Bunny, Blender Foundation (2008).
+          # https://github.com/hiromot0/itv-test-media/blob/main/SOURCES.md
+          # Low-volume QA only; not a production CDN.
+          base = 'https://hiromot0.github.io/itv-test-media/'
+          allowed = {base+'media/big-buck-bunny/master.m3u8', base+'media/big-buck-bunny/clip.mp4'}
+          with urllib.request.urlopen(base+'playlist.m3u', timeout=20) as response:
+              body = response.read(65537).decode('utf-8-sig')
+          assert len(body) <= 65536 and body.startswith('#EXTM3U')
+          urls = [line.strip() for line in body.splitlines() if line.strip() and not line.strip().startswith('#')]
+          unique = list(dict.fromkeys(urls))
+          assert set(unique) == allowed and len(urls) == 2
+          result = dict(entries=len(urls), duplicates=len(urls)-len(unique), video=0, failed=0, untested=len(unique))
+          for url in unique:
+              try:
+                  p = subprocess.run(['ffprobe','-v','error','-rw_timeout','10000000','-select_streams','v','-show_entries','stream=codec_name','-of','json',url],capture_output=True,timeout=40)
+                  ok = p.returncode == 0 and bool(json.loads(p.stdout).get('streams'))
+              except (subprocess.TimeoutExpired, ValueError):
+                  ok = False
+              result['video' if ok else 'failed'] += 1
+              result['untested'] -= 1
+          print(json.dumps(result))
+          print('M3U fixture only; browser and OTT device playback not tested.')
+          raise SystemExit(bool(result['failed'] or result['untested']))
+          PY
