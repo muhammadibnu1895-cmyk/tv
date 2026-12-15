@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T14:00:12Z",
-  "total": 3831,
+  "generatedAt": "2026-12-15T13:54:10Z",
+  "total": 3832,
   "channels": [
     {
       "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -30649,24 +30649,32 @@
       "group": "Culture",
       "logo": "https://dtil.tmsimg.com/assets/s142800_ld_h15_aa.png?lock=720x540",
       "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/da821c24a59d4e57960497aeaca8fb33/index.m3u8"
+    },
+    {
+      "name": "Smurf TV (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "SmurfTV.us@SD",
+      "group": "Kids",
+      "logo": "https://img.static-ottera.com/prod/tg/linear_channel/thumbnails/widescreen/EJIyYyBMkbW5UntSCAkGp-uLla7Z8KWHvDjyEqoOf3k.jpg",
+      "url": "https://ta-sg1.vidinfra.com/ta-sg1/97bf70b4-9756-4e85-9012-11a984082df0/master.m3u8"
     }
   ],
   "sourceErrors": [],
   "discovery": {
     "maxSourcesPerChannel": 3,
     "preserved": 3831,
-    "playlistAdded": 0,
+    "playlistAdded": 1,
     "apiAdded": 0,
-    "apiEntries": 18950,
+    "apiEntries": 19067,
     "gistEntries": 229,
     "gistAlternativesAdded": 0,
     "gistNewAdded": 0,
     "gistAmbiguousSkipped": 6,
     "skippedByLimit": 5,
     "skippedCustomHeaders": 0,
-    "channelsWith2Sources": 301,
+    "channelsWith2Sources": 302,
     "channelsWith3Sources": 23,
-    "channelsWithAlternatives": 324,
-    "alternativeUrls": 347
+    "channelsWithAlternatives": 325,
+    "alternativeUrls": 348
   }
 }
