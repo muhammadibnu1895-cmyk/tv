@@ -1,0 +1,39 @@
+name: Isolated playlist smoke
+on:
+  push:
+    branches: [qa/playlist-smoke]
+    paths: ['.github/workflows/playlist-test.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Install FFprobe
+        run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg
+      - name: Probe public developer samples only
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import subprocess, json
+          urls = [
+              'https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8',
+              'https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8',
+          ]
+          unique = list(dict.fromkeys(urls))
+          result = dict(entries=len(urls), duplicates=len(urls)-len(unique), video=0, failed=0, untested=len(unique))
+          for i, url in enumerate(unique):
+              try:
+                  p = subprocess.run(['ffprobe','-v','error','-rw_timeout','10000000','-select_streams','v','-show_entries','stream=codec_name','-of','json',url],capture_output=True,timeout=40)
+                  ok = p.returncode == 0 and bool(json.loads(p.stdout).get('streams'))
+              except (subprocess.TimeoutExpired, ValueError):
+                  ok = False
+              result['video' if ok else 'failed'] += 1
+              result['untested'] -= 1
+              print('Sample', i+1, 'video detected' if ok else 'failed')
+          print(json.dumps(result))
+          print('Browser and OTT device playback not tested; developer samples only, not production channels.')
+          raise SystemExit(bool(result['failed']))
+          PY
