@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T13:54:10Z",
-  "total": 3832,
+  "generatedAt": "2026-12-16T08:31:48Z",
+  "total": 3833,
   "channels": [
     {
       "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -30657,15 +30657,23 @@
       "group": "Kids",
       "logo": "https://img.static-ottera.com/prod/tg/linear_channel/thumbnails/widescreen/EJIyYyBMkbW5UntSCAkGp-uLla7Z8KWHvDjyEqoOf3k.jpg",
       "url": "https://ta-sg1.vidinfra.com/ta-sg1/97bf70b4-9756-4e85-9012-11a984082df0/master.m3u8"
+    },
+    {
+      "name": "DMAX (United Kingdom) (576p)",
+      "country": "Inggris",
+      "tvgId": "DMAX.uk@UK",
+      "group": "Lifestyle",
+      "logo": "https://i.imgur.com/CDsoyjN.png",
+      "url": "http://85.237.89.70:9590/uk-s/Dmax/index.m3u8"
     }
   ],
   "sourceErrors": [],
   "discovery": {
     "maxSourcesPerChannel": 3,
-    "preserved": 3831,
+    "preserved": 3832,
     "playlistAdded": 1,
     "apiAdded": 0,
-    "apiEntries": 19067,
+    "apiEntries": 19105,
     "gistEntries": 229,
     "gistAlternativesAdded": 0,
     "gistNewAdded": 0,
