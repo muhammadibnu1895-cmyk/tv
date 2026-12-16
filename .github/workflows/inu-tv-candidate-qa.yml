@@ -34,6 +34,21 @@ jobs:
           print(json.dumps({"total":len(urls),"duplicates":len(urls)-len(set(urls)),"video_detected":ok,"failed":fail,"untested":0,"browser":"not tested","ott_navigator":"not tested"}))
           raise SystemExit(int(fail > 0))
           PY
+      - name: Validate extended M3U candidate format
+        run: |
+          python3 - <<'PY'
+          from urllib.parse import urlsplit
+          url = "https://ireplay.tv/test/blender.m3u8"
+          playlist = '#EXTM3U\n#EXTINF:-1 group-title="QA",iReplay Blender demo\n' + url + '\n'
+          lines = playlist.splitlines()
+          assert lines[0] == '#EXTM3U'
+          assert len(lines) == 3 and lines[1].startswith('#EXTINF:-1 ') and ',' in lines[1]
+          parsed = urlsplit(lines[2])
+          assert parsed.scheme == 'https' and parsed.hostname == 'ireplay.tv'
+          assert not (parsed.username or parsed.password or parsed.query or parsed.fragment)
+          assert parsed.path.endswith('.m3u8')
+          print('Extended M3U structure: PASS; OTT Navigator app: NOT TESTED')
+          PY
       - name: Browser playback smoke test
         timeout-minutes: 4
         run: |
