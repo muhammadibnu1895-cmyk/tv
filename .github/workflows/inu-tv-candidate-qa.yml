@@ -1,0 +1,36 @@
+name: INU TV candidate QA
+on:
+  push:
+    paths:
+      - '.github/workflows/inu-tv-candidate-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Install FFprobe
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Test public HLS candidate only
+        shell: bash
+        run: |
+          # Provider permission and attribution: https://ireplay.tv/blog/hls-streams-examples-streams-continuous-discontinuity-vod2live-test-video-players-app-websites/
+          # Blender Open Movies, Blender Foundation, CC BY. QA only.
+          python3 - <<'PY'
+          import json, subprocess
+          urls = ["https://ireplay.tv/test/blender.m3u8"]
+          ok = fail = 0
+          for url in dict.fromkeys(urls):
+              try:
+                  p = subprocess.run(["ffprobe","-v","error","-rw_timeout","10000000","-show_entries","stream=codec_type,codec_name","-of","json",url],capture_output=True,text=True,timeout=45)
+                  streams = json.loads(p.stdout).get("streams",[])
+                  passed = p.returncode == 0 and any(s.get("codec_type") == "video" for s in streams)
+              except (ValueError, subprocess.TimeoutExpired):
+                  passed = False
+              ok += int(passed)
+              fail += int(not passed)
+          print(json.dumps({"total":len(urls),"duplicates":len(urls)-len(set(urls)),"video_detected":ok,"failed":fail,"untested":0,"browser":"not tested","ott_navigator":"not tested"}))
+          raise SystemExit(int(fail > 0))
+          PY
