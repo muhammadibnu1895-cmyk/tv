@@ -8,7 +8,7 @@ permissions:
   contents: read
 jobs:
   probe:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
       - name: Install FFprobe
@@ -38,7 +38,7 @@ jobs:
         timeout-minutes: 4
         run: |
           npm install --no-save --ignore-scripts playwright@1.51.1 hls.js@1.5.20
-          npx playwright install chromium
+          npx playwright install --with-deps chromium
           node <<'JS'
           const { chromium } = require('playwright');
           (async () => {
@@ -47,7 +47,7 @@ jobs:
               const page = await browser.newPage();
               await page.route('https://qa.invalid/', route => route.fulfill({contentType:'text/html',body:'<video muted playsinline></video>'}));
               await page.goto('https://qa.invalid/');
-              await page.addScriptTag({path:require.resolve('hls.js')});
+              await page.addScriptTag({path:require('path').resolve('node_modules/hls.js/dist/hls.min.js')});
               await page.evaluate(() => {
                 const v = document.querySelector('video');
                 const h = new Hls();
@@ -55,7 +55,7 @@ jobs:
                 h.attachMedia(v);
                 h.on(Hls.Events.MANIFEST_PARSED, () => v.play().catch(() => {}));
               });
-              await page.waitForFunction(() => {const v=document.querySelector('video'); return v.videoWidth>0 && v.currentTime>2 && !v.paused;}, { }, {timeout:60000});
+              await page.waitForFunction(() => {const v=document.querySelector('video'); return v.videoWidth>0 && v.getVideoPlaybackQuality().totalVideoFrames>10 && !v.paused;}, { }, {timeout:60000});
               console.log('Chromium HLS playback: PASS');
             } finally { await browser.close(); }
           })().catch(() => { console.error('Chromium HLS playback: FAIL'); process.exitCode=1; });
