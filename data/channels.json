@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T21:02:16Z",
-  "total": 3833,
+  "generatedAt": "2026-12-17T05:48:41Z",
+  "total": 3847,
   "channels": [
     {
       "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -30665,24 +30665,136 @@
       "group": "Lifestyle",
       "logo": "https://i.imgur.com/CDsoyjN.png",
       "url": "http://85.237.89.70:9590/uk-s/Dmax/index.m3u8"
+    },
+    {
+      "name": "Animal Planet (United Kingdom) (720p)",
+      "country": "Inggris",
+      "tvgId": "AnimalPlanet.uk@SD",
+      "group": "Documentary",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
+      "url": "http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8"
+    },
+    {
+      "name": "Boomerang (United Kingdom) (1080p)",
+      "country": "Inggris",
+      "tvgId": "Boomerang.uk@SD",
+      "group": "Kids",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png",
+      "url": "http://85.237.89.70:9590/uk-s/Boomerang/index.m3u8"
+    },
+    {
+      "name": "Cartoon Network (United Kingdom) (1080p)",
+      "country": "Inggris",
+      "tvgId": "CartoonNetwork.uk@SD",
+      "group": "Animation;Kids",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+      "url": "http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8"
+    },
+    {
+      "name": "Cartoonito (United Kingdom) (576p)",
+      "country": "Inggris",
+      "tvgId": "Cartoonito.uk@SD",
+      "group": "Animation;Kids",
+      "logo": "https://i.imgur.com/B29D2s1.png",
+      "url": "http://85.237.89.70:9590/uk-s/Cartoonito-HD/index.m3u8"
+    },
+    {
+      "name": "Comedy Central (United Kingdom) (720p)",
+      "country": "Inggris",
+      "tvgId": "ComedyCentral.uk@SD",
+      "group": "Comedy",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",
+      "url": "http://85.237.89.70:9590/uk-s/Comedy-Central-HD/index.m3u8"
+    },
+    {
+      "name": "Discovery Channel (United Kingdom) (720p)",
+      "country": "Inggris",
+      "tvgId": "DiscoveryChannel.uk@UK",
+      "group": "Entertainment",
+      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2401.png",
+      "url": "http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8"
+    },
+    {
+      "name": "ITV1 (1080p)",
+      "country": "Inggris",
+      "tvgId": "ITV1.uk@London",
+      "group": "General",
+      "logo": "https://i.imgur.com/xwPekCF.png",
+      "url": "http://85.237.89.70:9590/uk-s/ITV-1/index.m3u8"
+    },
+    {
+      "name": "ITV2 (1080p)",
+      "country": "Inggris",
+      "tvgId": "ITV2.uk@SD",
+      "group": "General",
+      "logo": "https://i.imgur.com/2BpUK0W.png",
+      "url": "http://85.237.89.70:9590/uk-s/ITV-2/index.m3u8"
+    },
+    {
+      "name": "ITV3 (1080p)",
+      "country": "Inggris",
+      "tvgId": "ITV3.uk@SD",
+      "group": "Entertainment",
+      "logo": "https://i.imgur.com/JuyM2z5.png",
+      "url": "http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8"
+    },
+    {
+      "name": "ITV4 (720p)",
+      "country": "Inggris",
+      "tvgId": "ITV4.uk@SD",
+      "group": "General",
+      "logo": "https://i.imgur.com/DYI4IA2.png",
+      "url": "http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8"
+    },
+    {
+      "name": "LuaLua TV (1080p)",
+      "country": "Inggris",
+      "tvgId": "LuaLuaTV.uk@SD",
+      "group": "News",
+      "logo": "https://i.imgur.com/Xoeeogw.png",
+      "url": "http://edge01.cdn.omxx.net/live/ar/bh/xx/lualua/index.m3u8"
+    },
+    {
+      "name": "MTV (United Kingdom) (720p)",
+      "country": "Inggris",
+      "tvgId": "MTV.uk@SD",
+      "group": "Entertainment",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",
+      "url": "http://85.237.89.70:9590/uk-s/MTV-Music/index.m3u8"
+    },
+    {
+      "name": "Nickelodeon (United Kingdom) (1080p)",
+      "country": "Inggris",
+      "tvgId": "Nickelodeon.uk@SD",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/E84jnP8.png",
+      "url": "http://85.237.89.70:9590/uk-s/Nickelodeon/index.m3u8"
+    },
+    {
+      "name": "Sky Kids (720p)",
+      "country": "Inggris",
+      "tvgId": "SkyKids.uk@SD",
+      "group": "Kids",
+      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1147.png",
+      "url": "http://85.237.89.70:9590/uk-s/Sky-Kids-HD/index.m3u8"
     }
   ],
   "sourceErrors": [],
   "discovery": {
     "maxSourcesPerChannel": 3,
     "preserved": 3833,
-    "playlistAdded": 0,
+    "playlistAdded": 14,
     "apiAdded": 0,
-    "apiEntries": 19105,
+    "apiEntries": 19080,
     "gistEntries": 229,
     "gistAlternativesAdded": 0,
     "gistNewAdded": 0,
     "gistAmbiguousSkipped": 6,
     "skippedByLimit": 5,
     "skippedCustomHeaders": 0,
-    "channelsWith2Sources": 302,
+    "channelsWith2Sources": 308,
     "channelsWith3Sources": 23,
-    "channelsWithAlternatives": 325,
-    "alternativeUrls": 348
+    "channelsWithAlternatives": 331,
+    "alternativeUrls": 354
   }
 }
