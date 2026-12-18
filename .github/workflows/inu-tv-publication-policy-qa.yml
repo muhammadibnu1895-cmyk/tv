@@ -1,0 +1,54 @@
+name: INU TV publication policy QA
+on:
+  push:
+    paths:
+      - '.github/workflows/inu-tv-publication-policy-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  policy:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Test isolated fail-closed publication policy
+        run: |
+          python3 - <<'PY'
+          import unittest
+          from urllib.parse import urlsplit
+          import ipaddress
+          # Prototype only: no network, no production writes, no candidate URLs in logs.
+          def eligible(url, approved, video, drm, headers, resolved, redirects_validated):
+              try:
+                  p = urlsplit(url)
+                  if p.scheme != 'https' or not p.hostname or p.username is not None or p.password is not None or p.query or p.fragment or p.port not in (None,443):
+                      return False
+                  if not p.hostname.endswith('.example.org'):
+                      return False
+                  if not p.path.endswith('.m3u8') or '%' in p.path or '..' in p.path:
+                      return False
+                  return bool(approved is True and video is True and drm is False and headers is False and redirects_validated is True and resolved and all(ipaddress.ip_address(a).is_global for a in resolved))
+              except (ValueError, TypeError):
+                  return False
+          class Policy(unittest.TestCase):
+              def test_gate(self):
+                  base = dict(url='https://media.example.org/live.m3u8', approved=True, video=True, drm=False, headers=False, resolved=['8.8.8.8'], redirects_validated=True)
+                  self.assertTrue(eligible(**base))
+                  for change in [
+                      dict(approved=False),dict(video=False),dict(video=None),
+                      dict(drm=True),dict(drm=None),dict(headers=True),
+                      dict(resolved=[]),dict(resolved=['127.0.0.1']),
+                      dict(resolved=['8.8.8.8','10.0.0.1']),
+                      dict(redirects_validated=False),
+                      dict(url='https://user:pass@media.example.org/live.m3u8'),
+                      dict(url='https://media.example.org/live.m3u8?token=fixture'),
+                      dict(url='https://media.example.org/live.m3u8#fixture'),
+                      dict(url='http://media.example.org/live.m3u8'),
+                      dict(url='https://media.example.org:8443/live.m3u8'),
+                      dict(url='https://media.example.org.evil.invalid/live.m3u8'),
+                      dict(url='https://media.example.org/%2e%2e/live.m3u8'),
+                  ]:
+                      with self.subTest(case=list(change)):
+                          self.assertFalse(eligible(**(base | change)))
+          unittest.main()
+          PY
