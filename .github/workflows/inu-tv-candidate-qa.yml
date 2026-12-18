@@ -31,7 +31,10 @@ jobs:
                   passed = False
               ok += int(passed)
               fail += int(not passed)
-          print(json.dumps({"total":len(urls),"duplicates":len(urls)-len(set(urls)),"video_detected":ok,"failed":fail,"untested":0,"browser":"not tested","ott_navigator":"not tested"}))
+          report = {"total":len(urls),"duplicates":len(urls)-len(set(urls)),"video_detected":ok,"failed":fail,"untested":0,"browser":"not tested","ott_navigator":"not tested"}
+          from pathlib import Path
+          Path("candidate-qa-summary.json").write_text(json.dumps(report, indent=2)+"\n")
+          print(json.dumps(report))
           raise SystemExit(int(fail > 0))
           PY
       - name: Validate extended M3U candidate format
@@ -79,3 +82,11 @@ jobs:
             } finally { await browser.close(); }
           })().catch(() => { console.error('Chrome HLS playback: FAIL'); process.exitCode=1; });
           JS
+      - name: Upload sanitized candidate QA report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: candidate-qa-summary
+          path: candidate-qa-summary.json
+          if-no-files-found: warn
+          retention-days: 14
