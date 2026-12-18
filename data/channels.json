@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T22:02:28Z",
-  "total": 3847,
+  "generatedAt": "2026-12-18T05:17:49Z",
+  "total": 3851,
   "channels": [
     {
       "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -30777,24 +30777,56 @@
       "group": "Kids",
       "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1147.png",
       "url": "http://85.237.89.70:9590/uk-s/Sky-Kids-HD/index.m3u8"
+    },
+    {
+      "name": "BritBox Mysteries (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "BritBoxMysteries.us@SD",
+      "group": "Documentary",
+      "logo": "https://i.imgur.com/PJdzoLN.png",
+      "url": "https://linear-796.frequency.stream/mt/vizio/796/hls/master/playlist.m3u8"
+    },
+    {
+      "name": "Cold Case Files (1080p) [Geo-blocked]",
+      "country": "Amerika Serikat",
+      "tvgId": "ColdCaseFiles.us@SD",
+      "group": "Series",
+      "logo": "https://i.imgur.com/mowSfj6.png",
+      "url": "https://pb-ab2qxzv3xf291.akamaized.net/Cold_Case_Files.m3u8"
+    },
+    {
+      "name": "Dog the Bounty Hunter (720p)",
+      "country": "Amerika Serikat",
+      "tvgId": "DogtheBountyHunter.us@US",
+      "group": "Series",
+      "logo": "https://i.imgur.com/lMICupK.png",
+      "url": "https://jmp2.uk/plu-6540fee72cf13100085d5a18.m3u8"
+    },
+    {
+      "name": "Ebony TV by Lionsgate (1080p) [Geo-blocked]",
+      "country": "Amerika Serikat",
+      "tvgId": "EbonyTVbyLionsgate.us@SD",
+      "group": "Movies;Series",
+      "logo": "https://provider-static.plex.tv/epg/cms/production/234d5377-ab07-41bf-acd6-34c17c1c051a/EbonyTV_Plex_Logo_Light_1500x1000.png",
+      "url": "https://pb-6csswagmy4nat.akamaized.net/Ebony_TV_by_Lionsgate.m3u8"
     }
   ],
   "sourceErrors": [],
   "discovery": {
     "maxSourcesPerChannel": 3,
     "preserved": 3847,
-    "playlistAdded": 0,
+    "playlistAdded": 4,
     "apiAdded": 0,
-    "apiEntries": 19080,
+    "apiEntries": 19071,
     "gistEntries": 229,
     "gistAlternativesAdded": 0,
     "gistNewAdded": 0,
     "gistAmbiguousSkipped": 6,
     "skippedByLimit": 5,
     "skippedCustomHeaders": 0,
-    "channelsWith2Sources": 308,
+    "channelsWith2Sources": 312,
     "channelsWith3Sources": 23,
-    "channelsWithAlternatives": 331,
-    "alternativeUrls": 354
+    "channelsWithAlternatives": 335,
+    "alternativeUrls": 358
   }
 }
