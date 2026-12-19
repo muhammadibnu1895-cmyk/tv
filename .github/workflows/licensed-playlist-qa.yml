@@ -1,0 +1,46 @@
+name: Licensed playlist isolated QA
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/licensed-playlist-qa.yml'
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Install FFprobe
+        run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg
+      - name: Validate licensed test fixtures only
+        shell: python
+        run: |
+          import json, subprocess, urllib.request
+          base = "https://hiromot0.github.io/itv-test-media/"
+          # Big Buck Bunny (c) 2008 Blender Foundation, CC BY 3.0.
+          # Provenance: https://github.com/hiromot0/itv-test-media/blob/main/SOURCES.md
+          # Low-volume VOD test only; never publish to production.
+          expected = {base+"media/big-buck-bunny/"+p for p in ("master.m3u8","clip.mp4","clip.mkv")}
+          urls = []
+          for filename in ("playlist.m3u","fallback.m3u"):
+              with urllib.request.urlopen(base+filename, timeout=20) as response:
+                  lines = response.read(65536).decode().splitlines()
+              assert lines[0].startswith("#EXTM3U")
+              entries = [line.strip() for line in lines if line.strip() and not line.startswith("#")]
+              assert all(line in expected for line in entries), "Unexpected fixture URL"
+              assert sum(line.startswith("#EXTINF:") for line in lines) == len(entries)
+              urls.extend(entries)
+          assert set(urls) == expected and len(urls) == len(expected)
+          ok = 0
+          for url in urls:
+              try:
+                  p = subprocess.run(["ffprobe","-v","error","-rw_timeout","15000000","-show_entries","stream=codec_type,codec_name","-of","json",url],capture_output=True,text=True,timeout=35)
+                  streams = json.loads(p.stdout or "{}").get("streams",[])
+                  passed = p.returncode == 0 and any(s.get("codec_type") == "video" for s in streams)
+              except (ValueError, OSError, subprocess.TimeoutExpired):
+                  passed = False
+              ok += int(passed)
+              print(json.dumps({"fixture":url.rsplit("/",1)[-1],"video_detected":passed}))
+          print(json.dumps({"total":len(urls),"duplicates":len(urls)-len(set(urls)),"ok":ok,"fail":len(urls)-ok,"untested":0,"browser_playback":"not tested","ott_navigator":"not tested"}))
+          assert ok == len(urls)
