@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T21:57:14Z",
-  "total": 3851,
+  "generatedAt": "2026-12-19T05:07:37Z",
+  "total": 3861,
   "channels": [
     {
       "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -30809,24 +30809,104 @@
       "group": "Movies;Series",
       "logo": "https://provider-static.plex.tv/epg/cms/production/234d5377-ab07-41bf-acd6-34c17c1c051a/EbonyTV_Plex_Logo_Light_1500x1000.png",
       "url": "https://pb-6csswagmy4nat.akamaized.net/Ebony_TV_by_Lionsgate.m3u8"
+    },
+    {
+      "name": "Daystar TV Espanol (720p)",
+      "country": "Amerika Serikat",
+      "tvgId": "DaystarTVEspanol.us@SD",
+      "group": "Religious",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Daystar_(2008%E2%80%93present)_unmodified_logo.svg/960px-Daystar_(2008%E2%80%93present)_unmodified_logo.svg.png",
+      "url": "https://live-mcl.cdn01.net/smarttv/64wj6m6d8/playlist.m3u8"
+    },
+    {
+      "name": "National Geographic Wild (United States) (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "NationalGeographicWild.us@East",
+      "group": "Documentary",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
+      "url": "http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8"
+    },
+    {
+      "name": "PBS KCET",
+      "country": "Amerika Serikat",
+      "tvgId": "PBS.us@KCET",
+      "group": "Education",
+      "logo": "https://i.imgur.com/8c8isLj.png",
+      "url": "https://kcetdt.lls.pbs.org/kcetdt-hls_720p.m3u8"
+    },
+    {
+      "name": "World Channel KOCE-TV",
+      "country": "Amerika Serikat",
+      "tvgId": "WorldChannel.us@KOCETV",
+      "group": "Education",
+      "logo": "https://worldchannel.org/static/images/logo-world-channel.png",
+      "url": "https://world.lls.pbs.org/index_720p.m3u8"
+    },
+    {
+      "name": "Disney International HD (1080p)",
+      "country": "India",
+      "tvgId": "DisneyInternationalHD.in@SD",
+      "group": "Kids",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DISNEY_INTERNATIONAL_HD/images/LOGO_HD/image.png",
+      "url": "http://58.147.140.106:8000/play/a0bi/index.m3u8"
+    },
+    {
+      "name": "BBC News UK HD (720p)",
+      "country": "Inggris",
+      "tvgId": "BBCNews.uk@UKHD",
+      "group": "News",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BBC_NEWS/images/LOGO_HD/image.png",
+      "url": "https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8"
+    },
+    {
+      "name": "New Media TV (720p)",
+      "country": "Inggris",
+      "tvgId": "NewMediaTV.uk@SD",
+      "group": "Religious",
+      "logo": "https://i.imgur.com/oKPQX1q.png",
+      "url": "https://cdn3.wowza.com/5/L1Uzd2FrbVlLRG1W/live/smil:nmtvuk.smil/playlist.m3u8"
+    },
+    {
+      "name": "PBC (720p)",
+      "country": "Inggris",
+      "tvgId": "PBC.uk@SD",
+      "group": "Religious",
+      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/10000/10000/skychb1011.png",
+      "url": "https://144.21.55.147/live/pbc/index.m3u8"
+    },
+    {
+      "name": "Revelation TV (720p)",
+      "country": "Inggris",
+      "tvgId": "RevelationTV.uk@SD",
+      "group": "Religious",
+      "logo": "https://i.imgur.com/j5VwGmL.png",
+      "url": "https://stream.mdc.akamaized.net/live/20260615/ngrp:revelationtvhd.stream_web/playlist.m3u8"
+    },
+    {
+      "name": "Together TV [Geo-blocked]",
+      "country": "Inggris",
+      "tvgId": "TogetherTV.uk@SD",
+      "group": "Undefined",
+      "logo": "https://i.imgur.com/wf62HhM.png",
+      "url": "https://d1uw9hvdgmm030.cloudfront.net/v1/master/8a60d8d801256399c3819ed2744d4bbee0de11a6/TTV_Website_Desktop/0c33ef5f1fd4407db5f78d488a6718cf/index.m3u8"
     }
   ],
   "sourceErrors": [],
   "discovery": {
     "maxSourcesPerChannel": 3,
     "preserved": 3851,
-    "playlistAdded": 0,
+    "playlistAdded": 10,
     "apiAdded": 0,
-    "apiEntries": 19071,
+    "apiEntries": 19019,
     "gistEntries": 229,
     "gistAlternativesAdded": 0,
     "gistNewAdded": 0,
     "gistAmbiguousSkipped": 6,
     "skippedByLimit": 5,
     "skippedCustomHeaders": 0,
-    "channelsWith2Sources": 312,
+    "channelsWith2Sources": 315,
     "channelsWith3Sources": 23,
-    "channelsWithAlternatives": 335,
-    "alternativeUrls": 358
+    "channelsWithAlternatives": 338,
+    "alternativeUrls": 361
   }
 }
