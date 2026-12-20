@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T21:15:01Z",
-  "total": 3861,
+  "generatedAt": "2026-12-20T04:56:23Z",
+  "total": 3873,
   "channels": [
     {
       "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -30889,24 +30889,120 @@
       "group": "Undefined",
       "logo": "https://i.imgur.com/wf62HhM.png",
       "url": "https://d1uw9hvdgmm030.cloudfront.net/v1/master/8a60d8d801256399c3819ed2744d4bbee0de11a6/TTV_Website_Desktop/0c33ef5f1fd4407db5f78d488a6718cf/index.m3u8"
+    },
+    {
+      "name": "ACC Network (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "ACCNetwork.us@SD",
+      "group": "Sports",
+      "logo": "https://i.imgur.com/TpCkbkT.png",
+      "url": "http://23.237.104.106:8080/USA_ACCN/index.m3u8"
+    },
+    {
+      "name": "BBC America (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "BBCAmerica.us@East",
+      "group": "Entertainment",
+      "logo": "https://imgx.fubo.tv/station_logos/bbc-america_c.png",
+      "url": "http://23.237.104.106:8080/USA_BBC_AMERICA/index.m3u8"
+    },
+    {
+      "name": "Discovery Science (United States) (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "DiscoveryScience.us@SD",
+      "group": "Science",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png",
+      "url": "http://23.237.104.106:8080/USA_SCIENCE/index.m3u8"
+    },
+    {
+      "name": "Disney Junior (United States) (720p) [Not 24/7]",
+      "country": "Amerika Serikat",
+      "tvgId": "DisneyJunior.us@East",
+      "group": "Kids",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/960px-2024_Disney_Jr._Logo.svg.png",
+      "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NTIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTQ4Njc4ODI0MDR9"
+    },
+    {
+      "name": "ESPN (United States) (720p) [Geo-blocked]",
+      "country": "Amerika Serikat",
+      "tvgId": "ESPN.us@SD",
+      "group": "Sports",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
+      "url": "http://212.5.144.156:8080/espn/index.m3u8"
+    },
+    {
+      "name": "ESPN Deportes (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "ESPNDeportes.us@SD",
+      "group": "Sports",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/ESPN_Deportes.svg/960px-ESPN_Deportes.svg.png",
+      "url": "http://168.228.194.242:48002/play/a0of/index.m3u8"
+    },
+    {
+      "name": "Laff (576p)",
+      "country": "Amerika Serikat",
+      "tvgId": "Laff.us@SD",
+      "group": "Comedy",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/LAFF_logo.png/960px-LAFF_logo.png",
+      "url": "https://tvsen3.aynaott.com/UC6a8nsf/index.m3u8"
+    },
+    {
+      "name": "Nickelodeon (United States) (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "Nickelodeon.us@East",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/E84jnP8.png",
+      "url": "http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8"
+    },
+    {
+      "name": "RT en Espanol (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "RTenEspanol.ru@SD",
+      "group": "News",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/960px-Russia-today-logo.svg.png",
+      "url": "http://168.196.127.137:6001/play/a0a9/index.m3u8"
+    },
+    {
+      "name": "Willow (720p)",
+      "country": "Amerika Serikat",
+      "tvgId": "Willow.us@SD",
+      "group": "Sports",
+      "logo": "https://cricket.willow.tv/_nuxt/img/willow_blue_logo.362ed8e.png",
+      "url": "https://tvsen5.aynaott.com/willowhd/index.m3u8"
+    },
+    {
+      "name": "Discovery Science (India) (576p)",
+      "country": "India",
+      "tvgId": "DiscoveryScience.in@SD",
+      "group": "Science",
+      "logo": "https://dtil.tmsimg.com/assets/s159107_ld_h15_aa.png?lock=720x540",
+      "url": "http://edge01.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8"
+    },
+    {
+      "name": "Duna World HD (1080p)",
+      "country": "Australia",
+      "tvgId": "DunaWorld.hu@HD",
+      "group": "General",
+      "logo": "https://i.imgur.com/uOBQJZS.png",
+      "url": "http://edge01.cdn.omxx.net/live/hu/hu/unit/duna_world/index.m3u8"
     }
   ],
   "sourceErrors": [],
   "discovery": {
     "maxSourcesPerChannel": 3,
     "preserved": 3861,
-    "playlistAdded": 0,
+    "playlistAdded": 12,
     "apiAdded": 0,
-    "apiEntries": 19019,
+    "apiEntries": 18969,
     "gistEntries": 229,
     "gistAlternativesAdded": 0,
     "gistNewAdded": 0,
     "gistAmbiguousSkipped": 6,
     "skippedByLimit": 5,
     "skippedCustomHeaders": 0,
-    "channelsWith2Sources": 315,
-    "channelsWith3Sources": 23,
-    "channelsWithAlternatives": 338,
-    "alternativeUrls": 361
+    "channelsWith2Sources": 318,
+    "channelsWith3Sources": 25,
+    "channelsWithAlternatives": 343,
+    "alternativeUrls": 368
   }
 }
