@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T12:10:41Z",
-  "total": 3873,
+  "generatedAt": "2026-12-20T17:19:31Z",
+  "total": 3879,
   "channels": [
     {
       "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -30985,24 +30985,72 @@
       "group": "General",
       "logo": "https://i.imgur.com/uOBQJZS.png",
       "url": "http://edge01.cdn.omxx.net/live/hu/hu/unit/duna_world/index.m3u8"
+    },
+    {
+      "name": "Disney Channel (United States) (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "DisneyChannel.us@East",
+      "group": "Kids",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/2024_Disney_Channel_text_logo.svg/960px-2024_Disney_Channel_text_logo.svg.png",
+      "url": "http://edge01.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8"
+    },
+    {
+      "name": "Disney XD (United States) (720p)",
+      "country": "Amerika Serikat",
+      "tvgId": "DisneyXD.us@East",
+      "group": "Kids",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/2015_Disney_XD_logo.svg/960px-2015_Disney_XD_logo.svg.png",
+      "url": "http://edge01.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8"
+    },
+    {
+      "name": "FX (United States) (720p)",
+      "country": "Amerika Serikat",
+      "tvgId": "FX.us@East",
+      "group": "Entertainment",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png",
+      "url": "http://23.237.104.27:8080/USA_FX/index.m3u8"
+    },
+    {
+      "name": "STAR RADIO SHOW TV (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "STARRADIOSHOWTV.us@HD",
+      "group": "Entertainment;Music",
+      "logo": "https://cbox.im/i/kE0Bz.png",
+      "url": "https://novacasthd.com/hls/straradioshowtv/index.m3u8"
+    },
+    {
+      "name": "Starz (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "Starz.us@East",
+      "group": "Movies",
+      "logo": "https://i.imgur.com/N7oSm4d.png",
+      "url": "http://23.237.104.27:8080/USA_STARZ/index.m3u8"
+    },
+    {
+      "name": "TCM (United States) (720p)",
+      "country": "Amerika Serikat",
+      "tvgId": "TCM.us@East",
+      "group": "Classic;Movies",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png",
+      "url": "http://edge01.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8"
     }
   ],
   "sourceErrors": [],
   "discovery": {
     "maxSourcesPerChannel": 3,
     "preserved": 3873,
-    "playlistAdded": 0,
+    "playlistAdded": 6,
     "apiAdded": 0,
-    "apiEntries": 18969,
+    "apiEntries": 18982,
     "gistEntries": 229,
     "gistAlternativesAdded": 0,
     "gistNewAdded": 0,
     "gistAmbiguousSkipped": 6,
     "skippedByLimit": 5,
     "skippedCustomHeaders": 0,
-    "channelsWith2Sources": 318,
-    "channelsWith3Sources": 25,
-    "channelsWithAlternatives": 343,
-    "alternativeUrls": 368
+    "channelsWith2Sources": 320,
+    "channelsWith3Sources": 26,
+    "channelsWithAlternatives": 346,
+    "alternativeUrls": 372
   }
 }
