@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T21:34:23Z",
-  "total": 3879,
+  "generatedAt": "2026-12-21T05:36:08Z",
+  "total": 3910,
   "channels": [
     {
       "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -31033,24 +31033,272 @@
       "group": "Classic;Movies",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png",
       "url": "http://edge01.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8"
+    },
+    {
+      "name": "American Heroes Channel (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "AmericanHeroesChannel.us@SD",
+      "group": "Documentary",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/American_Heroes_Channel_logo.svg/960px-American_Heroes_Channel_logo.svg.png",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/american_heroes_channel_hd/index.m3u8"
+    },
+    {
+      "name": "BET (United States) (720p)",
+      "country": "Amerika Serikat",
+      "tvgId": "BET.us@East",
+      "group": "Entertainment",
+      "logo": "https://i.imgur.com/copIbc9.png",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/bet_hd/index.m3u8"
+    },
+    {
+      "name": "ESPN 2 (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "ESPN2.us@SD",
+      "group": "Sports",
+      "logo": "https://i.imgur.com/00tsvjE.png",
+      "url": "http://23.237.104.27:8080/USA_ESPN2/index.m3u8"
+    },
+    {
+      "name": "ESPN (United States) (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "ESPN.us@SD",
+      "group": "Sports",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
+      "url": "http://23.237.104.27:8080/USA_ESPN1/index.m3u8"
+    },
+    {
+      "name": "ESPNU (720p)",
+      "country": "Amerika Serikat",
+      "tvgId": "ESPNU.us@SD",
+      "group": "Sports",
+      "logo": "https://i.imgur.com/HiBrysh.png",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/espnu/index.m3u8"
+    },
+    {
+      "name": "Fox (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "Fox.us@East",
+      "group": "General",
+      "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
+      "url": "http://23.237.104.27:8080/USA_FOX/index.m3u8"
+    },
+    {
+      "name": "Fox Sports 2 (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "FoxSports2.us@HD",
+      "group": "Sports",
+      "logo": "https://imgx.fubo.tv/station_logos/fs2_c.png",
+      "url": "http://23.237.104.27:8080/USA_FS1/index.m3u8"
+    },
+    {
+      "name": "Freeform (480p)",
+      "country": "Amerika Serikat",
+      "tvgId": "Freeform.us@East",
+      "group": "Family",
+      "logo": "https://i.ibb.co/qYtLJt8Q/IMG-2280.png",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/freeform/index.m3u8"
+    },
+    {
+      "name": "FXX (720p)",
+      "country": "Amerika Serikat",
+      "tvgId": "FXX.us@East",
+      "group": "Entertainment",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/FXX_Logo.svg/960px-FXX_Logo.svg.png",
+      "url": "http://23.237.104.27:8080/USA_FXX/index.m3u8"
+    },
+    {
+      "name": "Hallmark Channel (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "HallmarkChannel.us@East",
+      "group": "Family",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Hallmark_Channel.svg/960px-Hallmark_Channel.svg.png",
+      "url": "http://23.237.104.27:8080/USA_HALLMARK/index.m3u8"
+    },
+    {
+      "name": "HBO Comedy (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "HBOComedy.us@East",
+      "group": "Comedy",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/HBO_Comedy_%282014%29.svg/960px-HBO_Comedy_%282014%29.svg.png",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/hbo_comedy/index.m3u8"
+    },
+    {
+      "name": "Joel Osteen Network (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "JoelOsteenNetwork.us@HD",
+      "group": "Religious",
+      "logo": "https://www.tablotv.com/wp-content/uploads/2025/05/Osteen_black.png",
+      "url": "https://linear-860.frequency.stream/mt/vizio/860/hls/master/playlist.m3u8"
+    },
+    {
+      "name": "Lifetime Movies (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "LifetimeMovies.us@East",
+      "group": "Movies",
+      "logo": "https://i.imgur.com/BWmqYTO.png",
+      "url": "http://23.237.104.27:8080/USA_LMN/index.m3u8"
+    },
+    {
+      "name": "NESN (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "NESN.us@SD",
+      "group": "Sports",
+      "logo": "https://i.imgur.com/Lv1bUG5.png",
+      "url": "http://23.237.104.106:8080/USA_NESN/index.m3u8"
+    },
+    {
+      "name": "NFL Network (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "NFLNetwork.us@SD",
+      "group": "Sports",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png",
+      "url": "http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8"
+    },
+    {
+      "name": "Nick Jr. (United States) (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "NickJr.us@East",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/KT4tdQs.png",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/nick_jr/index.m3u8"
+    },
+    {
+      "name": "Oxygen True Crime (720p)",
+      "country": "Amerika Serikat",
+      "tvgId": "OxygenTrueCrime.us@East",
+      "group": "Documentary",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Oxygen_TV_%282017_Logo%29.svg/960px-Oxygen_TV_%282017_Logo%29.svg.png",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/oxygen/index.m3u8"
+    },
+    {
+      "name": "Reelz (720p)",
+      "country": "Amerika Serikat",
+      "tvgId": "Reelz.us@SD",
+      "group": "Documentary",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Reelz.svg/960px-Reelz.svg.png",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/reelz/index.m3u8"
+    },
+    {
+      "name": "Showtime 2 (480p)",
+      "country": "Amerika Serikat",
+      "tvgId": "Showtime2.us@East",
+      "group": "Movies;Series",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Showtime_2.svg/960px-Showtime_2.svg.png",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/showtime_2/index.m3u8"
+    },
+    {
+      "name": "Showtime Showcase (480p)",
+      "country": "Amerika Serikat",
+      "tvgId": "ShowtimeShowcase.us@East",
+      "group": "Movies",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Showtime_Showcase.svg/960px-Showtime_Showcase.svg.png",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/showtime_showcase/index.m3u8"
+    },
+    {
+      "name": "Starz Edge (480p)",
+      "country": "Amerika Serikat",
+      "tvgId": "StarzEdge.us@East",
+      "group": "Movies",
+      "logo": "https://i.imgur.com/MvH3Cz2.png",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/starz_edge/index.m3u8"
+    },
+    {
+      "name": "Starz Encore (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "StarzEncore.us@East",
+      "group": "Movies",
+      "logo": "https://i.imgur.com/5ieoKO1.png",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/starz_encore/index.m3u8"
+    },
+    {
+      "name": "Sundance TV (1080p) [Not 24/7]",
+      "country": "Amerika Serikat",
+      "tvgId": "SundanceTV.us@East",
+      "group": "Movies",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/2/20/Sundance_TV_Logo.png",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/sundance_hd/index.m3u8"
+    },
+    {
+      "name": "The Movie Channel (720p)",
+      "country": "Amerika Serikat",
+      "tvgId": "TheMovieChannel.us@East",
+      "group": "Movies",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/The_Movie_Channel.svg/960px-The_Movie_Channel.svg.png",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/the_movie_channel/index.m3u8"
+    },
+    {
+      "name": "TLC (United States) (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "TLC.us@East",
+      "group": "Lifestyle",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/tlc/index.m3u8"
+    },
+    {
+      "name": "Willow Sports (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "WillowSports.us@SD",
+      "group": "Sports",
+      "logo": "https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png",
+      "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8"
+    },
+    {
+      "name": "Cinema One (720p)",
+      "country": "Filipina",
+      "tvgId": "CinemaOne.ph@SD",
+      "group": "Movies",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/6/6d/Cinema_One_2013_logo.svg/960px-Cinema_One_2013_logo.svg.png",
+      "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/c1/index.m3u8"
+    },
+    {
+      "name": "ETV Music (1080p)",
+      "country": "India",
+      "tvgId": "ETVMusic.in@SD",
+      "group": "Music",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/ETVMusic12.png",
+      "url": "https://cc-szivnms4rlah6.akamaized.net/WWBI/Amagi/ETV_Music_IN/playlist.m3u8"
+    },
+    {
+      "name": "India TV Aap Ki Adalat (1080p) [Geo-blocked]",
+      "country": "India",
+      "tvgId": "IndiaTVAapKiAdalat.in@HD",
+      "group": "Documentary;News",
+      "logo": "https://play-lh.googleusercontent.com/2IlBX3IQHna8g4g-56vwGWb14K38spcviIh3i7uJCJ32ydfhcKZdOsacgijPkPeerEA",
+      "url": "https://amg01550-amg01550c6-samsung-in-4679.playouts.now.amagi.tv/playlist/amg01550-indiatvfast-indiatvakasamsung-samsungin/playlist.m3u8"
+    },
+    {
+      "name": "Nick Jr. (United Kingdom) (1080p)",
+      "country": "Inggris",
+      "tvgId": "NickJr.uk@SD",
+      "group": "Kids",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",
+      "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/nick_jr/index.m3u8"
+    },
+    {
+      "name": "Nick Jr. Too (540p)",
+      "country": "Inggris",
+      "tvgId": "NickJrToo.uk@SD",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/Fa9Nqt9.png",
+      "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/nick_jr_too/index.m3u8"
     }
   ],
   "sourceErrors": [],
   "discovery": {
     "maxSourcesPerChannel": 3,
     "preserved": 3879,
-    "playlistAdded": 0,
+    "playlistAdded": 31,
     "apiAdded": 0,
-    "apiEntries": 18982,
+    "apiEntries": 19042,
     "gistEntries": 229,
     "gistAlternativesAdded": 0,
     "gistNewAdded": 0,
     "gistAmbiguousSkipped": 6,
-    "skippedByLimit": 5,
+    "skippedByLimit": 7,
     "skippedCustomHeaders": 0,
     "channelsWith2Sources": 320,
-    "channelsWith3Sources": 26,
-    "channelsWithAlternatives": 346,
-    "alternativeUrls": 372
+    "channelsWith3Sources": 32,
+    "channelsWithAlternatives": 352,
+    "alternativeUrls": 384
   }
 }
