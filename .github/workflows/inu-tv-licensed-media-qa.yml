@@ -16,22 +16,28 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y ffmpeg
           python3 - <<'PY'
-          import json, subprocess, tempfile
+          import json, subprocess, tempfile, re
           from pathlib import Path
-          # Full film, CC BY 3.0, retain entire credits.
+          # CC BY 3.0; full-film publication requires entire credits.
           # https://durian.blender.org/sharing/
-          url = 'https://download.blender.org/demo/movies/Sintel.2010.1080p.mkv'
+          url = 'https://gstreamer.freedesktop.org/media/sintel_trailer-480p.mp4'
+          # Trailer only, QA fixture; not eligible for production promotion.
+          # Attribution: Blender Foundation | durian.blender.org
+          http = subprocess.run(['curl','-sS','-I','--max-time','20',url],capture_output=True,text=True)
+          print('HTTP diagnostic:', http.returncode, [line for line in http.stdout.splitlines() if re.match(r'(?i)^(HTTP/|content-type:|content-length:|accept-ranges:|access-control-allow-origin:)',line)])
           with tempfile.TemporaryDirectory() as tmp:
               p = Path(tmp) / 'candidate.m3u'
-              p.write_text('#EXTM3U\n#EXTINF:-1 group-title="Open Movies",Sintel - Blender Foundation (CC BY 3.0)\n' + url + '\n')
+              p.write_text('#EXTM3U\n#EXTINF:-1 group-title="Open Movies",Sintel trailer QA - Blender Foundation (CC BY 3.0)\n' + url + '\n')
               entries = [s for s in p.read_text().splitlines() if s and not s.startswith('#')]
               assert entries == [url]
               try:
                   result = subprocess.run(['ffprobe','-v','error','-rw_timeout','15000000','-protocol_whitelist','https,tls,tcp,crypto','-show_entries','stream=codec_type,codec_name','-of','json',url],capture_output=True,text=True,timeout=60)
+                  print('FFprobe exit:', result.returncode, 'diagnostic:', re.sub(r'https?://\S+', '[URL]', result.stderr)[:1500])
                   streams = json.loads(result.stdout).get('streams',[]) if result.returncode == 0 else []
-              except (subprocess.TimeoutExpired, ValueError):
+              except (subprocess.TimeoutExpired, ValueError) as exc:
+                  print('Probe exception:', type(exc).__name__)
                   streams = []
               ok = any(s.get('codec_type') == 'video' for s in streams)
-              print(json.dumps(dict(candidates=1,duplicates=0,video_detected=int(ok),failed=int(not ok),untested=0,browser='not tested; MKV support varies',ott_navigator='not tested',publication='blocked pending playback validation',streams=streams)))
+              print(json.dumps(dict(candidates=1,duplicates=0,video_detected=int(ok),failed=int(not ok),untested=0,browser='not tested; MP4 codec and CORS checks required',ott_navigator='not tested',publication='QA trailer only; no production promotion',streams=streams)))
               assert ok, 'Candidate video not detected'
           PY
