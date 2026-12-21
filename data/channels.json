@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T05:36:08Z",
-  "total": 3910,
+  "generatedAt": "2026-12-21T15:12:08Z",
+  "total": 3911,
   "channels": [
     {
       "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -31281,15 +31281,23 @@
       "group": "Kids",
       "logo": "https://i.imgur.com/Fa9Nqt9.png",
       "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/nick_jr_too/index.m3u8"
+    },
+    {
+      "name": "FanDuel TV (720p)",
+      "country": "Amerika Serikat",
+      "tvgId": "FanDuelTV.us@SD",
+      "group": "Sports",
+      "logo": "https://i.imgur.com/YPHrFU0.png",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/fox_sports_racing/index.m3u8"
     }
   ],
   "sourceErrors": [],
   "discovery": {
     "maxSourcesPerChannel": 3,
-    "preserved": 3879,
-    "playlistAdded": 31,
+    "preserved": 3910,
+    "playlistAdded": 1,
     "apiAdded": 0,
-    "apiEntries": 19042,
+    "apiEntries": 19053,
     "gistEntries": 229,
     "gistAlternativesAdded": 0,
     "gistNewAdded": 0,
