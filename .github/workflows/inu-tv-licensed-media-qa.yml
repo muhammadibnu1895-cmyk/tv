@@ -1,0 +1,37 @@
+name: INU TV licensed media QA
+on:
+  push:
+    paths:
+      - '.github/workflows/inu-tv-licensed-media-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  candidate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Probe fixed public licensed candidate without production writes
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+          python3 - <<'PY'
+          import json, subprocess, tempfile
+          from pathlib import Path
+          # Full film, CC BY 3.0, retain entire credits.
+          # https://durian.blender.org/sharing/
+          url = 'https://download.blender.org/demo/movies/Sintel.2010.1080p.mkv'
+          with tempfile.TemporaryDirectory() as tmp:
+              p = Path(tmp) / 'candidate.m3u'
+              p.write_text('#EXTM3U\n#EXTINF:-1 group-title="Open Movies",Sintel - Blender Foundation (CC BY 3.0)\n' + url + '\n')
+              entries = [s for s in p.read_text().splitlines() if s and not s.startswith('#')]
+              assert entries == [url]
+              try:
+                  result = subprocess.run(['ffprobe','-v','error','-rw_timeout','15000000','-protocol_whitelist','https,tls,tcp,crypto','-show_entries','stream=codec_type,codec_name','-of','json',url],capture_output=True,text=True,timeout=60)
+                  streams = json.loads(result.stdout).get('streams',[]) if result.returncode == 0 else []
+              except (subprocess.TimeoutExpired, ValueError):
+                  streams = []
+              ok = any(s.get('codec_type') == 'video' for s in streams)
+              print(json.dumps(dict(candidates=1,duplicates=0,video_detected=int(ok),failed=int(not ok),untested=0,browser='not tested; MKV support varies',ott_navigator='not tested',publication='blocked pending playback validation',streams=streams)))
+              assert ok, 'Candidate video not detected'
+          PY
