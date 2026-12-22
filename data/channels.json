@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T00:31:38Z",
-  "total": 3915,
+  "generatedAt": "2026-12-22T13:57:21Z",
+  "total": 3919,
   "channels": [
     {
       "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -31321,24 +31321,56 @@
       "group": "General",
       "logo": "https://i.imgur.com/uOBQJZS.png",
       "url": "http://edge02.cdn.omxx.net/live/hu/hu/unit/duna_world/index.m3u8"
+    },
+    {
+      "name": "Big Ten Network (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "BigTenNetwork.us@SD",
+      "group": "Sports",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/3/39/Big_Ten_Network_Logo.svg/960px-Big_Ten_Network_Logo.svg.png",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/big_ten_network/index.m3u8"
+    },
+    {
+      "name": "CMT (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "CMT.us@East",
+      "group": "Music",
+      "logo": "https://i.imgur.com/S7DOpdY.png",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/cmt/index.m3u8"
+    },
+    {
+      "name": "ION TV (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "IONTV.us@East",
+      "group": "Entertainment",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Ion_logo.svg/960px-Ion_logo.svg.png",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/ion_tv/index.m3u8"
+    },
+    {
+      "name": "SYFY (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "SYFY.us@East",
+      "group": "Movies;Series",
+      "logo": "https://i.imgur.com/4fMWhUE.png",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/syfy/index.m3u8"
     }
   ],
   "sourceErrors": [],
   "discovery": {
     "maxSourcesPerChannel": 3,
-    "preserved": 3911,
+    "preserved": 3915,
     "playlistAdded": 4,
     "apiAdded": 0,
-    "apiEntries": 19053,
+    "apiEntries": 19075,
     "gistEntries": 229,
     "gistAlternativesAdded": 0,
     "gistNewAdded": 0,
     "gistAmbiguousSkipped": 6,
     "skippedByLimit": 8,
     "skippedCustomHeaders": 0,
-    "channelsWith2Sources": 318,
-    "channelsWith3Sources": 35,
-    "channelsWithAlternatives": 353,
-    "alternativeUrls": 388
+    "channelsWith2Sources": 320,
+    "channelsWith3Sources": 36,
+    "channelsWithAlternatives": 356,
+    "alternativeUrls": 392
   }
 }
