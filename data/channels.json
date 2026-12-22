@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T15:12:08Z",
-  "total": 3911,
+  "generatedAt": "2026-12-22T00:31:38Z",
+  "total": 3915,
   "channels": [
     {
       "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -31289,24 +31289,56 @@
       "group": "Sports",
       "logo": "https://i.imgur.com/YPHrFU0.png",
       "url": "http://edge02.cdn.omxx.net/live/en/us/unit/fox_sports_racing/index.m3u8"
+    },
+    {
+      "name": "Disney Channel (United States) (720p)",
+      "country": "Amerika Serikat",
+      "tvgId": "DisneyChannel.us@East",
+      "group": "Kids",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/2024_Disney_Channel_text_logo.svg/960px-2024_Disney_Channel_text_logo.svg.png",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8"
+    },
+    {
+      "name": "TCM (United States) (720p)",
+      "country": "Amerika Serikat",
+      "tvgId": "TCM.us@East",
+      "group": "Classic;Movies",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8"
+    },
+    {
+      "name": "Discovery Science (India) (1080p)",
+      "country": "India",
+      "tvgId": "DiscoveryScience.in@SD",
+      "group": "Science",
+      "logo": "https://dtil.tmsimg.com/assets/s159107_ld_h15_aa.png?lock=720x540",
+      "url": "http://edge02.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8"
+    },
+    {
+      "name": "Duna World HD (1080p)",
+      "country": "Australia",
+      "tvgId": "DunaWorld.hu@HD",
+      "group": "General",
+      "logo": "https://i.imgur.com/uOBQJZS.png",
+      "url": "http://edge02.cdn.omxx.net/live/hu/hu/unit/duna_world/index.m3u8"
     }
   ],
   "sourceErrors": [],
   "discovery": {
     "maxSourcesPerChannel": 3,
-    "preserved": 3910,
-    "playlistAdded": 1,
+    "preserved": 3911,
+    "playlistAdded": 4,
     "apiAdded": 0,
     "apiEntries": 19053,
     "gistEntries": 229,
     "gistAlternativesAdded": 0,
     "gistNewAdded": 0,
     "gistAmbiguousSkipped": 6,
-    "skippedByLimit": 7,
+    "skippedByLimit": 8,
     "skippedCustomHeaders": 0,
-    "channelsWith2Sources": 320,
-    "channelsWith3Sources": 32,
-    "channelsWithAlternatives": 352,
-    "alternativeUrls": 384
+    "channelsWith2Sources": 318,
+    "channelsWith3Sources": 35,
+    "channelsWithAlternatives": 353,
+    "alternativeUrls": 388
   }
 }
