@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T05:57:48Z",
-  "total": 3936,
+  "generatedAt": "2026-12-23T13:44:44Z",
+  "total": 3938,
   "channels": [
     {
       "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -31489,24 +31489,40 @@
       "group": "News",
       "logo": "https://i.imgur.com/Xoeeogw.png",
       "url": "http://edge02.cdn.omxx.net/live/ar/bh/xx/lualua/index.m3u8"
+    },
+    {
+      "name": "Discovery Channel (India) (576p)",
+      "country": "India",
+      "tvgId": "DiscoveryChannel.in@SD",
+      "group": "Entertainment",
+      "logo": "https://dtil.tmsimg.com/assets/GNLZZGG002E9L1W.png?lock=720x540",
+      "url": "http://45.251.32.131:8096/DISCOVERY_CHANNEL/index.m3u8"
+    },
+    {
+      "name": "Discovery Channel (India) HD (1080p)",
+      "country": "India",
+      "tvgId": "DiscoveryChannel.in@HD",
+      "group": "Entertainment",
+      "logo": "https://dtil.tmsimg.com/assets/s159106_ld_h15_aa.png?lock=720x540",
+      "url": "http://45.251.32.131:8096/DISCOVERY_HD/index.m3u8"
     }
   ],
   "sourceErrors": [],
   "discovery": {
     "maxSourcesPerChannel": 3,
-    "preserved": 3919,
-    "playlistAdded": 17,
+    "preserved": 3936,
+    "playlistAdded": 2,
     "apiAdded": 0,
-    "apiEntries": 18773,
+    "apiEntries": 18730,
     "gistEntries": 229,
     "gistAlternativesAdded": 0,
     "gistNewAdded": 0,
     "gistAmbiguousSkipped": 6,
     "skippedByLimit": 8,
     "skippedCustomHeaders": 0,
-    "channelsWith2Sources": 337,
+    "channelsWith2Sources": 338,
     "channelsWith3Sources": 36,
-    "channelsWithAlternatives": 373,
-    "alternativeUrls": 409
+    "channelsWithAlternatives": 374,
+    "alternativeUrls": 410
   }
 }
