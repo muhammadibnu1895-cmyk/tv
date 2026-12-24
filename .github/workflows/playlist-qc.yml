@@ -56,13 +56,26 @@ jobs:
               with urllib.request.urlopen(req, timeout=25) as response:
                   assert response.headers.get('Access-Control-Allow-Origin') == '*'
                   return response.read(limit)
-          manifest = fetch(url, 1048576).decode()
-          assert manifest.startswith('#EXTM3U')
+          # Follow video variants before checking media-level tags.
+          for depth in range(5):
+              manifest = fetch(url, 1048576).decode()
+              assert manifest.startswith('#EXTM3U')
+              lines = [line.strip() for line in manifest.splitlines() if line.strip()]
+              variants = [lines[i+1] for i, line in enumerate(lines[:-1])
+                          if line.startswith('#EXT-X-STREAM-INF:') and 'avc1' in line and not lines[i+1].startswith('#')]
+              if not variants:
+                  break
+              url = urllib.parse.urljoin(url, variants[0])
+          else:
+              raise AssertionError('Too many nested playlists')
+          assert '#EXTINF:' in manifest, 'Expected media playlist'
           init = re.search(r'#EXT-X-MAP:.*?URI="([^"]+)"', manifest)
-          assert init, 'Missing fMP4 init'
-          segments = [line.strip() for line in manifest.splitlines() if line.strip() and not line.startswith('#')]
+          segments = [line for line in lines if not line.startswith('#')]
           assert segments
-          for uri in (init.group(1), segments[-1]):
-              assert fetch(urllib.parse.urljoin(url, uri), 4096)
-          print('Init and media segment CORS passed; browser playback not tested')
+          if init:
+              assert fetch(urllib.parse.urljoin(url, init.group(1)), 4096)
+          else:
+              assert urllib.parse.urlsplit(segments[-1]).path.endswith('.ts'), 'Missing init for non-TS media'
+          assert fetch(urllib.parse.urljoin(url, segments[-1]), 4096)
+          print('Media CORS passed; init checked when fMP4; browser playback not tested')
           PY
