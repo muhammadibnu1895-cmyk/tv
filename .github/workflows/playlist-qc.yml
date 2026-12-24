@@ -80,14 +80,14 @@ jobs:
           print('Media CORS passed; init checked when fMP4; browser playback not tested')
           PY
 
-      - name: Browser playback smoke (Chromium and Firefox)
+      - name: Browser playback smoke (Google Chrome and Firefox)
         run: |
           set -eu
           d=$(mktemp -d)
           cd "$d"
           npm init -y >/dev/null
           npm install --save-exact playwright@1.51.1 hls.js@1.6.2
-          npx playwright install --with-deps chromium firefox
+          npx playwright install --with-deps chrome firefox
           cat > smoke.cjs <<'JS'
           const { chromium, firefox } = require('playwright');
           const http = require('node:http');
@@ -105,13 +105,14 @@ jobs:
             await new Promise(resolve => server.listen(0,'127.0.0.1',resolve));
             try {
               for (const [name, engine] of Object.entries({chromium,firefox})) {
-                const browser = await engine.launch({headless:true});
+                const browser = await engine.launch(name === 'chromium' ? {headless:true, channel:'chrome'} : {headless:true});
                 try {
                   const page = await browser.newPage();
                   await page.goto('http://127.0.0.1:'+server.address().port);
                   await page.evaluate(() => {
                     const v = document.querySelector('video');
                     if (!Hls.isSupported()) throw Error('MSE/HLS unsupported');
+                    if (!MediaSource.isTypeSupported('video/mp4; codecs="avc1.64002a"')) throw Error('H.264 High profile MSE unsupported');
                     const h = new Hls();
                     window.qcError = null;
                     h.on(Hls.Events.ERROR, (_, data) => { if(data.fatal) window.qcError = data.type+':'+data.details; });
@@ -124,7 +125,7 @@ jobs:
                     const v = document.querySelector('video');
                     return v.videoWidth > 0 && v.currentTime > 2 && v.readyState >= 2;
                   }, null, {timeout:90000});
-                  console.log(name + ': video playback advanced');
+                  console.log((name === 'chromium' ? 'Google Chrome' : name) + ': video playback advanced');
                 } finally { await browser.close(); }
               }
             } finally { server.close(); }
