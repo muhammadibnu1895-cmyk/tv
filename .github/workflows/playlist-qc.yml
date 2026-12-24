@@ -44,3 +44,25 @@ jobs:
           timeout 75 ffprobe -v error -rw_timeout 15000000 -select_streams v:0 -show_entries stream=codec_name -of csv=p=0 "$url" > "$d/probe"
           grep -q h264 "$d/probe"
           echo 'External demo: tested=1 video_detected=1 manifest_cors=pass; browser and OTT playback not tested'
+
+      - name: External media segment and init CORS
+        run: |
+          python3 - <<'PY'
+          import urllib.request, urllib.parse, re
+          url = 'https://ireplay.tv/test/hd_blender.m3u8'
+          def fetch(u, limit):
+              assert urllib.parse.urlsplit(u).scheme == 'https'
+              req = urllib.request.Request(u, headers={'Origin': 'https://example.org'})
+              with urllib.request.urlopen(req, timeout=25) as response:
+                  assert response.headers.get('Access-Control-Allow-Origin') == '*'
+                  return response.read(limit)
+          manifest = fetch(url, 1048576).decode()
+          assert manifest.startswith('#EXTM3U')
+          init = re.search(r'#EXT-X-MAP:.*?URI="([^"]+)"', manifest)
+          assert init, 'Missing fMP4 init'
+          segments = [line.strip() for line in manifest.splitlines() if line.strip() and not line.startswith('#')]
+          assert segments
+          for uri in (init.group(1), segments[-1]):
+              assert fetch(urllib.parse.urljoin(url, uri), 4096)
+          print('Init and media segment CORS passed; browser playback not tested')
+          PY
