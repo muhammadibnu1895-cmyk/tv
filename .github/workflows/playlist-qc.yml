@@ -32,3 +32,15 @@ jobs:
           print(json.dumps({'catalog_urls': len(urls), 'duplicate_urls': duplicates, 'synthetic_video_detected': 1, 'external_candidates_tested': 0}))
           assert duplicates == 0
           PY
+      - name: Authorized external HLS smoke test (demo only)
+        run: |
+          set -eu
+          # Source and attribution: https://ireplay.tv/blog/hls-streams-examples-streams-continuous-discontinuity-vod2live-test-video-players-app-websites/
+          url=https://ireplay.tv/test/hd_blender.m3u8
+          d=$(mktemp -d)
+          curl -fsS --max-time 25 -H 'Origin: https://example.org' -D "$d/headers" "$url" -o "$d/manifest"
+          grep -q '^#EXTM3U' "$d/manifest"
+          grep -Eiq '^access-control-allow-origin: *\*' "$d/headers"
+          timeout 75 ffprobe -v error -rw_timeout 15000000 -select_streams v:0 -show_entries stream=codec_name -of csv=p=0 "$url" > "$d/probe"
+          grep -q h264 "$d/probe"
+          echo 'External demo: tested=1 video_detected=1 manifest_cors=pass; browser and OTT playback not tested'
