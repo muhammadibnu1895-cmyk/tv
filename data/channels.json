@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T13:42:52Z",
+  "generatedAt": "2026-12-25T22:51:33Z",
   "total": 3966,
   "channels": [
     {
@@ -31734,8 +31734,8 @@
   "sourceErrors": [],
   "discovery": {
     "maxSourcesPerChannel": 3,
-    "preserved": 3964,
-    "playlistAdded": 2,
+    "preserved": 3966,
+    "playlistAdded": 0,
     "apiAdded": 0,
     "apiEntries": 18735,
     "gistEntries": 229,
