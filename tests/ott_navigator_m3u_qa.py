@@ -3,7 +3,6 @@
 import json
 import pathlib
 import re
-import sys
 from urllib.parse import urlsplit
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
@@ -29,8 +28,8 @@ for index, channel in enumerate(channels, 1):
     lines.append(f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-logo="{logo}" group-title="{group}",{safe_name}')
     lines.append(url)
 
-m3u = "\\n".join(lines) + "\\n"
-assert m3u.startswith("#EXTM3U\\n")
+m3u = "\n".join(lines) + "\n"
+assert m3u.startswith("#EXTM3U\n")
 assert len(seen) == len(channels)
 assert sum(1 for line in m3u.splitlines() if line.startswith("#EXTINF:")) == len(channels)
 assert sum(1 for line in m3u.splitlines() if line.startswith(("http://", "https://"))) == len(channels)
