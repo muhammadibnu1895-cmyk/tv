@@ -33,7 +33,7 @@ jobs:
           grep -q 'libx264' "$d/encoders.txt"
           ffmpeg -hide_banner -y -loglevel warning -f lavfi -i testsrc2=size=320x180:rate=25 -t 2 -an -c:v libx264 -threads 1 -preset ultrafast -pix_fmt yuv420p -g 25 -sc_threshold 0 -f hls -hls_time 1 -hls_list_size 0 -hls_segment_filename "$d/segment%03d.ts" "$d/test.m3u8" 2>&1 | tee "$d/ffmpeg.log"
           test -s "$d/test.m3u8"
-          codec="$(ffprobe -v error -select_streams v:0 -show_entries stream=codec_name -of csv=p=0 "$d/test.m3u8" | sort -u)"
+          codec="$(ffprobe -v error -select_streams v:0 -show_entries stream=codec_name -of csv=p=0 "$d/test.m3u8" | awk 'NF' | sort -u)"
           test "$codec" = "h264"
           echo "synthetic_hls_video_detected=1 codec=$codec"
       - name: Confirm production files remain unchanged
