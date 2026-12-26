@@ -53,9 +53,11 @@ jobs:
           after = {str(p): hashlib.sha256(p.read_bytes()).hexdigest() for p in (catalog_path, scan_path)}
           assert before == after, "production JSON changed during QA"
           PY
-      - name: Generate isolated synthetic HLS fixture and validate M3U
+      - name: Install FFmpeg and generate isolated synthetic HLS fixture
         run: |
           set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
           mkdir -p "$RUNNER_TEMP/inu-tv-hls"
           ffmpeg -hide_banner -loglevel error \
             -f lavfi -i 'testsrc2=size=320x180:rate=25' \
