@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T22:51:33Z",
-  "total": 3966,
+  "generatedAt": "2026-12-26T05:50:10Z",
+  "total": 3969,
   "channels": [
     {
       "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -31729,24 +31729,48 @@
       "group": "Lifestyle",
       "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TLC/images/LOGO_HD/image.png",
       "url": "http://45.251.32.131:8096/TLC_HD/index.m3u8"
+    },
+    {
+      "name": "The Weather Channel (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "TheWeatherChannel.us@SD",
+      "group": "Weather",
+      "logo": "https://i.imgur.com/PIaNjfa.png",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/cw_hd/index.m3u8"
+    },
+    {
+      "name": "Balle Balle HD (1080p)",
+      "country": "India",
+      "tvgId": "BalleBalle.in@HD",
+      "group": "Music",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Balle_Balle_TV.png",
+      "url": "https://mcncdndigital.com/BalleBalle/livestream/playlist.m3u8"
+    },
+    {
+      "name": "NDTV India (1080p)",
+      "country": "India",
+      "tvgId": "NDTVIndia.in@SD",
+      "group": "News",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_INDIA/images/LOGO_HD/image.png",
+      "url": "http://edge02.cdn.omxx.net/live/in/in/unit/ndtv_india/index.m3u8"
     }
   ],
   "sourceErrors": [],
   "discovery": {
     "maxSourcesPerChannel": 3,
     "preserved": 3966,
-    "playlistAdded": 0,
+    "playlistAdded": 3,
     "apiAdded": 0,
-    "apiEntries": 18735,
+    "apiEntries": 18740,
     "gistEntries": 229,
     "gistAlternativesAdded": 0,
     "gistNewAdded": 0,
     "gistAmbiguousSkipped": 6,
     "skippedByLimit": 8,
     "skippedCustomHeaders": 0,
-    "channelsWith2Sources": 352,
-    "channelsWith3Sources": 37,
-    "channelsWithAlternatives": 389,
-    "alternativeUrls": 426
+    "channelsWith2Sources": 351,
+    "channelsWith3Sources": 39,
+    "channelsWithAlternatives": 390,
+    "alternativeUrls": 429
   }
 }
