@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T05:50:10Z",
-  "total": 3969,
+  "generatedAt": "2026-12-26T12:58:43Z",
+  "total": 3970,
   "channels": [
     {
       "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -31753,15 +31753,23 @@
       "group": "News",
       "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_INDIA/images/LOGO_HD/image.png",
       "url": "http://edge02.cdn.omxx.net/live/in/in/unit/ndtv_india/index.m3u8"
+    },
+    {
+      "name": "BabyTV (576p)",
+      "country": "Inggris",
+      "tvgId": "BabyTV.uk@UK",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/4BDJ5FT.png",
+      "url": "http://85.237.89.70:9590/uk-s/Baby-TV/index.m3u8"
     }
   ],
   "sourceErrors": [],
   "discovery": {
     "maxSourcesPerChannel": 3,
-    "preserved": 3966,
-    "playlistAdded": 3,
+    "preserved": 3969,
+    "playlistAdded": 1,
     "apiAdded": 0,
-    "apiEntries": 18740,
+    "apiEntries": 18759,
     "gistEntries": 229,
     "gistAlternativesAdded": 0,
     "gistNewAdded": 0,
