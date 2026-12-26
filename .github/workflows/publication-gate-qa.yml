@@ -1,0 +1,21 @@
+name: INU TV publication gate isolated QA
+on:
+  pull_request:
+    paths:
+      - 'scripts/publication_gate.py'
+      - '.github/workflows/publication-gate-qa.yml'
+  push:
+    branches: [qa/publication-gate-isolated]
+    paths:
+      - 'scripts/publication_gate.py'
+      - '.github/workflows/publication-gate-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  publication-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate fail-closed publication policy
+        run: python3 scripts/publication_gate.py --self-test
