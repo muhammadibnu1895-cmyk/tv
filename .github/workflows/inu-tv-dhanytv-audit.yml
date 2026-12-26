@@ -27,5 +27,5 @@ jobs:
         with:
           name: dhanytv-compatibility-audit
           path: audit-output/dhanytv-summary.json
-          if-no-files-found: warn
-          retention-days: 7
+          if-no-files-found: error
+          retention-days: 30
