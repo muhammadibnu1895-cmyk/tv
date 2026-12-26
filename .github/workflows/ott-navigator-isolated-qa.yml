@@ -1,0 +1,32 @@
+name: OTT Navigator isolated M3U QA
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - qa/ott-navigator-m3u-isolated
+    paths:
+      - '.github/workflows/ott-navigator-isolated-qa.yml'
+      - 'tests/ott_navigator_m3u_qa.py'
+permissions:
+  contents: read
+jobs:
+  m3u-structure-and-synthetic-hls:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate production catalog as an OTT Navigator M3U provider
+        run: python3 tests/ott_navigator_m3u_qa.py
+      - name: Build and probe a synthetic HLS fixture
+        run: |
+          set -eu
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          d="$(mktemp -d)"
+          ffmpeg -v error -f lavfi -i testsrc2=size=320x180:rate=25 -t 4 -c:v libx264 -pix_fmt yuv420p -f hls -hls_time 2 "$d/test.m3u8"
+          codec="$(ffprobe -v error -select_streams v:0 -show_entries stream=codec_name -of csv=p=0 "$d/test.m3u8")"
+          test "$codec" = "h264"
+          echo "synthetic_hls_video_detected=1 codec=$codec"
+      - name: Confirm production files remain unchanged
+        run: |
+          git diff --exit-code -- index.html data/channels.json data/scan-results.json
