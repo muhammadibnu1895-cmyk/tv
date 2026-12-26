@@ -1,0 +1,97 @@
+name: INU TV catalog and OTT regression QA
+on:
+  push:
+    paths:
+      - '.github/workflows/inu-tv-catalog-regression-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate production catalog and scan accounting (read-only)
+        run: |
+          python3 - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+          catalog_path = Path("data/channels.json")
+          scan_path = Path("data/scan-results.json")
+          before = {str(p): hashlib.sha256(p.read_bytes()).hexdigest() for p in (catalog_path, scan_path)}
+          catalog = json.loads(catalog_path.read_text())
+          scan = json.loads(scan_path.read_text())
+          channels = catalog.get("channels", [])
+          urls = [c.get("url") for c in channels]
+          assert all(isinstance(u, str) and u.startswith(("http://", "https://")) for u in urls)
+          duplicates = len(urls) - len(set(urls))
+          assert duplicates == 0, f"duplicate URLs: {duplicates}"
+          total = len(channels)
+          results = scan.get("results", {})
+          tested = sum(u in results for u in urls)
+          ok = sum(u in results and results[u].get("status") == "ok" for u in urls)
+          failed = sum(u in results and results[u].get("status") == "fail" for u in urls)
+          untested = total - tested
+          assert scan.get("total") == total
+          assert scan.get("tested") == tested
+          assert scan.get("ok") == ok
+          assert scan.get("fail") == failed
+          assert scan.get("untested") == untested
+          assert tested == ok + failed
+          report = {
+            "catalog_generated_at": catalog.get("generatedAt"),
+            "scan_generated_at": scan.get("generatedAt"),
+            "channels": total, "unique_urls": len(set(urls)),
+            "duplicate_urls": duplicates, "tested": tested,
+            "video_detected": ok, "failed": failed, "untested": untested,
+            "test_method": scan.get("testMethod"),
+            "production_files_read_only": True
+          }
+          print(json.dumps(report, indent=2))
+          Path("catalog-regression-summary.json").write_text(json.dumps(report, indent=2) + "\n")
+          after = {str(p): hashlib.sha256(p.read_bytes()).hexdigest() for p in (catalog_path, scan_path)}
+          assert before == after, "production JSON changed during QA"
+          PY
+      - name: Generate isolated synthetic HLS fixture and validate M3U
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/inu-tv-hls"
+          ffmpeg -hide_banner -loglevel error \
+            -f lavfi -i 'testsrc2=size=320x180:rate=25' \
+            -f lavfi -i 'sine=frequency=1000:sample_rate=48000' \
+            -t 6 -c:v libx264 -preset ultrafast -pix_fmt yuv420p \
+            -c:a aac -f hls -hls_time 2 -hls_list_size 0 \
+            "$RUNNER_TEMP/inu-tv-hls/fixture.m3u8"
+          cat > "$RUNNER_TEMP/inu-tv-hls/fixture.m3u" <<EOF
+          #EXTM3U
+          #EXTINF:-1 tvg-id="INU.QA.SYNTHETIC" group-title="QA",INU synthetic HLS fixture
+          $RUNNER_TEMP/inu-tv-hls/fixture.m3u8
+          EOF
+          python3 - "$RUNNER_TEMP/inu-tv-hls/fixture.m3u" <<'PY'
+          import sys
+          from pathlib import Path
+          lines = [x.strip() for x in Path(sys.argv[1]).read_text().splitlines() if x.strip()]
+          assert lines[0] == "#EXTM3U"
+          assert len(lines) == 3 and lines[1].startswith("#EXTINF:")
+          assert Path(lines[2]).is_file()
+          print("OTT Navigator M3U structure: PASS (synthetic QA only)")
+          PY
+          ffprobe -v error -show_entries stream=codec_type,codec_name \
+            -of json "$RUNNER_TEMP/inu-tv-hls/fixture.m3u8" > "$RUNNER_TEMP/inu-tv-hls/probe.json"
+          python3 - "$RUNNER_TEMP/inu-tv-hls/probe.json" <<'PY'
+          import json, sys
+          data = json.load(open(sys.argv[1]))
+          streams = data.get("streams", [])
+          assert any(s.get("codec_type") == "video" for s in streams), streams
+          assert any(s.get("codec_type") == "audio" for s in streams), streams
+          print(json.dumps({"ffprobe": "PASS", "streams": streams}, indent=2))
+          PY
+      - name: Upload sanitized QA summary
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: inu-tv-catalog-regression
+          path: catalog-regression-summary.json
+          if-no-files-found: warn
+          retention-days: 14
