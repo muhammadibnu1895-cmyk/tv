@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T05:41:03Z",
-  "total": 3978,
+  "generatedAt": "2026-12-27T13:12:04Z",
+  "total": 3982,
   "channels": [
     {
       "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -31825,24 +31825,56 @@
       "group": "Religious",
       "logo": "https://i.imgur.com/4kU1VNx.png",
       "url": "https://hlspackager.akamaized.net/live/DB/KICC_TV/HLS/KICC_TV.m3u8"
+    },
+    {
+      "name": "BabyFirst Spanish (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "BabyFirst.us@Spanish",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/WxLHBwu.png",
+      "url": "http://186.33.57.100:8000/play/a1i2/index.m3u8"
+    },
+    {
+      "name": "CineLatino (720p)",
+      "country": "Amerika Serikat",
+      "tvgId": "CineLatino.mx@SD",
+      "group": "Movies",
+      "logo": "https://i.imgur.com/2V0R0xT.png",
+      "url": "http://200.115.120.1:8000/play/ca129/index.m3u8"
+    },
+    {
+      "name": "RT en Espanol (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "RTenEspanol.ru@SD",
+      "group": "News",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/960px-Russia-today-logo.svg.png",
+      "url": "https://cloud.odysee.live/content/9f638b94d11d879726ae55dd5a0923621b96a45b/master.m3u8"
+    },
+    {
+      "name": "Semillitas TV (576p)",
+      "country": "Amerika Serikat",
+      "tvgId": "SemillitasTV.us@SD",
+      "group": "Undefined",
+      "logo": "https://i.imgur.com/u3yujUd.png",
+      "url": "http://45.5.117.99:8000/play/a0g3/index.m3u8"
     }
   ],
   "sourceErrors": [],
   "discovery": {
     "maxSourcesPerChannel": 3,
-    "preserved": 3970,
-    "playlistAdded": 8,
+    "preserved": 3978,
+    "playlistAdded": 4,
     "apiAdded": 0,
-    "apiEntries": 18774,
+    "apiEntries": 18686,
     "gistEntries": 229,
     "gistAlternativesAdded": 0,
     "gistNewAdded": 0,
     "gistAmbiguousSkipped": 6,
     "skippedByLimit": 8,
     "skippedCustomHeaders": 0,
-    "channelsWith2Sources": 351,
-    "channelsWith3Sources": 40,
-    "channelsWithAlternatives": 391,
-    "alternativeUrls": 431
+    "channelsWith2Sources": 353,
+    "channelsWith3Sources": 41,
+    "channelsWithAlternatives": 394,
+    "alternativeUrls": 435
   }
 }
