@@ -87,10 +87,18 @@ jobs:
                   const timer = setTimeout(()=>reject(new Error('No decoded video frame')),20000);
                   v.addEventListener('timeupdate',()=>{ if(v.currentTime>0.25 && v.videoWidth>0){clearTimeout(timer);resolve();} },{once:false});
                 });
+                const decoded = {playback:'PASS',videoWidth:v.videoWidth,currentTime:v.currentTime};
+                if (!(decoded.videoWidth > 0 && decoded.currentTime > 0.25)) {
+                  throw new Error('Decoded frame assertion failed: ' + JSON.stringify(decoded));
+                }
                 h.destroy();
-                return {playback:'PASS',videoWidth:v.videoWidth,currentTime:v.currentTime};
+                return decoded;
               });
               console.log(JSON.stringify(result));
+              const fs = require('fs');
+              const summary = JSON.parse(fs.readFileSync('open-media-qa-summary.json','utf8'));
+              summary.browser = result;
+              fs.writeFileSync('open-media-qa-summary.json', JSON.stringify(summary,null,2)+'\\n');
             } finally { await browser.close(); }
           })().catch(e => { console.error('Chrome HLS playback FAIL:', String(e.message).slice(0,300)); process.exit(1); });
           JS
