@@ -1,0 +1,104 @@
+name: INU TV open-media playlist QA
+on:
+  push:
+    paths:
+      - 'playlists/open-media.m3u'
+      - '.github/workflows/open-media-playlist-qa.yml'
+  pull_request:
+    paths:
+      - 'playlists/open-media.m3u'
+      - '.github/workflows/open-media-playlist-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: open-media-playlist-qa-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  playlist:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install FFprobe
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+      - name: Validate the committed M3U and probe its exact stream
+        id: validate
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, subprocess
+          p = pathlib.Path('playlists/open-media.m3u')
+          text = p.read_text(encoding='utf-8')
+          lines = [x.strip() for x in text.splitlines() if x.strip()]
+          assert lines[0] == '#EXTM3U', 'Missing M3U header'
+          urls = [x for x in lines if not x.startswith('#')]
+          assert len(urls) == 1 and len(set(urls)) == 1, 'Expected exactly one unique media URL'
+          url = urls[0]
+          from urllib.parse import urlsplit
+          u = urlsplit(url)
+          assert u.scheme == 'https' and u.hostname == 'ireplay.tv'
+          assert u.path == '/test/blender.m3u8' and not u.username and not u.password and not u.query and not u.fragment
+          assert any('group-title="Open Media"' in x for x in lines if x.startswith('#EXTINF:'))
+          assert any('ireplay.tv/blog/' in x for x in lines if x.startswith('# Source and attribution:'))
+          assert any('Creative Commons Attribution' in x for x in lines)
+          r = subprocess.run(['ffprobe','-v','error','-rw_timeout','20000000','-analyzeduration','5000000','-probesize','2000000','-show_entries','stream=codec_type,codec_name','-of','json',url],capture_output=True,text=True,timeout=45)
+          streams = json.loads(r.stdout).get('streams', []) if r.returncode == 0 else []
+          video = [s for s in streams if s.get('codec_type') == 'video']
+          report = {'playlist_entries':len(urls),'duplicates':len(urls)-len(set(urls)),'video_detected':len(video),'failed':int(not bool(video)),'untested':0,'codecs':[s.get('codec_name') for s in video],'browser':'pending','ott_navigator':'not tested on physical Android device'}
+          pathlib.Path('open-media-qa-summary.json').write_text(json.dumps(report,indent=2)+'\n')
+          print(json.dumps(report))
+          if not video:
+              print('FFprobe diagnostic:', r.stderr[-1200:])
+              raise SystemExit('FFprobe did not detect video')
+          PY
+      - name: Chrome HLS playback smoke test
+        timeout-minutes: 7
+        run: |
+          npm install --no-save --package-lock=false playwright@1.51.1 hls.js@1.6.13
+          npx playwright install --with-deps chrome
+          node <<'JS'
+          const { chromium } = require('playwright');
+          const Hls = require('hls.js');
+          (async () => {
+            const browser = await chromium.launch({headless:true, channel:'chrome'});
+            try {
+              const page = await browser.newPage();
+              await page.setContent('<video id="v" muted playsinline></video>');
+              await page.addScriptTag({path: require.resolve('hls.js/dist/hls.min.js')});
+              const result = await page.evaluate(async () => {
+                const v = document.getElementById('v');
+                if (!window.Hls.isSupported()) throw new Error('HLS.js/MSE unsupported');
+                const h = new window.Hls({enableWorker:false});
+                h.loadSource('https://ireplay.tv/test/blender.m3u8');
+                h.attachMedia(v);
+                await Promise.race([
+                  new Promise((resolve,reject) => {
+                    h.on(window.Hls.Events.MANIFEST_PARSED, async () => {
+                      try { await v.play(); resolve(); } catch(e) { reject(e); }
+                    });
+                    h.on(window.Hls.Events.ERROR, (_,d) => { if (d.fatal) reject(new Error(d.details || d.type)); });
+                  }),
+                  new Promise((_,reject) => setTimeout(()=>reject(new Error('HLS playback timeout')),45000))
+                ]);
+                await new Promise((resolve,reject) => {
+                  if (v.currentTime > 0.25 && v.videoWidth > 0) return resolve();
+                  const timer = setTimeout(()=>reject(new Error('No decoded video frame')),20000);
+                  v.addEventListener('timeupdate',()=>{ if(v.currentTime>0.25 && v.videoWidth>0){clearTimeout(timer);resolve();} },{once:false});
+                });
+                h.destroy();
+                return {playback:'PASS',videoWidth:v.videoWidth,currentTime:v.currentTime};
+              });
+              console.log(JSON.stringify(result));
+            } finally { await browser.close(); }
+          })().catch(e => { console.error('Chrome HLS playback FAIL:', String(e.message).slice(0,300)); process.exit(1); });
+          JS
+      - name: Upload sanitized QA summary
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: open-media-playlist-qa
+          path: open-media-qa-summary.json
+          if-no-files-found: warn
+          retention-days: 30
