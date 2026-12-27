@@ -1,5 +1,6 @@
 """Isolated media publication-policy tests; no production catalog integration."""
 import unittest
+import re
 from urllib.parse import urlsplit
 
 APPROVED_MEDIA_LICENSES = {"CC0-1.0", "CC-BY-4.0", "CC-BY-SA-4.0", "PUBLIC-DOMAIN"}
