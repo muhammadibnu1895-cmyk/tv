@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T21:47:08Z",
-  "total": 3970,
+  "generatedAt": "2026-12-27T05:41:03Z",
+  "total": 3978,
   "channels": [
     {
       "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -31761,15 +31761,79 @@
       "group": "Kids",
       "logo": "https://i.imgur.com/4BDJ5FT.png",
       "url": "http://85.237.89.70:9590/uk-s/Baby-TV/index.m3u8"
+    },
+    {
+      "name": "UniMas Central (720p)",
+      "country": "Amerika Serikat",
+      "tvgId": "UniMas.us@Central",
+      "group": "General",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png",
+      "url": "https://streaming.onnethn.com/UNIMAS/index.m3u8"
+    },
+    {
+      "name": "Zee Bangla Sonar (576p)",
+      "country": "India",
+      "tvgId": "ZeeBanglaSonar.in@SD",
+      "group": "Entertainment",
+      "logo": "https://dtil.tmsimg.com/assets/GNLZZGG00287G7K.png?lock=720x540",
+      "url": "http://edge02.cdn.omxx.net/live/in/in/zee/zee_bangla_cinema/index.m3u8"
+    },
+    {
+      "name": "Zee Bollywood (576p)",
+      "country": "India",
+      "tvgId": "ZeeBollywood.in@SD",
+      "group": "Movies",
+      "logo": "https://dtil.tmsimg.com/assets/GNLZZGG0022T6DM.png?lock=720x540",
+      "url": "http://edge02.cdn.omxx.net/live/in/in/zee/zee_bollywood/index.m3u8"
+    },
+    {
+      "name": "Zee Classic (576p)",
+      "country": "India",
+      "tvgId": "ZeeClassic.in@SD",
+      "group": "Classic",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CLASSIC/images/LOGO_HD/LOGO_HD_image.png",
+      "url": "http://edge02.cdn.omxx.net/live/in/in/zee/zee_classic/index.m3u8"
+    },
+    {
+      "name": "Zee Talkies (1080p)",
+      "country": "India",
+      "tvgId": "ZeeTalkies.in@SD",
+      "group": "Movies",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_TALKIES/images/LOGO_HD/LOGO_HD_image.png",
+      "url": "http://edge02.cdn.omxx.net/live/in/in/zee/zee_talkies/index.m3u8"
+    },
+    {
+      "name": "Zee TV (576p)",
+      "country": "India",
+      "tvgId": "ZeeTV.in@SD",
+      "group": "Entertainment",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_TV/images/LOGO_HD/LOGO_HD_image.png",
+      "url": "http://edge02.cdn.omxx.net/live/in/in/zee/zee_tv/index.m3u8"
+    },
+    {
+      "name": "GOD TV (1080p)",
+      "country": "Inggris",
+      "tvgId": "GODTV.uk@UKEurope",
+      "group": "Religious",
+      "logo": "https://i.imgur.com/hW4g2oe.png",
+      "url": "https://hlspackager.akamaized.net/live/DB/0413_GOD_TV/HLS/0413_GOD_TV.m3u8"
+    },
+    {
+      "name": "KICC TV (1080p)",
+      "country": "Inggris",
+      "tvgId": "KICCTV.uk@SD",
+      "group": "Religious",
+      "logo": "https://i.imgur.com/4kU1VNx.png",
+      "url": "https://hlspackager.akamaized.net/live/DB/KICC_TV/HLS/KICC_TV.m3u8"
     }
   ],
   "sourceErrors": [],
   "discovery": {
     "maxSourcesPerChannel": 3,
     "preserved": 3970,
-    "playlistAdded": 0,
+    "playlistAdded": 8,
     "apiAdded": 0,
-    "apiEntries": 18759,
+    "apiEntries": 18774,
     "gistEntries": 229,
     "gistAlternativesAdded": 0,
     "gistNewAdded": 0,
@@ -31777,8 +31841,8 @@
     "skippedByLimit": 8,
     "skippedCustomHeaders": 0,
     "channelsWith2Sources": 351,
-    "channelsWith3Sources": 39,
-    "channelsWithAlternatives": 390,
-    "alternativeUrls": 429
+    "channelsWith3Sources": 40,
+    "channelsWithAlternatives": 391,
+    "alternativeUrls": 431
   }
 }
