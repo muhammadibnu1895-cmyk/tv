@@ -1,0 +1,7 @@
+#EXTM3U
+# Source and attribution: iReplay Free HLS Test Stream — https://ireplay.tv/blog/hls-streams-examples-streams-continuous-discontinuity-vod2live-test-video-players-app-websites/
+# Media: Blender Foundation Open Movies released under Creative Commons Attribution licences.
+# Listing condition stated by iReplay: link back to the source page above.
+# This is an open-media/test stream, not a licensed television broadcaster channel.
+#EXTINF:-1 tvg-id="BlenderOpenMovies.ireplay" group-title="Open Media",Blender Open Movies (24/7)
+https://ireplay.tv/test/blender.m3u8
