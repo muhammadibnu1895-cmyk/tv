@@ -88,5 +88,5 @@ jobs:
         with:
           name: candidate-qa-summary
           path: candidate-qa-summary.json
-          if-no-files-found: warn
-          retention-days: 14
+          if-no-files-found: error
+          retention-days: 30
