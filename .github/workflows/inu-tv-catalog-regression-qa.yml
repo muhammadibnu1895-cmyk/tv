@@ -3,6 +3,11 @@ on:
   push:
     paths:
       - '.github/workflows/inu-tv-catalog-regression-qa.yml'
+  pull_request:
+    paths:
+      - '.github/workflows/inu-tv-catalog-regression-qa.yml'
+      - 'data/channels.json'
+      - 'data/scan-results.json'
   workflow_dispatch:
 permissions:
   contents: read
