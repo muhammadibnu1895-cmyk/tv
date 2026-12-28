@@ -1,5 +1,8 @@
 name: INU TV licensed media QA
 on:
+  pull_request:
+    paths:
+      - '.github/workflows/inu-tv-licensed-media-qa.yml'
   push:
     paths:
       - '.github/workflows/inu-tv-licensed-media-qa.yml'
