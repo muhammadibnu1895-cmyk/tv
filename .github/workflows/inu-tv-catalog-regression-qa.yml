@@ -5,6 +5,7 @@ on:
       - '.github/workflows/inu-tv-catalog-regression-qa.yml'
       - 'data/channels.json'
       - 'data/scan-results.json'
+      - 'scripts/qa_catalog_freshness.py'
   pull_request:
     paths:
       - '.github/workflows/inu-tv-catalog-regression-qa.yml'
@@ -60,6 +61,8 @@ jobs:
           after = {str(p): hashlib.sha256(p.read_bytes()).hexdigest() for p in (catalog_path, scan_path)}
           assert before == after, "production JSON changed during QA"
           PY
+      - name: Verify freshness buckets without changing production data
+        run: python3 scripts/qa_catalog_freshness.py
       - name: Install FFmpeg and generate isolated synthetic HLS fixture
         run: |
           set -euo pipefail
