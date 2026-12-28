@@ -26,6 +26,10 @@ def validate_entry(item):
             return False, "private_or_signed_url:" + field
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", item["verified_at"]):
         return False, "invalid_verified_at"
+    try:
+        dt.date.fromisoformat(item["verified_at"])
+    except ValueError:
+        return False, "invalid_verified_at"
     return True, "approved_candidate"
 
 def main():
