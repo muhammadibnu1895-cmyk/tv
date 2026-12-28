@@ -3,6 +3,7 @@ on:
   pull_request:
     paths:
       - 'scripts/publication_gate.py'
+      - 'tests/test_publication_gate.py'
       - '.github/workflows/publication-gate-qa.yml'
   push:
     branches: [qa/publication-gate-isolated]
@@ -18,4 +19,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Validate fail-closed publication policy
-        run: python3 scripts/publication_gate.py --self-test
+        run: |
+          python3 scripts/publication_gate.py --self-test
+          python3 -m unittest discover -s tests -p 'test_publication_gate.py' -v
