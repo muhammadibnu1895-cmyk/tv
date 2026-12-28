@@ -3,6 +3,8 @@ on:
   push:
     paths:
       - '.github/workflows/inu-tv-catalog-regression-qa.yml'
+      - 'data/channels.json'
+      - 'data/scan-results.json'
   pull_request:
     paths:
       - '.github/workflows/inu-tv-catalog-regression-qa.yml'
