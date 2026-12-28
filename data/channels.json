@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T22:14:37Z",
-  "total": 3982,
+  "generatedAt": "2026-12-28T06:23:28Z",
+  "total": 3990,
   "channels": [
     {
       "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -31857,24 +31857,88 @@
       "group": "Undefined",
       "logo": "https://i.imgur.com/u3yujUd.png",
       "url": "http://45.5.117.99:8000/play/a0g3/index.m3u8"
+    },
+    {
+      "name": "Imam Hussein TV 3 (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "ImamHusseinTV3.iq@SD",
+      "group": "Religious",
+      "logo": "https://i.imgur.com/emQRHQZ.png",
+      "url": "http://en.imamhossaintv.com/live/ih3.m3u8"
+    },
+    {
+      "name": "Imam Hussein TV 4 (1080p)",
+      "country": "India",
+      "tvgId": "ImamHusseinTV4.iq@SD",
+      "group": "Religious",
+      "logo": "https://i.imgur.com/0UYcylY.png",
+      "url": "http://ur.imamhossaintv.com/live/ih4.m3u8"
+    },
+    {
+      "name": "BBC Four (1080p)",
+      "country": "Inggris",
+      "tvgId": "BBCFour.uk@UK",
+      "group": "Culture;Documentary",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/BBC_Four_logo_2021.svg/960px-BBC_Four_logo_2021.svg.png",
+      "url": "http://85.237.89.70:9590/uk-s/BBC-Four-HD/index.m3u8"
+    },
+    {
+      "name": "BBC Three (1080p)",
+      "country": "Inggris",
+      "tvgId": "BBCThree.uk@SD",
+      "group": "General",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/BBC_Three_2022.svg/960px-BBC_Three_2022.svg.png",
+      "url": "http://85.237.89.70:9590/uk-s/BBC-Three-HD/index.m3u8"
+    },
+    {
+      "name": "BBC Two HD (1080p)",
+      "country": "Inggris",
+      "tvgId": "BBCTwo.uk@HD",
+      "group": "General",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/BBC_Two_logo_2021.svg/960px-BBC_Two_logo_2021.svg.png",
+      "url": "http://85.237.89.70:9590/uk-s/BBC-Two-HD/index.m3u8"
+    },
+    {
+      "name": "TLC (United Kingdom) (720p)",
+      "country": "Inggris",
+      "tvgId": "TLC.uk@SD",
+      "group": "Lifestyle",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png",
+      "url": "http://94.130.33.171:8089/37/index.m3u8"
+    },
+    {
+      "name": "U&Dave (1080p)",
+      "country": "Inggris",
+      "tvgId": "UDave.uk@SD",
+      "group": "Comedy",
+      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2306.png",
+      "url": "http://85.237.89.70:9590/uk-s/Dave-HD/index.m3u8"
+    },
+    {
+      "name": "U&Eden (1080p)",
+      "country": "Inggris",
+      "tvgId": "UEden.uk@SD",
+      "group": "Outdoor",
+      "logo": "https://i.imgur.com/K1GKUug.png",
+      "url": "http://85.237.89.70:9590/uk-s/Eden-HD/index.m3u8"
     }
   ],
   "sourceErrors": [],
   "discovery": {
     "maxSourcesPerChannel": 3,
     "preserved": 3982,
-    "playlistAdded": 0,
+    "playlistAdded": 8,
     "apiAdded": 0,
-    "apiEntries": 18686,
+    "apiEntries": 18238,
     "gistEntries": 229,
     "gistAlternativesAdded": 0,
     "gistNewAdded": 0,
     "gistAmbiguousSkipped": 6,
     "skippedByLimit": 8,
     "skippedCustomHeaders": 0,
-    "channelsWith2Sources": 353,
-    "channelsWith3Sources": 41,
-    "channelsWithAlternatives": 394,
-    "alternativeUrls": 435
+    "channelsWith2Sources": 352,
+    "channelsWith3Sources": 43,
+    "channelsWithAlternatives": 395,
+    "alternativeUrls": 438
   }
 }
