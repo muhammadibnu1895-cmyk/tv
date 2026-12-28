@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T06:23:28Z",
-  "total": 3990,
+  "generatedAt": "2026-12-28T22:24:53Z",
+  "total": 3996,
   "channels": [
     {
       "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -31921,24 +31921,72 @@
       "group": "Outdoor",
       "logo": "https://i.imgur.com/K1GKUug.png",
       "url": "http://85.237.89.70:9590/uk-s/Eden-HD/index.m3u8"
+    },
+    {
+      "name": "Animal Planet (India) (576p)",
+      "country": "India",
+      "tvgId": "AnimalPlanet.in@SD",
+      "group": "Documentary",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ANIMAL_PLANET/images/LOGO_HD/image.png",
+      "url": "http://45.251.32.131:8096/ANIMAL_PLANET/index.m3u8"
+    },
+    {
+      "name": "Animal Planet (India) HD (1080p)",
+      "country": "India",
+      "tvgId": "AnimalPlanet.in@HD",
+      "group": "Documentary",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ANIMAL_PLANET/images/LOGO_HD/image.png",
+      "url": "http://45.251.32.131:8096/ANIMAL_PLANET_HD/index.m3u8"
+    },
+    {
+      "name": "Discovery Kids (576p)",
+      "country": "India",
+      "tvgId": "DiscoveryKids.in@SD",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/0iNQvoL.png",
+      "url": "http://45.251.32.131:8096/DISCOVERY_KIDS/index.m3u8"
+    },
+    {
+      "name": "Discovery Turbo (India) (576p)",
+      "country": "India",
+      "tvgId": "DiscoveryTurbo.in@SD",
+      "group": "Auto",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DISCOVERY_TURBO/images/LOGO_HD/image.png",
+      "url": "http://45.251.32.131:8096/DISCOVERY_TURBO/index.m3u8"
+    },
+    {
+      "name": "Investigation Discovery (India) (576p)",
+      "country": "India",
+      "tvgId": "InvestigationDiscovery.in@SD",
+      "group": "Documentary",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_INVESTIGATION_DISCOVERY/images/LOGO_HD/image.png",
+      "url": "http://45.251.32.131:8096/INVESTIGATION_DISCOVERY/index.m3u8"
+    },
+    {
+      "name": "Investigation Discovery (India) HD (1080p)",
+      "country": "India",
+      "tvgId": "InvestigationDiscovery.in@HD",
+      "group": "Documentary",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_INVESTIGATION_DISCOVERY/images/LOGO_HD/image.png",
+      "url": "http://45.251.32.131:8096/INVESTIGATION_DISCOVERY_HD/index.m3u8"
     }
   ],
   "sourceErrors": [],
   "discovery": {
     "maxSourcesPerChannel": 3,
-    "preserved": 3982,
-    "playlistAdded": 8,
+    "preserved": 3990,
+    "playlistAdded": 6,
     "apiAdded": 0,
-    "apiEntries": 18238,
+    "apiEntries": 18248,
     "gistEntries": 229,
     "gistAlternativesAdded": 0,
     "gistNewAdded": 0,
     "gistAmbiguousSkipped": 6,
-    "skippedByLimit": 8,
+    "skippedByLimit": 9,
     "skippedCustomHeaders": 0,
-    "channelsWith2Sources": 352,
+    "channelsWith2Sources": 354,
     "channelsWith3Sources": 43,
-    "channelsWithAlternatives": 395,
-    "alternativeUrls": 438
+    "channelsWithAlternatives": 397,
+    "alternativeUrls": 440
   }
 }
