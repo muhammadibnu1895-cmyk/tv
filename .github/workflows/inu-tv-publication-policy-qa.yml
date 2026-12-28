@@ -1,5 +1,8 @@
 name: INU TV publication policy QA
 on:
+  pull_request:
+    paths:
+      - '.github/workflows/inu-tv-publication-policy-qa.yml'
   push:
     paths:
       - '.github/workflows/inu-tv-publication-policy-qa.yml'

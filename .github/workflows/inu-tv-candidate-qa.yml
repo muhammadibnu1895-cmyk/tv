@@ -1,5 +1,8 @@
 name: INU TV candidate QA
 on:
+  pull_request:
+    paths:
+      - '.github/workflows/inu-tv-candidate-qa.yml'
   push:
     paths:
       - '.github/workflows/inu-tv-candidate-qa.yml'
