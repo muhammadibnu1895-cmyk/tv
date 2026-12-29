@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Fail-closed publication policy for IPTV candidates; never modifies production data."""
+import datetime as dt
 import json
 import re
 import sys
