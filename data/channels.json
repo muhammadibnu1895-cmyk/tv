@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T22:24:53Z",
-  "total": 3996,
+  "generatedAt": "2026-12-29T07:01:56Z",
+  "total": 4004,
   "channels": [
     {
       "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -31969,24 +31969,88 @@
       "group": "Documentary",
       "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_INVESTIGATION_DISCOVERY/images/LOGO_HD/image.png",
       "url": "http://45.251.32.131:8096/INVESTIGATION_DISCOVERY_HD/index.m3u8"
+    },
+    {
+      "name": "AXN Asia (720p)",
+      "country": "Singapura",
+      "tvgId": "AXNAsia.sg@Singapore",
+      "group": "Movies;Series",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png",
+      "url": "https://live.msnetworks.net/axn/master.m3u8"
+    },
+    {
+      "name": "National Geographic (United States) (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "NationalGeographic.us@East",
+      "group": "Documentary",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png",
+      "url": "http://23.237.104.106:8080/USA_NAT_GEO/index.m3u8"
+    },
+    {
+      "name": "AMC Europe (1080p)",
+      "country": "Inggris",
+      "tvgId": "AMCEurope.uk@UK",
+      "group": "Movies",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
+      "url": "http://85.237.89.70:9590/uk-s/AMC-HD/index.m3u8"
+    },
+    {
+      "name": "Channel 4 (United Kingdom) (1080p)",
+      "country": "Inggris",
+      "tvgId": "Channel4.uk@UK",
+      "group": "General",
+      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1621.png",
+      "url": "http://85.237.89.70:9590/uk-s/Channel-4/index.m3u8"
+    },
+    {
+      "name": "Channel 5 (United Kingdom) (1080p)",
+      "country": "Inggris",
+      "tvgId": "Channel5.uk@SD",
+      "group": "General",
+      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1800.png",
+      "url": "http://85.237.89.70:9590/uk-s/Channel-5/index.m3u8"
+    },
+    {
+      "name": "E4 (1080p)",
+      "country": "Inggris",
+      "tvgId": "E4.uk@SD",
+      "group": "Entertainment",
+      "logo": "https://i.imgur.com/22MfjF4.png",
+      "url": "http://85.237.89.70:9590/uk-s/E4/index.m3u8"
+    },
+    {
+      "name": "Really (576p)",
+      "country": "Inggris",
+      "tvgId": "Really.uk@SD",
+      "group": "Undefined",
+      "logo": "https://i.imgur.com/lY5sFgo.png",
+      "url": "http://94.130.33.171:8089/55/index.m3u8"
+    },
+    {
+      "name": "Sky Mix (1080p)",
+      "country": "Inggris",
+      "tvgId": "SkyMix.uk@SD",
+      "group": "Undefined",
+      "logo": "https://i.imgur.com/hHEz5rq.png",
+      "url": "http://94.130.33.171:8089/43/index.m3u8"
     }
   ],
   "sourceErrors": [],
   "discovery": {
     "maxSourcesPerChannel": 3,
-    "preserved": 3990,
-    "playlistAdded": 6,
+    "preserved": 3996,
+    "playlistAdded": 8,
     "apiAdded": 0,
-    "apiEntries": 18248,
+    "apiEntries": 18270,
     "gistEntries": 229,
     "gistAlternativesAdded": 0,
     "gistNewAdded": 0,
     "gistAmbiguousSkipped": 6,
-    "skippedByLimit": 9,
+    "skippedByLimit": 10,
     "skippedCustomHeaders": 0,
-    "channelsWith2Sources": 354,
-    "channelsWith3Sources": 43,
-    "channelsWithAlternatives": 397,
-    "alternativeUrls": 440
+    "channelsWith2Sources": 357,
+    "channelsWith3Sources": 44,
+    "channelsWithAlternatives": 401,
+    "alternativeUrls": 445
   }
 }
