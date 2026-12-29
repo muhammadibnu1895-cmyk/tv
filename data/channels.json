@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T07:01:56Z",
-  "total": 4004,
+  "generatedAt": "2026-12-29T19:56:04Z",
+  "total": 4027,
   "channels": [
     {
       "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -32033,24 +32033,208 @@
       "group": "Undefined",
       "logo": "https://i.imgur.com/hHEz5rq.png",
       "url": "http://94.130.33.171:8089/43/index.m3u8"
+    },
+    {
+      "name": "4seven (1080p)",
+      "country": "Inggris",
+      "tvgId": "4seven.uk@SD",
+      "group": "Entertainment",
+      "logo": "https://i.imgur.com/Fpaxyop.png",
+      "url": "http://94.130.33.171:8089/29/index.m3u8"
+    },
+    {
+      "name": "5Action (1080p)",
+      "country": "Inggris",
+      "tvgId": "5Action.uk@SD",
+      "group": "Entertainment",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d4/5Action_logo.svg/960px-5Action_logo.svg.png",
+      "url": "http://94.130.33.171:8089/54/index.m3u8"
+    },
+    {
+      "name": "5STAR (1080p)",
+      "country": "Inggris",
+      "tvgId": "5STAR.uk@SD",
+      "group": "Entertainment",
+      "logo": "https://i.imgur.com/PI11s9s.png",
+      "url": "http://94.130.33.171:8089/31/index.m3u8"
+    },
+    {
+      "name": "5USA (1080p)",
+      "country": "Inggris",
+      "tvgId": "5USA.uk@SD",
+      "group": "Entertainment",
+      "logo": "https://i.imgur.com/Pi7so2l.png",
+      "url": "http://94.130.33.171:8089/32/index.m3u8"
+    },
+    {
+      "name": "BBC One (1080p)",
+      "country": "Inggris",
+      "tvgId": "BBCOne.uk@London",
+      "group": "General",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/960px-BBC_One_logo_2021.svg.png",
+      "url": "http://94.130.33.171:8089/1/index.m3u8"
+    },
+    {
+      "name": "Challenge (1080p)",
+      "country": "Inggris",
+      "tvgId": "Challenge.uk@SD",
+      "group": "Entertainment",
+      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2202.png",
+      "url": "http://94.130.33.171:8089/56/index.m3u8"
+    },
+    {
+      "name": "DMAX (United Kingdom) (1080p)",
+      "country": "Inggris",
+      "tvgId": "DMAX.uk@UK",
+      "group": "Lifestyle",
+      "logo": "https://i.imgur.com/CDsoyjN.png",
+      "url": "http://94.130.33.171:8089/72/index.m3u8"
+    },
+    {
+      "name": "GREAT! tv (1080p)",
+      "country": "Inggris",
+      "tvgId": "GREATtv.uk@SD",
+      "group": "Undefined",
+      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb4266.png",
+      "url": "http://94.130.33.171:8089/60/index.m3u8"
+    },
+    {
+      "name": "ITV4 (1080p)",
+      "country": "Inggris",
+      "tvgId": "ITV4.uk@SD",
+      "group": "General",
+      "logo": "https://i.imgur.com/DYI4IA2.png",
+      "url": "http://94.130.33.171:8089/25/index.m3u8"
+    },
+    {
+      "name": "KMTV (720p)",
+      "country": "Inggris",
+      "tvgId": "KMTV.uk@SD",
+      "group": "General",
+      "logo": "https://i.imgur.com/hRqX1wW.png",
+      "url": "https://live.ex.co/content/livestream_3d8e9203-08dc-4422-a32c-5d290031c95b_69dd0b62ebe90e64cc0d383b_standard/livea/main_720p30.m3u8"
+    },
+    {
+      "name": "More4 (1080p)",
+      "country": "Inggris",
+      "tvgId": "More4.uk@SD",
+      "group": "Entertainment",
+      "logo": "https://i.imgur.com/cx5YcAU.png",
+      "url": "http://94.130.33.171:8089/28/index.m3u8"
+    },
+    {
+      "name": "MTA2 Europe (1080p)",
+      "country": "Inggris",
+      "tvgId": "MTA2Europe.uk@SD",
+      "group": "Religious",
+      "logo": "https://i.imgur.com/aVts0sz.png",
+      "url": "https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta2_europe/prod_mta2_europe-origin-v1/index-hls.m3u8"
+    },
+    {
+      "name": "MTA3 Al-Arabia (1080p)",
+      "country": "Inggris",
+      "tvgId": "MTA3AlArabia.uk@SD",
+      "group": "Religious",
+      "logo": "https://i.imgur.com/m3PEldJ.png",
+      "url": "https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta3_alarabia/prod_mta3_alarabia-origin-v1/index-hls.m3u8"
+    },
+    {
+      "name": "MTA4 Africa (1080p)",
+      "country": "Inggris",
+      "tvgId": "MTA4Africa.uk@SD",
+      "group": "Religious",
+      "logo": "https://i.imgur.com/lmVeQQX.png",
+      "url": "https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta4_africa/prod_mta4_africa-origin-v1/index-hls.m3u8"
+    },
+    {
+      "name": "MTA5 Africa (1080p)",
+      "country": "Inggris",
+      "tvgId": "MTA5Africa.uk@SD",
+      "group": "Religious",
+      "logo": "https://i.imgur.com/9Cobb2i.png",
+      "url": "https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta5_africa/prod_mta5_africa-origin-v1/index-hls.m3u8"
+    },
+    {
+      "name": "MTA6 Asia (1080p)",
+      "country": "Inggris",
+      "tvgId": "MTA6Asia.uk@SD",
+      "group": "Religious",
+      "logo": "https://i.imgur.com/nhCNPJI.png",
+      "url": "https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta6_asia/prod_mta6_asia-origin-v1/index-hls.m3u8"
+    },
+    {
+      "name": "MTA7 Asia (1080p)",
+      "country": "Inggris",
+      "tvgId": "MTA7Asia.uk@SD",
+      "group": "Religious",
+      "logo": "https://i.imgur.com/3Nl8Tpu.png",
+      "url": "https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta7_asia/prod_mta7_asia-origin-v1/index-hls.m3u8"
+    },
+    {
+      "name": "MTA8 America (1080p)",
+      "country": "Inggris",
+      "tvgId": "MTA8America.uk@SD",
+      "group": "Religious",
+      "logo": "https://i.imgur.com/CF6X9wB.png",
+      "url": "https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta8_america/prod_mta8_america-origin-v1/index-hls.m3u8"
+    },
+    {
+      "name": "Sky Arts (1080p)",
+      "country": "Inggris",
+      "tvgId": "SkyArts.uk@SD",
+      "group": "Undefined",
+      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1752.png",
+      "url": "http://94.130.33.171:8089/20/index.m3u8"
+    },
+    {
+      "name": "True Crime (1080p)",
+      "country": "Inggris",
+      "tvgId": "TrueCrime.uk@SD",
+      "group": "Series",
+      "logo": "https://i.imgur.com/LK2NFst.png",
+      "url": "http://94.130.33.171:8089/49/index.m3u8"
+    },
+    {
+      "name": "U&Drama (1080p)",
+      "country": "Inggris",
+      "tvgId": "UDrama.uk@SD",
+      "group": "Entertainment",
+      "logo": "https://i.imgur.com/cGBJx59.png",
+      "url": "http://94.130.33.171:8089/61/index.m3u8"
+    },
+    {
+      "name": "U&W (1080p)",
+      "country": "Inggris",
+      "tvgId": "UW.uk@SD",
+      "group": "Undefined",
+      "logo": "https://i.imgur.com/puBkpGj.png",
+      "url": "http://94.130.33.171:8089/30/index.m3u8"
+    },
+    {
+      "name": "U&Yesterday (1080p)",
+      "country": "Inggris",
+      "tvgId": "UYesterday.uk@SD",
+      "group": "Undefined",
+      "logo": "https://i.imgur.com/r3pqSHl.png",
+      "url": "http://94.130.33.171:8089/44/index.m3u8"
     }
   ],
   "sourceErrors": [],
   "discovery": {
     "maxSourcesPerChannel": 3,
-    "preserved": 3996,
-    "playlistAdded": 8,
+    "preserved": 4004,
+    "playlistAdded": 23,
     "apiAdded": 0,
-    "apiEntries": 18270,
+    "apiEntries": 18260,
     "gistEntries": 229,
     "gistAlternativesAdded": 0,
     "gistNewAdded": 0,
     "gistAmbiguousSkipped": 6,
     "skippedByLimit": 10,
     "skippedCustomHeaders": 0,
-    "channelsWith2Sources": 357,
-    "channelsWith3Sources": 44,
-    "channelsWithAlternatives": 401,
-    "alternativeUrls": 445
+    "channelsWith2Sources": 367,
+    "channelsWith3Sources": 46,
+    "channelsWithAlternatives": 413,
+    "alternativeUrls": 459
   }
 }
