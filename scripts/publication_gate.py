@@ -26,15 +26,19 @@ def validate_entry(item):
             return False, "private_or_signed_url:" + field
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", item["verified_at"]):
         return False, "invalid_verified_at"
+    try:
+        dt.date.fromisoformat(item["verified_at"])
+    except ValueError:
+        return False, "invalid_verified_at"
     return True, "approved_candidate"
 
 def main():
     if len(sys.argv) == 2 and sys.argv[1] == "--self-test":
         good = {"channel_url":"https://stream.example/live.m3u8","source_name":"Official broadcaster","license":"CC BY 4.0","rights_evidence_url":"https://broadcaster.example/terms","verified_at":"2026-12-26","redistribution_allowed":True}
         assert validate_entry(good)[0]
-        for patch in ({"redistribution_allowed":False},{"redistribution_allowed":None},{"rights_evidence_url":""},{"channel_url":"http://stream.example/live.m3u8"},{"channel_url":"https://stream.example/live.m3u8?token=secret"}):
+        for patch in ({"redistribution_allowed":False},{"redistribution_allowed":None},{"rights_evidence_url":""},{"channel_url":"http://stream.example/live.m3u8"},{"channel_url":"https://stream.example/live.m3u8?token=secret"},{"verified_at":"2026-02-30"},{"verified_at":"2026-99-99"}):
             bad = dict(good); bad.update(patch); assert not validate_entry(bad)[0], patch
-        print("publication_gate_self_test=PASS cases=6")
+        print("publication_gate_self_test=PASS cases=8")
         return 0
     path = Path(sys.argv[1] if len(sys.argv) > 1 else "data/approved-candidates.json")
     data = json.loads(path.read_text(encoding="utf-8"))
