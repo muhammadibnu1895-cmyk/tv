@@ -51,5 +51,14 @@ class PublicationGateTests(unittest.TestCase):
             with self.subTest(value=value):
                 self.assertFalse(validate_entry(dict(BASE, verified_at=value))[0])
 
+    def test_rejects_impossible_calendar_dates(self):
+        for value in ("2026-99-99", "2026-02-30", "2026-13-01"):
+            with self.subTest(value=value):
+                self.assertFalse(validate_entry(dict(BASE, verified_at=value))[0])
+
+    def test_rejects_signed_rights_evidence_url(self):
+        item = dict(BASE, rights_evidence_url="https://broadcaster.example/terms?signature=redacted")
+        self.assertFalse(validate_entry(item)[0])
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
