@@ -3,7 +3,9 @@ on:
   pull_request:
     paths:
       - 'scripts/qa_current_main_ott.py'
+      - 'scripts/qa_open_media_live.py'
       - '.github/workflows/inu-tv-current-main-ott-qa.yml'
+      - 'playlists/open-media.m3u'
       - 'data/channels.json'
       - 'data/scan-results.json'
       - 'index.html'
@@ -27,5 +29,7 @@ jobs:
           ffmpeg -hide_banner -loglevel error -f lavfi -i testsrc=size=320x180:rate=10 -f lavfi -i sine=frequency=1000:sample_rate=44100 -t 3 -c:v libx264 -pix_fmt yuv420p -c:a aac -f hls -hls_time 1 -hls_list_size 0 /tmp/inu-hls/test.m3u8
           ffprobe -v error -show_entries stream=codec_type,codec_name -of json /tmp/inu-hls/test.m3u8 > /tmp/inu-hls/probe.json
           python3 -c "import json; s=json.load(open('/tmp/inu-hls/probe.json'))['streams']; assert any(x.get('codec_type')=='video' for x in s); assert any(x.get('codec_type')=='audio' for x in s); print('Synthetic HLS video/audio: PASS')"
+      - name: Probe separately licensed Open Media HLS
+        run: python3 scripts/qa_open_media_live.py
       - name: Confirm production files remain unchanged
         run: git diff --exit-code -- index.html data/channels.json data/scan-results.json
