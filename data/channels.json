@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T19:56:04Z",
-  "total": 4027,
+  "generatedAt": "2026-12-30T06:18:44Z",
+  "total": 4035,
   "channels": [
     {
       "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -32217,24 +32217,88 @@
       "group": "Undefined",
       "logo": "https://i.imgur.com/r3pqSHl.png",
       "url": "http://94.130.33.171:8089/44/index.m3u8"
+    },
+    {
+      "name": "ANC",
+      "country": "Filipina",
+      "tvgId": "ANC.ph@SD",
+      "group": "News",
+      "logo": "https://i.imgur.com/odwRbRk.png",
+      "url": "https://tinyurl.com/ANCPinoy"
+    },
+    {
+      "name": "Myx",
+      "country": "Filipina",
+      "tvgId": "Myx.ph@SD",
+      "group": "Music",
+      "logo": "https://i.imgur.com/pbHuUuV.png",
+      "url": "https://tinyurl.com/MYXTVPH"
+    },
+    {
+      "name": "5Drama (1080p)",
+      "country": "Inggris",
+      "tvgId": "5Drama.uk@SD",
+      "group": "Series",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/2/22/5DRAMA.svg",
+      "url": "http://94.130.33.171:8089/33/index.m3u8"
+    },
+    {
+      "name": "CNBC UK (1080p)",
+      "country": "Inggris",
+      "tvgId": "CNBCUK.uk@SD",
+      "group": "Business;News",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/CNBC_2025.svg/960px-CNBC_2025.svg.png",
+      "url": "http://94.130.33.171:8089/202/index.m3u8"
+    },
+    {
+      "name": "EDGEsport",
+      "country": "Inggris",
+      "tvgId": "EDGEsport.uk@SD",
+      "group": "Sports",
+      "logo": "https://i.imgur.com/bgQ6kz7.png",
+      "url": "https://tinyurl.com/EDGSASIA"
+    },
+    {
+      "name": "Islam Channel (576p)",
+      "country": "Inggris",
+      "tvgId": "IslamChannel.uk@SD",
+      "group": "Religious",
+      "logo": "https://i.imgur.com/bJdFH7x.png",
+      "url": "https://dtfe3weh30eb8.cloudfront.net/out/v1/islamchannel/islamtv-english/hls-ts/index.m3u8"
+    },
+    {
+      "name": "Sky Sports Main Event (1080p)",
+      "country": "Inggris",
+      "tvgId": "SkySportsMainEvent.uk@SD",
+      "group": "Sports",
+      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1301.png",
+      "url": "http://94.130.33.171:8089/115/index.m3u8"
+    },
+    {
+      "name": "ABC Australia",
+      "country": "Australia",
+      "tvgId": "ABCAustralia.au@SD",
+      "group": "General",
+      "logo": "https://i.imgur.com/qQ33TVM.png",
+      "url": "https://tinyurl.com/ABCAPAC"
     }
   ],
   "sourceErrors": [],
   "discovery": {
     "maxSourcesPerChannel": 3,
-    "preserved": 4004,
-    "playlistAdded": 23,
+    "preserved": 4027,
+    "playlistAdded": 8,
     "apiAdded": 0,
-    "apiEntries": 18260,
+    "apiEntries": 18270,
     "gistEntries": 229,
     "gistAlternativesAdded": 0,
     "gistNewAdded": 0,
     "gistAmbiguousSkipped": 6,
     "skippedByLimit": 10,
     "skippedCustomHeaders": 0,
-    "channelsWith2Sources": 367,
+    "channelsWith2Sources": 370,
     "channelsWith3Sources": 46,
-    "channelsWithAlternatives": 413,
-    "alternativeUrls": 459
+    "channelsWithAlternatives": 416,
+    "alternativeUrls": 462
   }
 }
