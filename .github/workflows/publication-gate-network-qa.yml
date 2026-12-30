@@ -1,4 +1,4 @@
-name: INU TV publication gate network QA
+name: INU TV publication gate and Open Media QA
 on:
   push:
     branches: [qa/publication-gate-network-guards-20261231]
@@ -8,13 +8,14 @@ on:
       - 'scripts/publication_gate.py'
       - 'tests/test_publication_gate.py'
       - '.github/workflows/publication-gate-network-qa.yml'
+      - 'playlists/open-media.m3u'
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
   publication-gate:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -24,3 +25,15 @@ jobs:
         run: python3 -m unittest discover -s tests -p 'test_publication_gate.py' -v
       - name: Run policy self-test
         run: python3 scripts/publication_gate.py --self-test
+      - name: Install FFmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Validate public Open Media M3U entry
+        shell: bash
+        run: |
+          grep -q '^#EXTM3U' playlists/open-media.m3u
+          grep -q 'ireplay.tv/blog/' playlists/open-media.m3u
+          STREAM_URL="$(awk '!/^#/ && NF {print; exit}' playlists/open-media.m3u)"
+          case "$STREAM_URL" in https://*) ;; *) echo "Open Media URL must use HTTPS"; exit 1;; esac
+          printf '%s' "$STREAM_URL" | grep -Eiq '([?&](token|auth|password|signature|session|key)=)' && { echo "Signed URL rejected"; exit 1; } || true
+          ffprobe -v error -rw_timeout 20000000 -analyzeduration 3000000 -probesize 1500000 -show_entries stream=codec_type,codec_name -of json "$STREAM_URL" > /tmp/open-media-probe.json
+          python3 -c "import json; d=json.load(open('/tmp/open-media-probe.json')); v=[s for s in d.get('streams',[]) if s.get('codec_type')=='video']; assert v, 'No video stream detected'; print('Open Media FFprobe PASS:', ','.join(s.get('codec_name','unknown') for s in v))"
