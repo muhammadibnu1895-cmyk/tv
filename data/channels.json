@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T06:18:44Z",
-  "total": 4035,
+  "generatedAt": "2026-12-30T19:29:40Z",
+  "total": 4046,
   "channels": [
     {
       "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -32281,24 +32281,112 @@
       "group": "General",
       "logo": "https://i.imgur.com/qQ33TVM.png",
       "url": "https://tinyurl.com/ABCAPAC"
+    },
+    {
+      "name": "CNN Headlines International",
+      "country": "Amerika Serikat",
+      "tvgId": "CNNHeadlinesInternational.us@SD",
+      "group": "News",
+      "logo": "https://i.imgur.com/VgnnsuF.png",
+      "url": "https://jmp2.uk/plu-66c45c0de7f5e80008b82005.m3u8"
+    },
+    {
+      "name": "Enlace TBN",
+      "country": "Amerika Serikat",
+      "tvgId": "EnlaceTBN.us@SD",
+      "group": "Religious",
+      "logo": "https://i.imgur.com/i8mgI5S.png",
+      "url": "http://45.130.161.15:8000/play/a02c/index.m3u8"
+    },
+    {
+      "name": "ESNE TV",
+      "country": "Amerika Serikat",
+      "tvgId": "ESNETV.us@SD",
+      "group": "Religious",
+      "logo": "https://i.imgur.com/bwAuFgx.png",
+      "url": "http://45.130.161.15:8000/play/a01n/index.m3u8"
+    },
+    {
+      "name": "Universal Premiere (1080i)",
+      "country": "Amerika Serikat",
+      "tvgId": "UniversalPremiere.us@East",
+      "group": "Movies",
+      "logo": "https://i.imgur.com/KdFk80C.png",
+      "url": "http://45.130.161.15:8000/play/a03f/index.m3u8"
+    },
+    {
+      "name": "Universal Reality (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "UniversalReality.us@SD",
+      "group": "Entertainment",
+      "logo": "https://i.imgur.com/mqfUD1R.png",
+      "url": "http://45.130.161.15:8000/play/a03h/index.m3u8"
+    },
+    {
+      "name": "GMA TV (576p)",
+      "country": "Filipina",
+      "tvgId": "GMATV.ph@SD",
+      "group": "General",
+      "logo": "https://i.imgur.com/cGvKkQy.png",
+      "url": "http://136.158.97.2:6610/001/2/ch00000090990000001093/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BoLvT86fM74ocVChyFS93HUytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001214&contentid=ch00000000000000001214&videoid=ch00000090990000001093&recommendtype=0&userid=1084724632836&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=FGE3OISG4KGXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO"
+    },
+    {
+      "name": "RPTV (576p)",
+      "country": "Filipina",
+      "tvgId": "RPTV.ph@SD",
+      "group": "General",
+      "logo": "https://i.imgur.com/ZgSEwq9.png",
+      "url": "http://136.158.97.2:6610/001/2/ch00000090990000001094/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BplioRPAB6XCf%2FrlkX7xxQZytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001215&contentid=ch00000000000000001215&videoid=ch00000090990000001094&recommendtype=0&userid=1177699247918&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=YBHPP0KWBIFXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO"
+    },
+    {
+      "name": "Tagalized Movie Channel (576p)",
+      "country": "Filipina",
+      "tvgId": "TagalizedMovieChannel.ph@SD",
+      "group": "Undefined",
+      "logo": "https://i.imgur.com/jr9Qm2M.png",
+      "url": "http://136.239.159.20:6610/001/2/ch00000090990000001080/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BrHx%2Fyl86rMkFVqtHp1NtQIytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001153&contentid=ch00000000000000001153&videoid=ch00000090990000001080&recommendtype=0&userid=1123674387331&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=OWFM2G9EILPXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO"
+    },
+    {
+      "name": "TV5 (Philippines) (1080p)",
+      "country": "Filipina",
+      "tvgId": "TV5.ph@SD",
+      "group": "Undefined",
+      "logo": "https://i.imgur.com/g3Q1qLK.png",
+      "url": "http://136.239.158.30:6610/001/2/ch00000090990000001088/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2Boh0xOsaoSFLqA0PEh9gVjiytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001213&contentid=ch00000000000000001213&videoid=ch00000090990000001088&recommendtype=0&userid=1150006064464&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=J62NMXIGLTMXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO"
+    },
+    {
+      "name": "Eurochannel",
+      "country": "Inggris",
+      "tvgId": "Eurochannel.uk@SD",
+      "group": "General",
+      "logo": "https://i.imgur.com/yXAtmI6.png",
+      "url": "http://45.130.161.15:8000/play/a019/index.m3u8"
+    },
+    {
+      "name": "Film4 (United Kingdom) (576p) [Geo-blocked]",
+      "country": "Inggris",
+      "tvgId": "Film4.uk@SD",
+      "group": "Movies",
+      "logo": "https://i.imgur.com/MTSgoGI.png",
+      "url": "https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(f4)/manifest_sd.mpd"
     }
   ],
   "sourceErrors": [],
   "discovery": {
     "maxSourcesPerChannel": 3,
-    "preserved": 4027,
-    "playlistAdded": 8,
+    "preserved": 4035,
+    "playlistAdded": 11,
     "apiAdded": 0,
-    "apiEntries": 18270,
+    "apiEntries": 18367,
     "gistEntries": 229,
     "gistAlternativesAdded": 0,
     "gistNewAdded": 0,
     "gistAmbiguousSkipped": 6,
     "skippedByLimit": 10,
     "skippedCustomHeaders": 0,
-    "channelsWith2Sources": 370,
+    "channelsWith2Sources": 372,
     "channelsWith3Sources": 46,
-    "channelsWithAlternatives": 416,
-    "alternativeUrls": 462
+    "channelsWithAlternatives": 418,
+    "alternativeUrls": 464
   }
 }
