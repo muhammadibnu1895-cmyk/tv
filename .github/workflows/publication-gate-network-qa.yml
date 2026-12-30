@@ -34,6 +34,6 @@ jobs:
           grep -q 'ireplay.tv/blog/' playlists/open-media.m3u
           STREAM_URL="$(awk '!/^#/ && NF {print; exit}' playlists/open-media.m3u)"
           case "$STREAM_URL" in https://*) ;; *) echo "Open Media URL must use HTTPS"; exit 1;; esac
-          printf '%s' "$STREAM_URL" | grep -Eiq '([?&](token|auth|password|signature|session|key)=)' && { echo "Signed URL rejected"; exit 1; } || true
+          if printf '%s' "$STREAM_URL" | grep -Eiq '([?&](token|auth|password|signature|session|key)=)'; then echo "Signed URL rejected"; exit 1; fi
           ffprobe -v error -rw_timeout 20000000 -analyzeduration 3000000 -probesize 1500000 -show_entries stream=codec_type,codec_name -of json "$STREAM_URL" > /tmp/open-media-probe.json
           python3 -c "import json; d=json.load(open('/tmp/open-media-probe.json')); v=[s for s in d.get('streams',[]) if s.get('codec_type')=='video']; assert v, 'No video stream detected'; print('Open Media FFprobe PASS:', ','.join(s.get('codec_name','unknown') for s in v))"
