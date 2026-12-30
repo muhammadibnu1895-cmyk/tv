@@ -1,0 +1,26 @@
+name: INU TV publication gate network QA
+on:
+  push:
+    branches: [qa/publication-gate-network-guards-20261231]
+  pull_request:
+    branches: [main]
+    paths:
+      - 'scripts/publication_gate.py'
+      - 'tests/test_publication_gate.py'
+      - '.github/workflows/publication-gate-network-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  publication-gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run isolated policy regression tests
+        run: python3 -m unittest discover -s tests -p 'test_publication_gate.py' -v
+      - name: Run policy self-test
+        run: python3 scripts/publication_gate.py --self-test
