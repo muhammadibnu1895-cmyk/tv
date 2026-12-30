@@ -1,0 +1,46 @@
+name: INU TV current-main catalog regression QA
+on:
+  push:
+    paths:
+      - '.github/workflows/inu-tv-catalog-current-qa.yml'
+      - 'scripts/qa_catalog_current.py'
+      - 'data/channels.json'
+      - 'data/scan-results.json'
+  pull_request:
+    paths:
+      - '.github/workflows/inu-tv-catalog-current-qa.yml'
+      - 'scripts/qa_catalog_current.py'
+      - 'data/channels.json'
+      - 'data/scan-results.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate current production catalog (read-only)
+        run: python3 scripts/qa_catalog_current.py
+      - name: Build isolated synthetic HLS and verify with FFprobe
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          mkdir -p "$RUNNER_TEMP/inu-tv-hls"
+          ffmpeg -hide_banner -loglevel error \
+            -f lavfi -i 'testsrc2=size=320x180:rate=25' \
+            -f lavfi -i 'sine=frequency=1000:sample_rate=48000' \
+            -t 6 -c:v libx264 -preset ultrafast -pix_fmt yuv420p \
+            -c:a aac -f hls -hls_time 2 -hls_list_size 0 \
+            "$RUNNER_TEMP/inu-tv-hls/fixture.m3u8"
+          ffprobe -v error -show_entries stream=codec_type,codec_name \
+            -of json "$RUNNER_TEMP/inu-tv-hls/fixture.m3u8" > "$RUNNER_TEMP/inu-tv-hls/probe.json"
+          python3 - "$RUNNER_TEMP/inu-tv-hls/probe.json" <<'PY'
+          import json, sys
+          streams = json.load(open(sys.argv[1])).get("streams", [])
+          assert any(s.get("codec_type") == "video" for s in streams), streams
+          assert any(s.get("codec_type") == "audio" for s in streams), streams
+          print(json.dumps({"synthetic_hls_ffprobe": "PASS", "streams": streams}, indent=2))
+          PY
