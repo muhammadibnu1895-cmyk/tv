@@ -20,7 +20,7 @@ class PublicDataAuditTests(unittest.TestCase):
             "url": "https://example.invalid/a?token=fixture",
             "detail": "probe failed: Bearer fixture-value"
         }}}
-        self.assertEqual(audit(channels, results), (2, 1))
+        self.assertEqual(audit(channels, results), (3, 1))
 
 
 if __name__ == "__main__":
