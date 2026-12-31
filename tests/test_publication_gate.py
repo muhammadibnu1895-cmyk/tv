@@ -45,8 +45,11 @@ class PublicationGateTests(unittest.TestCase):
     def test_credentials_signed_queries_and_fragments_are_rejected(self):
         urls = (
             "https://user:pass@stream.example/live.m3u8",
-            "https://stream.example/live.m3u8?token=redacted",
-            "https://stream.example/live.m3u8?access_token=redacted",
+            "https://stream.example/live.m3u8?token=fixture",
+            "https://stream.example/live.m3u8?access_token=fixture",
+            "https://stream.example/live.m3u8?AuthInfo=fixture",
+            "https://stream.example/live.m3u8?userSessionId=fixture",
+            "https://stream.example/live.m3u8?userid=fixture",
             "https://stream.example/live.m3u8#session",
         )
         for url in urls:
