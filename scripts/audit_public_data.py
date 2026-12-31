@@ -16,7 +16,7 @@ SENSITIVE_KEYS = re.compile(
     re.IGNORECASE,
 )
 VALUE_MARKERS = re.compile(
-    r"(?:bearer\\s+[a-z0-9._~+/-]+=*|eyJ[a-zA-Z0-9_-]{20,}\\.[a-zA-Z0-9_-]{10,})",
+    r"(?:bearer\s+[a-z0-9._~+/-]+=*|eyJ[a-zA-Z0-9_-]{20,}\.[a-zA-Z0-9_-]{10,})",
     re.IGNORECASE,
 )
 
