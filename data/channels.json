@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T19:29:40Z",
-  "total": 4046,
+  "generatedAt": "2026-12-31T06:22:57Z",
+  "total": 4047,
   "channels": [
     {
       "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -32369,24 +32369,32 @@
       "group": "Movies",
       "logo": "https://i.imgur.com/MTSgoGI.png",
       "url": "https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(f4)/manifest_sd.mpd"
+    },
+    {
+      "name": "Discovery Science Europe UK (720p)",
+      "country": "Inggris",
+      "tvgId": "DiscoveryScienceEurope.uk@UK",
+      "group": "Science",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Discovery_Science_2017_Logo.svg/960px-Discovery_Science_2017_Logo.svg.png",
+      "url": "http://85.237.89.70:9590/uk-s/Discovery-Science/index.m3u8"
     }
   ],
   "sourceErrors": [],
   "discovery": {
     "maxSourcesPerChannel": 3,
-    "preserved": 4035,
-    "playlistAdded": 11,
+    "preserved": 4046,
+    "playlistAdded": 1,
     "apiAdded": 0,
-    "apiEntries": 18367,
+    "apiEntries": 18383,
     "gistEntries": 229,
     "gistAlternativesAdded": 0,
     "gistNewAdded": 0,
     "gistAmbiguousSkipped": 6,
     "skippedByLimit": 10,
     "skippedCustomHeaders": 0,
-    "channelsWith2Sources": 372,
+    "channelsWith2Sources": 373,
     "channelsWith3Sources": 46,
-    "channelsWithAlternatives": 418,
-    "alternativeUrls": 464
+    "channelsWithAlternatives": 419,
+    "alternativeUrls": 465
   }
 }
