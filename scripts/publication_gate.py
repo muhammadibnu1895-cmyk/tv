@@ -9,7 +9,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 REQUIRED = ("channel_url", "source_name", "license", "rights_evidence_url", "verified_at")
-PRIVATE_QUERY = re.compile(r"(?:token|auth|password|signature|session|key|credential|access_token|api_key)=", re.I)
+PRIVATE_QUERY = re.compile(r"(?:token|auth|password|signature|session|key|credential|access_token|api_key|authinfo|usersessionid|userid)=", re.I)
 LOCAL_SUFFIXES = (".localhost", ".local", ".internal", ".lan")
 
 def safe_https(value):
@@ -62,13 +62,16 @@ def main():
             ("channel_url", "https://localhost/live.m3u8"),
             ("channel_url", "https://media.local/live.m3u8"),
             ("channel_url", "https://user:pass@stream.example/live.m3u8"),
-            ("channel_url", "https://stream.example/live.m3u8?token=redacted"),
+            ("channel_url", "https://stream.example/live.m3u8?token=fixture"),
+            ("channel_url", "https://stream.example/live.m3u8?AuthInfo=fixture"),
+            ("channel_url", "https://stream.example/live.m3u8?userSessionId=fixture"),
+            ("channel_url", "https://stream.example/live.m3u8?userid=fixture"),
             ("rights_evidence_url", "https://evidence.example/terms#private"),
             ("verified_at", "2026-02-31"),
         ):
             bad = dict(good); bad[field] = value
             assert not validate_entry(bad)[0], (field, value)
-        print("publication_gate_self_test=PASS cases=12")
+        print("publication_gate_self_test=PASS cases=15")
         return 0
     path = Path(sys.argv[1] if len(sys.argv) > 1 else "data/approved-candidates.json")
     data = json.loads(path.read_text(encoding="utf-8"))
