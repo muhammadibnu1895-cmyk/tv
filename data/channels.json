@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T06:22:57Z",
-  "total": 4047,
+  "generatedAt": "2026-12-31T14:37:07Z",
+  "total": 4062,
   "channels": [
     {
       "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -32377,24 +32377,144 @@
       "group": "Science",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Discovery_Science_2017_Logo.svg/960px-Discovery_Science_2017_Logo.svg.png",
       "url": "http://85.237.89.70:9590/uk-s/Discovery-Science/index.m3u8"
+    },
+    {
+      "name": "ABC (720p)",
+      "country": "Amerika Serikat",
+      "tvgId": "ABC.us@East",
+      "group": "General",
+      "logo": "https://i.imgur.com/pvXZ8DX.png",
+      "url": "http://23.237.104.27:8080/USA_ABC/index.m3u8"
+    },
+    {
+      "name": "CBS WBTV (1080p) [Geo-blocked]",
+      "country": "Amerika Serikat",
+      "tvgId": "CBS.us@WBTV",
+      "group": "General",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png",
+      "url": "https://amg00312-amg00312c42-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c42-amgplt0022/playlist.m3u8"
+    },
+    {
+      "name": "CBS WOIO (1080p) [Geo-blocked]",
+      "country": "Amerika Serikat",
+      "tvgId": "CBS.us@WOIO",
+      "group": "General",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png",
+      "url": "https://amg00312-amg00312c60-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c60-amgplt0022/playlist.m3u8"
+    },
+    {
+      "name": "FOX 11 Local Los Angeles",
+      "country": "Amerika Serikat",
+      "tvgId": "FOX11LocalLosAngeles.us@HD",
+      "group": "News",
+      "logo": "",
+      "url": "https://jmp2.uk/plu-667f2c7b22acab0008b7072b.m3u8"
+    },
+    {
+      "name": "NBC 4 Los Angeles News (720p)",
+      "country": "Amerika Serikat",
+      "tvgId": "NBC4LosAngelesNews.us@HD",
+      "group": "News",
+      "logo": "",
+      "url": "https://jmp2.uk/plu-65790cda6e4f6a0008768764.m3u8"
+    },
+    {
+      "name": "NBC 5 Chicago News (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "NBC5ChicagoNews.us@HD",
+      "group": "News",
+      "logo": "",
+      "url": "https://nbcu-nbcchicagonews-firetv.amagi.tv/playlist.m3u8"
+    },
+    {
+      "name": "NBC KNBC",
+      "country": "Amerika Serikat",
+      "tvgId": "NBC.us@KNBC",
+      "group": "General",
+      "logo": "https://i.imgur.com/nxY84W5.png",
+      "url": "https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/9ec16267-b02f-4553-8ced-eb5609a94412/4.m3u8"
+    },
+    {
+      "name": "NBC KNSD",
+      "country": "Amerika Serikat",
+      "tvgId": "NBC.us@KNSD",
+      "group": "General",
+      "logo": "https://i.imgur.com/nxY84W5.png",
+      "url": "https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/85a43b7d-9bec-4ab5-85a6-6d4a02b6c733/4.m3u8"
+    },
+    {
+      "name": "NBC WNBC",
+      "country": "Amerika Serikat",
+      "tvgId": "NBC.us@WNBC",
+      "group": "General",
+      "logo": "https://i.imgur.com/nxY84W5.png",
+      "url": "https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/29b94913-6f38-4c8e-bc25-5dad02d3276f/4.m3u8"
+    },
+    {
+      "name": "Screambox TV (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "ScreamboxTV.us@SD",
+      "group": "Entertainment",
+      "logo": "https://i.imgur.com/MghRT59.png",
+      "url": "https://wurlcineverse.global.transmit.live/hls/678864b20b2848c81efe74be/v1/cinedigm_entertainment_corp_screamboxtv_1/vizio_us/latest/main/hls/playlist.m3u8"
+    },
+    {
+      "name": "Showtime Extreme (720p)",
+      "country": "Amerika Serikat",
+      "tvgId": "ShowtimeExtreme.us@East",
+      "group": "Movies",
+      "logo": "https://i.imgur.com/byJNJdm.png",
+      "url": "http://4.30.180.36:8420/showtimeextreme/index.m3u8?token=test"
+    },
+    {
+      "name": "Taiwan Plus TV (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "TaiwanPlusTV.tw@SD",
+      "group": "Undefined",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Taiwan_Plus.png",
+      "url": "https://fastly.live.brightcove.com/6385235869112/ap-northeast-1/6282251407001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiaWU4OWZvLmVncmVzcy5pdjNqZDgiLCJhY2NvdW50X2lkIjoiNjI4MjI1MTQwNzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MjgyMjUxNDA3MDAxIl0sImp0aSI6IjYzODUyMzU4NjkxMTIifQ.4c-V1Ks3nBx9nRljtn5-jCNP_nLuWBbk-pw9BFWZfMQ/playlist-hls.m3u8"
+    },
+    {
+      "name": "BS Fuji (1080p)",
+      "country": "Jepang",
+      "tvgId": "BSFuji.jp@SD",
+      "group": "General",
+      "logo": "https://i.imgur.com/GzdCXAJ.png",
+      "url": "http://136.239.158.18:6610/001/2/ch00000090990000001165/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BqH%2B5l99GK8Rg%2FAZvU0C4flytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001376&contentid=ch00000000000000001376&videoid=ch00000090990000001165&recommendtype=0&userid=1293542013193&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=FHCWZ7XXFIVXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO"
+    },
+    {
+      "name": "NHK BS (1080p)",
+      "country": "Jepang",
+      "tvgId": "NHKBS.jp@SD",
+      "group": "General",
+      "logo": "https://i.imgur.com/t0uZcSR.png",
+      "url": "http://136.158.97.2:6610/001/2/ch00000090990000001214/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BqvraU%2BA8%2FN%2B6NCam0oBPn1ytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001445&contentid=ch00000000000000001445&videoid=ch00000090990000001214&recommendtype=0&userid=1516257620825&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=N8EJG3JY51DXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO"
+    },
+    {
+      "name": "Cine Mo! (576p)",
+      "country": "Filipina",
+      "tvgId": "CineMo.ph@SD",
+      "group": "Movies",
+      "logo": "https://i.imgur.com/rGAOD3f.png",
+      "url": "http://136.239.158.30:6610/001/2/ch00000090990000001254/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BpP1%2FTBq4G4yW%2Bysf7XC2GUytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001547&contentid=ch00000000000000001547&videoid=ch00000090990000001254&recommendtype=0&userid=1828619826254&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=RW7BWNI1AISXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO"
     }
   ],
   "sourceErrors": [],
   "discovery": {
     "maxSourcesPerChannel": 3,
-    "preserved": 4046,
-    "playlistAdded": 1,
+    "preserved": 4047,
+    "playlistAdded": 15,
     "apiAdded": 0,
-    "apiEntries": 18383,
+    "apiEntries": 18344,
     "gistEntries": 229,
     "gistAlternativesAdded": 0,
     "gistNewAdded": 0,
     "gistAmbiguousSkipped": 6,
     "skippedByLimit": 10,
     "skippedCustomHeaders": 0,
-    "channelsWith2Sources": 373,
+    "channelsWith2Sources": 375,
     "channelsWith3Sources": 46,
-    "channelsWithAlternatives": 419,
-    "alternativeUrls": 465
+    "channelsWithAlternatives": 421,
+    "alternativeUrls": 467
   }
 }
