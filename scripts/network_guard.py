@@ -20,7 +20,7 @@ def safe_https_url(url):
     except ValueError:
         return False
 
-def public_addresses(host, resolver=socket.getaddrinfo):
+def public_addresses(host, resolver=None):
     """Fail closed: every returned A/AAAA address must be globally routable."""
     try:
         literal = ipaddress.ip_address(host)
@@ -28,6 +28,7 @@ def public_addresses(host, resolver=socket.getaddrinfo):
     except ValueError:
         pass
     try:
+        resolver = resolver or socket.getaddrinfo
         rows = resolver(host, None, socket.AF_UNSPEC, socket.SOCK_STREAM)
         addresses = {ipaddress.ip_address(row[4][0].split("%", 1)[0]) for row in rows}
     except (OSError, ValueError, IndexError, TypeError):
@@ -36,7 +37,7 @@ def public_addresses(host, resolver=socket.getaddrinfo):
         return []
     return sorted(addresses, key=lambda x: (x.version, int(x)))
 
-def validate_redirect_chain(urls, resolver=socket.getaddrinfo, max_hops=5):
+def validate_redirect_chain(urls, resolver=None, max_hops=5):
     """Validate every observed URL in a redirect chain; caller must disable auto-follow."""
     if not isinstance(urls, (list, tuple)) or not urls or len(urls) > max_hops + 1:
         return False, "redirect_limit_or_empty"
