@@ -40,7 +40,7 @@ def main():
 
     lines = ["#EXTM3U"]
     for ch in channels:
-        name = str(ch.get("name", "Unknown")).replace("\\r", " ").replace("\\n", " ")
+        name = str(ch.get("name", "Unknown")).replace("\r", " ").replace("\n", " ")
         tvgid = str(ch.get("tvgId", "")).replace('"', "")
         group = str(ch.get("group", "")).replace('"', "")
         lines.append(f'#EXTINF:-1 tvg-id="{tvgid}" group-title="{group}",{name}')
