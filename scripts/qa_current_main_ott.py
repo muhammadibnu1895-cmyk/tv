@@ -45,8 +45,8 @@ def main():
         group = str(ch.get("group", "")).replace('"', "")
         lines.append(f'#EXTINF:-1 tvg-id="{tvgid}" group-title="{group}",{name}')
         lines.append(ch["url"])
-    m3u = "\\n".join(lines) + "\\n"
-    assert m3u.startswith("#EXTM3U\\n")
+    m3u = "\n".join(lines) + "\n"
+    assert m3u.startswith("#EXTM3U\n")
     assert sum(1 for line in m3u.splitlines() if line.startswith("#EXTINF:")) == len(channels)
     assert sum(1 for line in m3u.splitlines() if re.match(r"^https?://", line, re.I)) == len(channels)
     html = INDEX.read_text(encoding="utf-8")
