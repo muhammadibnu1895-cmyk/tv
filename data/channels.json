@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T23:34:51Z",
-  "total": 4062,
+  "generatedAt": "2027-01-01T06:50:12Z",
+  "total": 4066,
   "channels": [
     {
       "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -32497,24 +32497,56 @@
       "group": "Movies",
       "logo": "https://i.imgur.com/rGAOD3f.png",
       "url": "http://136.239.158.30:6610/001/2/ch00000090990000001254/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BpP1%2FTBq4G4yW%2Bysf7XC2GUytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001547&contentid=ch00000000000000001547&videoid=ch00000090990000001254&recommendtype=0&userid=1828619826254&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=RW7BWNI1AISXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO"
+    },
+    {
+      "name": "Paramount+ with Showtime (720p)",
+      "country": "Amerika Serikat",
+      "tvgId": "ParamountPluswithShowtime.us@East",
+      "group": "Movies;Series",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Paramount%2B_with_Showtime_logo.svg/960px-Paramount%2B_with_Showtime_logo.svg.png",
+      "url": "http://4.30.180.36:8420/showtime/index.m3u8?token=test"
+    },
+    {
+      "name": "TV Daja (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "TVDaja.do@SD",
+      "group": "General",
+      "logo": "https://dajatv.com/wp-content/uploads/2021/09/logo_daja_2.png",
+      "url": "https://stream1.28tv.online/DajaTVCanal48/index.m3u8"
+    },
+    {
+      "name": "PBO (Philippines) (576p)",
+      "country": "Filipina",
+      "tvgId": "PBO.ph@SD",
+      "group": "Entertainment",
+      "logo": "https://i.imgur.com/HZURi7d.png",
+      "url": "http://136.239.173.10:6610/001/2/ch00000090990000001078/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2Bq9SZLE5HgafIcQ2VcLQB9EytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001137&contentid=ch00000000000000001137&videoid=ch00000090990000001078&recommendtype=0&userid=1302493816250&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=52Y01DLD7HXXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO"
+    },
+    {
+      "name": "Premier Sports (1080p)",
+      "country": "Filipina",
+      "tvgId": "PremierSports.ph@SD",
+      "group": "Sports",
+      "logo": "https://i.imgur.com/BURPHzI.png",
+      "url": "http://136.239.173.10:6610/001/2/ch00000090990000001135/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BoP1uzasPUQtxzHrrWIYilSytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001282&contentid=ch00000000000000001282&videoid=ch00000090990000001135&recommendtype=0&userid=1603895214902&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=ZGWMVRUB2AQXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO"
     }
   ],
   "sourceErrors": [],
   "discovery": {
     "maxSourcesPerChannel": 3,
     "preserved": 4062,
-    "playlistAdded": 0,
+    "playlistAdded": 4,
     "apiAdded": 0,
-    "apiEntries": 18344,
+    "apiEntries": 18330,
     "gistEntries": 229,
     "gistAlternativesAdded": 0,
     "gistNewAdded": 0,
     "gistAmbiguousSkipped": 6,
     "skippedByLimit": 10,
     "skippedCustomHeaders": 0,
-    "channelsWith2Sources": 375,
+    "channelsWith2Sources": 377,
     "channelsWith3Sources": 46,
-    "channelsWithAlternatives": 421,
-    "alternativeUrls": 467
+    "channelsWithAlternatives": 423,
+    "alternativeUrls": 469
   }
 }
