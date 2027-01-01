@@ -15,6 +15,11 @@ SENSITIVE_KEYS = re.compile(
     r"session|sessionid|signature|sig|password|passwd|license[_-]?key)(?:$|[_-])",
     re.IGNORECASE,
 )
+SENSITIVE_TEXT_QUERY = re.compile(
+    r"[?&](?:token|access_token|auth|authinfo|authorization|api[_-]?key|"
+    r"session|sessionid|signature|sig|password|passwd|license[_-]?key)=",
+    re.IGNORECASE,
+)
 VALUE_MARKERS = re.compile(
     r"(?:bearer\s+[a-z0-9._~+/-]+=*|eyJ[a-zA-Z0-9_-]{20,}\.[a-zA-Z0-9_-]{10,})",
     re.IGNORECASE,
@@ -31,7 +36,7 @@ def url_has_sensitive_query(value):
 
 
 def text_has_sensitive_marker(value):
-    return isinstance(value, str) and bool(VALUE_MARKERS.search(value))
+    return isinstance(value, str) and bool(VALUE_MARKERS.search(value) or SENSITIVE_TEXT_QUERY.search(value))
 
 
 def audit(channels, results):

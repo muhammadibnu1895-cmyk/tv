@@ -14,6 +14,9 @@ class PublicDataAuditTests(unittest.TestCase):
         self.assertTrue(text_has_sensitive_marker("probe failed: Bearer fixture-value"))
         self.assertTrue(text_has_sensitive_marker("probe failed: eyJ" + "a" * 25 + "." + "b" * 15))
 
+    def test_detects_sensitive_query_in_ffprobe_diagnostic(self):
+        self.assertTrue(text_has_sensitive_marker("ffprobe failed: https://example.invalid/live.m3u8?session=fixture-only"))
+
     def test_audit_counts_only_and_does_not_need_real_credentials(self):
         channels = {"channels": [{"url": "https://example.invalid/a?token=fixture"}]}
         results = {"results": {"https://example.invalid/a?token=fixture": {
