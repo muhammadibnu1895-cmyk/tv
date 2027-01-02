@@ -1,0 +1,24 @@
+name: INU TV isolated DNS and redirect policy QA
+on:
+  push:
+    branches: [qa/dns-redirect-guards-20261231]
+  pull_request:
+    branches: [main]
+    paths:
+      - 'scripts/network_guard.py'
+      - 'tests/test_network_guard.py'
+      - '.github/workflows/network-guard-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  network-policy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run mocked DNS and redirect regression tests
+        run: python3 -m unittest discover -s tests -p 'test_network_guard.py' -v
