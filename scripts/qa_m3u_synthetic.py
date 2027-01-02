@@ -19,11 +19,16 @@ assert len(parsed) == 1
 assert parsed[0]["tvgId"] == "Fixture.us"
 assert parsed[0]["group"] == "QA"
 assert parsed[0]["url"] == "https://media.example.org/live.m3u8"
+assert len(scan.parse_gist(fixture)) == 1
 
-unsafe = fixture + """#EXTINF:-1,Tokenized
-https://media.example.org/live.m3u8?token=fixture
+# Test unsafe entries in isolation: a valid fixture must not mask rejection.
+for parameter in ("token", "session", "expires", "signature", "auth"):
+    unsafe = f"""#EXTM3U
+#EXTINF:-1,Unsafe fixture
+https://media.example.org/live.m3u8?{parameter}=fixture
 """
-assert len(scan.parse_gist(unsafe)) == 1
+    assert scan.parse_gist(unsafe) == [], f"{parameter} candidate was not rejected"
+
 non_hls = """#EXTM3U
 #EXTINF:-1,Segment
 https://media.example.org/segment.ts
@@ -33,7 +38,6 @@ assert scan.normalized_name("Example TV (720p)") == scan.normalized_name("Exampl
 
 with tempfile.TemporaryDirectory() as tmp:
     playlist = pathlib.Path(tmp) / "fixture.m3u8"
-    segment = pathlib.Path(tmp) / "fixture0.ts"
     subprocess.run([
         "ffmpeg", "-hide_banner", "-loglevel", "error", "-f", "lavfi",
         "-i", "testsrc=size=320x180:rate=10", "-f", "lavfi", "-i",
@@ -50,7 +54,7 @@ with tempfile.TemporaryDirectory() as tmp:
     assert any(s.get("codec_type") == "audio" for s in streams)
 
 print("M3U metadata parsing: PASS")
-print("Tokenized candidate rejection: PASS")
+print("Token/session/expiry/signature/auth candidate rejection: PASS")
 print("Non-HLS candidate rejection: PASS")
 print("Channel-name normalization: PASS")
 print("Synthetic HLS FFprobe video/audio: PASS")
