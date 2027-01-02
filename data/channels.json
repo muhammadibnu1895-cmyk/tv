@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-02T06:05:41Z",
-  "total": 4099,
+  "generatedAt": "2027-01-02T13:39:26Z",
+  "total": 4105,
   "channels": [
     {
       "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -32793,24 +32793,72 @@
       "group": "Undefined",
       "logo": "https://i.imgur.com/puBkpGj.png",
       "url": "http://94.130.33.171:8089/46/index.m3u8"
+    },
+    {
+      "name": "BabyFirst (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "BabyFirst.us@US",
+      "group": "Kids",
+      "logo": "https://i.imgur.com/WxLHBwu.png",
+      "url": "https://sxcce.dpdns.org/live/31952.m3u8"
+    },
+    {
+      "name": "Boomerang (United States) (1080p)",
+      "country": "Amerika Serikat",
+      "tvgId": "Boomerang.us@SD",
+      "group": "Kids",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png",
+      "url": "https://sxcce.dpdns.org/live/31958.m3u8"
+    },
+    {
+      "name": "Comedy Central Extra (576p)",
+      "country": "Inggris",
+      "tvgId": "ComedyCentralExtra.uk@SD",
+      "group": "Comedy",
+      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1813.png",
+      "url": "http://85.237.89.70:9590/uk-s/Comedy-Central-Extra-HD/index.m3u8"
+    },
+    {
+      "name": "Discovery Turbo (United Kingdom) (576p)",
+      "country": "Inggris",
+      "tvgId": "DiscoveryTurbo.uk@SD",
+      "group": "Auto",
+      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2409.png",
+      "url": "http://85.237.89.70:9590/uk-s/Discovery-Turbo/index.m3u8"
+    },
+    {
+      "name": "MTV (United Kingdom) HD (720p)",
+      "country": "Inggris",
+      "tvgId": "MTV.uk@HD",
+      "group": "Entertainment",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",
+      "url": "http://85.237.89.70:9590/uk-s/MTV-Hits/index.m3u8"
+    },
+    {
+      "name": "Sky Sports Tennis",
+      "country": "Inggris",
+      "tvgId": "SkySportsTennis.uk@SD",
+      "group": "Sports",
+      "logo": "https://i.postimg.cc/nLCng5F3/Sky-Sports-Tennis.png",
+      "url": "http://15.204.22.117/stream/841/index.m3u8"
     }
   ],
   "sourceErrors": [],
   "discovery": {
     "maxSourcesPerChannel": 3,
-    "preserved": 4067,
-    "playlistAdded": 32,
+    "preserved": 4099,
+    "playlistAdded": 6,
     "apiAdded": 0,
-    "apiEntries": 18155,
+    "apiEntries": 18206,
     "gistEntries": 229,
     "gistAlternativesAdded": 0,
     "gistNewAdded": 0,
     "gistAmbiguousSkipped": 6,
-    "skippedByLimit": 11,
+    "skippedByLimit": 13,
     "skippedCustomHeaders": 0,
-    "channelsWith2Sources": 385,
+    "channelsWith2Sources": 388,
     "channelsWith3Sources": 49,
-    "channelsWithAlternatives": 434,
-    "alternativeUrls": 483
+    "channelsWithAlternatives": 437,
+    "alternativeUrls": 486
   }
 }
