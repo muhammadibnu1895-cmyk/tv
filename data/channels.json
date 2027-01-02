@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T19:49:57Z",
-  "total": 4067,
+  "generatedAt": "2027-01-02T06:05:41Z",
+  "total": 4099,
   "channels": [
     {
       "name": "AFBTV Kupang (1080p) [Not 24/7]",
@@ -32537,24 +32537,280 @@
       "group": "General",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png",
       "url": "https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_3_1464000.m3u8"
+    },
+    {
+      "name": "MTV Classic (480p)",
+      "country": "Amerika Serikat",
+      "tvgId": "MTVClassic.us@East",
+      "group": "Music",
+      "logo": "https://images.pluto.tv/channels/66a01dcb8561260008b0a41d/colorLogoPNG.png",
+      "url": "http://85.237.89.70:9590/uk-s/MTV-Classic/index.m3u8"
+    },
+    {
+      "name": "MTV Live HD (720p)",
+      "country": "Amerika Serikat",
+      "tvgId": "MTVLive.us@HD",
+      "group": "Music",
+      "logo": "https://i.imgur.com/3UByLqb.png",
+      "url": "http://85.237.89.70:9590/uk-s/MTV-Live-HD/index.m3u8"
+    },
+    {
+      "name": "Pop (United States)",
+      "country": "Amerika Serikat",
+      "tvgId": "Pop.us@East",
+      "group": "Entertainment",
+      "logo": "https://i.imgur.com/XySNnh0.png",
+      "url": "http://85.237.89.70:9590/uk-s/POP/index.m3u8"
+    },
+    {
+      "name": "TNT Sports 4",
+      "country": "Amerika Serikat",
+      "tvgId": "TNTSports4.uk@SD",
+      "group": "Sports",
+      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-4-uk.png?raw=true",
+      "url": "http://57.128.184.116/stream/732/index.m3u8"
+    },
+    {
+      "name": "BBC Alba (1080p)",
+      "country": "Inggris",
+      "tvgId": "BBCAlba.uk@SD",
+      "group": "General",
+      "logo": "https://i.imgur.com/36KDxLg.png",
+      "url": "http://85.237.89.70:9590/uk-s/BBC-ALBA-HD/index.m3u8"
+    },
+    {
+      "name": "BBC News (576p)",
+      "country": "Inggris",
+      "tvgId": "BBCNews.uk@UK",
+      "group": "News",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BBC_NEWS/images/LOGO_HD/image.png",
+      "url": "http://85.237.89.70:9590/uk-s/BBC-News/index.m3u8"
+    },
+    {
+      "name": "Film4 (United Kingdom) HD (720p)",
+      "country": "Inggris",
+      "tvgId": "Film4.uk@HD",
+      "group": "Movies",
+      "logo": "https://i.imgur.com/MTSgoGI.png",
+      "url": "http://85.237.89.70:9590/uk-s/Film-4-HD/index.m3u8"
+    },
+    {
+      "name": "Food Network (United Kingdom) (576p)",
+      "country": "Inggris",
+      "tvgId": "FoodNetwork.uk@SD",
+      "group": "Cooking",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png",
+      "url": "http://85.237.89.70:9590/uk-s/Food-Network/index.m3u8"
+    },
+    {
+      "name": "ITV Quiz (720p)",
+      "country": "Inggris",
+      "tvgId": "ITVQuiz.uk@SD",
+      "group": "Entertainment",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/The_official_ITV_Quiz_logo.svg/960px-The_official_ITV_Quiz_logo.svg.png",
+      "url": "http://85.237.89.70:9590/uk-s/ITV-Be/index.m3u8"
+    },
+    {
+      "name": "More4 (576p) [Geo-blocked]",
+      "country": "Inggris",
+      "tvgId": "More4.uk@SD",
+      "group": "Entertainment",
+      "logo": "https://i.imgur.com/cx5YcAU.png",
+      "url": "https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(m4)/manifest_sd.mpd"
+    },
+    {
+      "name": "More4 HD (576p)",
+      "country": "Inggris",
+      "tvgId": "More4.uk@HD",
+      "group": "Entertainment",
+      "logo": "https://i.imgur.com/cx5YcAU.png",
+      "url": "http://85.237.89.70:9590/uk-s/More-4-HD/index.m3u8"
+    },
+    {
+      "name": "National Geographic Wild (United Kingdom) HD (720p)",
+      "country": "Inggris",
+      "tvgId": "NationalGeographicWild.uk@HD",
+      "group": "Documentary",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png",
+      "url": "http://85.237.89.70:9590/uk-s/Nat-Geo-Wild-HD/index.m3u8"
+    },
+    {
+      "name": "Quest Red (576p)",
+      "country": "Inggris",
+      "tvgId": "QuestRed.uk@SD",
+      "group": "Undefined",
+      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/400/160/skychb2411.png",
+      "url": "http://85.237.89.70:9590/uk-s/Quest-Red-HD/index.m3u8"
+    },
+    {
+      "name": "S4C HD (1080p)",
+      "country": "Inggris",
+      "tvgId": "S4C.uk@HD",
+      "group": "Undefined",
+      "logo": "https://i.imgur.com/vrcbnBv.png",
+      "url": "http://85.237.89.70:9590/uk-s/S4C/index.m3u8"
+    },
+    {
+      "name": "Sky History (720p)",
+      "country": "Inggris",
+      "tvgId": "SkyHistory.uk@SD",
+      "group": "Documentary",
+      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1875.png",
+      "url": "http://85.237.89.70:9590/uk-s/Sky-History-HD/index.m3u8"
+    },
+    {
+      "name": "Sky Nature (1080p)",
+      "country": "Inggris",
+      "tvgId": "SkyNature.uk@SD",
+      "group": "Documentary",
+      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1194.png",
+      "url": "http://85.237.89.70:9590/uk-s/Sky-Nature-HD/index.m3u8"
+    },
+    {
+      "name": "Sky Sci-Fi (1080p)",
+      "country": "Inggris",
+      "tvgId": "SkySciFi.uk@SD",
+      "group": "Undefined",
+      "logo": "https://upload.wikimedia.org/wikipedia/de/thumb/1/1c/Sky_Sci-Fi_Logo_2026.svg/960px-Sky_Sci-Fi_Logo_2026.svg.png",
+      "url": "http://85.237.89.70:9590/uk-s/SYFY/index.m3u8"
+    },
+    {
+      "name": "Sky Sports Cricket",
+      "country": "Inggris",
+      "tvgId": "SkySportsCricket.uk@SD",
+      "group": "Sports",
+      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1302.png",
+      "url": "http://15.204.22.117/stream/838/index.m3u8"
+    },
+    {
+      "name": "Sky Sports F1",
+      "country": "Inggris",
+      "tvgId": "SkySportsF1.uk@SD",
+      "group": "Sports",
+      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1306.png",
+      "url": "http://15.204.22.117/stream/840/index.m3u8"
+    },
+    {
+      "name": "Sky Sports Football",
+      "country": "Inggris",
+      "tvgId": "SkySportsFootball.uk@SD",
+      "group": "Sports",
+      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3838.png",
+      "url": "http://15.204.22.117/stream/837/index.m3u8"
+    },
+    {
+      "name": "Sky Sports Golf",
+      "country": "Inggris",
+      "tvgId": "SkySportsGolf.uk@SD",
+      "group": "Sports",
+      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1322.png",
+      "url": "http://15.204.22.117:80/stream/839/index.m3u8"
+    },
+    {
+      "name": "Sky Sports News",
+      "country": "Inggris",
+      "tvgId": "SkySportsNews.uk@SD",
+      "group": "Sports",
+      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1314.png",
+      "url": "http://15.204.22.117/stream/1530/index.m3u8"
+    },
+    {
+      "name": "Sky Sports NFL",
+      "country": "Inggris",
+      "tvgId": "SkySportsNFL.uk@SD",
+      "group": "Sports",
+      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1333.png",
+      "url": "http://15.204.22.117/stream/843/index.m3u8"
+    },
+    {
+      "name": "Sky Sports Racing",
+      "country": "Inggris",
+      "tvgId": "SkySportsRacing.uk@UK",
+      "group": "Sports",
+      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1354.png",
+      "url": "http://15.204.22.117/stream/845/index.m3u8"
+    },
+    {
+      "name": "Sky Sports+",
+      "country": "Inggris",
+      "tvgId": "SkySportsPlus.uk@HD",
+      "group": "Sports",
+      "logo": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3839.png",
+      "url": "http://15.204.22.117/stream/1531/index.m3u8"
+    },
+    {
+      "name": "TLC (United Kingdom) (720p)",
+      "country": "Inggris",
+      "tvgId": "TLC.uk@SD",
+      "group": "Lifestyle",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png",
+      "url": "http://85.237.89.70:9590/uk-s/TLC/index.m3u8"
+    },
+    {
+      "name": "TNT Sports 1",
+      "country": "Inggris",
+      "tvgId": "TNTSports1.uk@SD",
+      "group": "Sports",
+      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-1-uk.png?raw=true",
+      "url": "http://57.128.184.116:80/stream/729/index.m3u8"
+    },
+    {
+      "name": "TNT Sports 2",
+      "country": "Inggris",
+      "tvgId": "TNTSports2.uk@SD",
+      "group": "Sports",
+      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-2-uk.png?raw=true",
+      "url": "http://57.128.184.116/stream/730/index.m3u8"
+    },
+    {
+      "name": "TNT Sports 3",
+      "country": "Inggris",
+      "tvgId": "TNTSports3.uk@SD",
+      "group": "Sports",
+      "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-3-uk.png?raw=true",
+      "url": "http://57.128.184.116/stream/731/index.m3u8"
+    },
+    {
+      "name": "U&Alibi (1080p)",
+      "country": "Inggris",
+      "tvgId": "UAlibi.uk@SD",
+      "group": "Series",
+      "logo": "https://i.imgur.com/uazjv8g.png",
+      "url": "http://85.237.89.70:9590/uk-s/Alibi-HD/index.m3u8"
+    },
+    {
+      "name": "U&Gold (576p)",
+      "country": "Inggris",
+      "tvgId": "UGold.uk@SD",
+      "group": "Entertainment",
+      "logo": "https://i.imgur.com/SUwg1sn.png",
+      "url": "http://85.237.89.70:9590/uk-s/Gold/index.m3u8"
+    },
+    {
+      "name": "U&W (1080p)",
+      "country": "Inggris",
+      "tvgId": "UW.uk@SD",
+      "group": "Undefined",
+      "logo": "https://i.imgur.com/puBkpGj.png",
+      "url": "http://94.130.33.171:8089/46/index.m3u8"
     }
   ],
   "sourceErrors": [],
   "discovery": {
     "maxSourcesPerChannel": 3,
-    "preserved": 4066,
-    "playlistAdded": 1,
+    "preserved": 4067,
+    "playlistAdded": 32,
     "apiAdded": 0,
-    "apiEntries": 18330,
+    "apiEntries": 18155,
     "gistEntries": 229,
     "gistAlternativesAdded": 0,
     "gistNewAdded": 0,
     "gistAmbiguousSkipped": 6,
-    "skippedByLimit": 10,
+    "skippedByLimit": 11,
     "skippedCustomHeaders": 0,
-    "channelsWith2Sources": 378,
-    "channelsWith3Sources": 46,
-    "channelsWithAlternatives": 424,
-    "alternativeUrls": 470
+    "channelsWith2Sources": 385,
+    "channelsWith3Sources": 49,
+    "channelsWithAlternatives": 434,
+    "alternativeUrls": 483
   }
 }
